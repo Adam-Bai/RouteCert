@@ -1,29 +1,141 @@
-# Anonymous Supplementary Code and Data
+# RouteCert
 
-This archive accompanies the anonymous RouteCert submission. It is
-organized for confidential peer review and contains the paper-facing
-implementation, controlled and grounded evidence, immutable manifests,
-and explicit claim boundaries.
+**Can Confidence Outlive Its Evidence? RouteCert for Evolving Graphs**
 
-## Start here
+**AAAI 2027 (AAAI-27)** | Learning theory, evolving graphs, reliability certification, and machine-checked mathematics
+
+Ke Du\*, **Boyang Bai\***, Yuzhe Hou, Jiaxing Yan, Weigiang Ni, Di Wu (corresponding), Youyi Song (corresponding)
+
+\* Equal contribution. Author order follows the accepted manuscript. Publication metadata and a persistent paper link will be added when available.
+
+> **Research conception and development: Boyang Bai (co-first author and repository maintainer).** In the maintainer's account of his individual contributions, Boyang originated the research question and developed the mathematical framework and proofs, algorithmic design, research implementation, experimental design and execution, rebuttal investigations, and Lean formalization. This statement describes the maintainer's own research contributions; it does not change the paper's author order or constitute a jointly approved author-contribution statement.
+
+## 1. Research motivation
+
+Dynamic graph models routinely reuse historical hidden states, messages, or retrieved memories after the relational mechanism has changed. Confidence alone cannot tell us whether that evidence still supports the current computation.
+
+**Can a model remain confident after the evidence supporting that confidence has become incompatible with the current mechanism?** RouteCert investigates this question by auditing the relational consequences of the historical state actually reused by inference.
+
+RouteCert is not another forecasting architecture or a generic graph-drift score. It is a mechanism-relative, certify-or-refuse framework that asks whether historical evidence is still compatible with the current task, and bounds the change in a declared downstream loss when the discrepancy is reconciled.
+
+## 2. Mathematical framework
+
+Let $L_-$ and $L_+$ be the previous and current relational operators, $P$ a semantically justified transport between entity spaces, and $\mu_-$ the reused historical state.
+
+$$
+D(P)=L_+P-PL_-
+$$
+
+$$
+\Omega(P)=D(P)\mu_-,\qquad z(P)=\nu L_+^*\Pi\Omega(P).
+$$
+
+The complete forcing is $g(P)=b(P)+z(P)$, where $b(P)$ is the base-objective gradient at the transported reference. The framework separates structural discrepancy, state realization, task visibility, and posterior response.
+
+```text
+Admit --> Transport --> Compare --> Project --> Calibrate
+              P           D, Omega       z          g, certificate
+                                                       |
+                                            Certified or Refused
+```
+
+Under the declared pathwise response conditions,
+
+$$
+\frac{\|g(P)\|}{M(P)}\leq\|\mu^*(P)-\bar\mu(P)\|\leq\frac{\|g(P)\|}{m(P)}.
+$$
+
+With independently valid transport and response budgets, the uniform loss-displacement certificate takes the form
+
+$$
+C_{h,\delta}=\frac{L_\ell L_{r,h}}{m}\min_{j\in\mathcal B}A_j.
+$$
+
+Missing contracts, unverified endpoints, or excessive width lead to refusal rather than an unsupported reliability claim.
+
+### Main theoretical contributions
+
+- Canonical first-order task quotient and identification of task-visible route forcing.
+- Matched-system impossibility results: task-blind drift and defect summaries cannot identify posterior or loss displacement.
+- Correspondence ambiguity and two-point minimax lower bounds.
+- Pathwise posterior-response bounds and cancellation-aware certification.
+- Exact support-function transport radius and a certified Hilbert--Schmidt envelope under channel-separable geometry.
+- Rectangular message-passing transport, multistep cocycle, and fail-closed uncertainty accounting.
+
+## 3. Lean 4 formalization
+
+The repository includes a dedicated [Lean project](formalization/) for mathematical verification of selected RouteCert results, supporting lemmas, and rebuttal-related consequences. The project uses **Lean 4.19.0** and **mathlib v4.19.0**.
+
+| Module | Theorem declarations | Mathematical scope |
+|---|---:|---|
+| [Routes](formalization/RouteCert/Routes.lean) | 10 | Typed defects, covariance, multistep cocycle, task-action equivalence |
+| [Certificate](formalization/RouteCert/Certificate.lean) | 11 | Posterior bounds, branch budgets, decision soundness, solver residuals |
+| [Matched](formalization/RouteCert/Matched.lean) | 6 | Explicit matched constructions and minimax loss separation |
+| [Response](formalization/RouteCert/Response.lean) | 1 | Pathwise response from scalar derivative interfaces |
+| [Radius](formalization/RouteCert/Radius.lean) | 7 | Exact radii, support duality and coordinate HS bounds |
+| [FiniteProbability](formalization/RouteCert/FiniteProbability.lean) | 11 | Finite-observation two-point bounds and probability accounting |
+| [Consequences](formalization/RouteCert/Consequences.lean) | 8 | Propagation, perturbation, budget monotonicity and zero-failure inversion |
+| [Adapters](formalization/RouteCert/Adapters.lean) | 9 | Quadratic and quartic curvature, explicit counterexamples |
+| **Total** | **63** | **Eight modules** |
+
+The archived [verification log](formalization/verification.log) records a successful build and an axiom-dependency audit of 12 selected theorems. The audited dependencies are the standard `propext`, `Classical.choice`, and `Quot.sound`; no `sorryAx` is reported in those results.
 
 ```bash
+cd formalization
+elan toolchain install leanprover/lean4:v4.19.0
+lake exe cache get
+bash verify.sh
+```
+
+The root module [RouteCert.lean](formalization/RouteCert.lean) imports the proof modules and runs the selected axiom audit. The [proof notes](formalization/PROOF_NOTES.txt) map manuscript and supplementary statements to their mathematical derivations and formal counterparts. They also preserve earlier development status; use the successful verification log for the later recorded build result.
+
+**Scope:** this is a substantial partial formalization, not an end-to-end mechanization of every theorem, external analytic lemma, numerical rounding bound, Python implementation, or empirical claim. General-space total variation arguments, full DKW/beta-mixing coupling, IFT and spectral projection results, and some norm-instance connections remain outside the complete mechanized chain. A fresh build is the appropriate independent verification.
+
+## 4. Experimental evidence and reviewer-response investigations
+
+The repository preserves original experiment implementations, negative results, frozen outputs, and claim-specific reproduction commands. Historical script names are retained to support research provenance.
+
+| Evidence | Main result / purpose |
+|---|---|
+| Controlled theory suites (E1--E9) | Transport, perturbation, posterior response, task quotient, and multistep evolution |
+| E10 reviewer falsification | Matched task-null/task-visible systems; 4,200 controlled records |
+| E11 robust transport | 24,000 records; 80 nominal-point violations versus zero observed robust-set violations |
+| METR-LA operational audit | 480 validation episodes; zero observed bound violations in the exposed mechanism |
+| PEMS-BAY rectangular audit | 5,841 records across artificial sensor-retention interventions |
+| Certified-radius audit | 96 controlled systems; closed-form HS envelope and numerical upper-bound checks |
+| Reviewer closure | Width, curvature, refusal, refresh-policy and finite-sample contract diagnostics |
+| PEMS-BAY natural lockbox | Future-error feature complementarity; not a full certificate or confirmed selective-risk improvement |
+| EEG, finance, TGB | Boundary and negative evidence, not universal utility claims |
+
+In the controlled E10-A matched-system experiment, raw drift, defect norm, and realized-defect norm have task-pair accuracy 0.5, whereas the task-visible forcing and complete gradient reach 1.0. These are controlled mechanism results, not natural benchmark accuracy claims.
+
+For METR-LA, the reported **92.2% median episode-wise relative width reduction** compares joint and separated widths on the same episodes. It is not the ratio of their separately computed medians. The retrospective q95 threshold in the reviewer-closure diagnostics is descriptive rather than preregistered.
+
+See [CLAIM_TO_COMMAND.md](CLAIM_TO_COMMAND.md), [EVIDENCE_INDEX.md](EVIDENCE_INDEX.md), the [reviewer-closure implementation](implementation/216_run_routecert_reviewer_closure_v1.py), and [formalization proof notes](formalization/PROOF_NOTES.txt). The notes also reference later rebuttal materials that are not all present at their original paths in this checkout.
+
+## 5. Reproduce the research
+
+### Setup
+
+```bash
+git clone https://github.com/Adam-Bai/RouteCert.git
+cd RouteCert
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-routecert.txt
+```
+
+### Integrity and smoke tests
+
+```bash
 python reproduce.py verify
 python reproduce.py list
 python reproduce.py smoke
 ```
 
-`verify` checks every file against `FILE_MANIFEST.json` and compiles
-every Python implementation file. `smoke` reruns compact versions of
-the theorem, necessity, and robust-transport suites in a temporary
-directory.
+`verify` checks manifest-listed files against recorded sizes and SHA-256 hashes, then checks Python syntax. `smoke` runs compact controlled theorem, necessity, and robust-transport suites. Neither command substitutes for a full natural-data replication or Lean verification.
 
-## Reviewer-facing commands
-
-The public commands deliberately omit historical stage numbers:
+### Research entry points
 
 ```bash
 python reproduce.py theorem-suite -- --help
@@ -33,51 +145,61 @@ python reproduce.py operational-audit -- --help
 python reproduce.py rectangular-transport -- --help
 python reproduce.py certified-radius -- --help
 python reproduce.py reviewer-closure -- --help
+python reproduce.py pems-bay-risk-replay -- --help
 ```
 
-`CLAIM_TO_COMMAND.md` maps each manuscript claim to its command,
-evidence directory, and nonclaim. `EVIDENCE_INDEX.md` inventories the
-frozen decisions included in this archive.
+Follow [QUICKSTART.md](QUICKSTART.md) for concrete experiment commands and [DATASETS.md](DATASETS.md) for required upstream data, split protocols, and licenses. Some experiments require independently acquired data and regenerated artifacts.
 
-## Directory layout
+## 6. Repository organization
 
-- `reproduce.py`: stable reviewer-facing command dispatcher.
-- `experiments/`: clean, claim-oriented entry points without internal
-  stage numbers or revision suffixes.
-- `implementation/`: provenance-preserving research implementation.
-  Historical stage names are retained only here so frozen evidence can
-  be traced to the generating source.
-- `evidence/`: compact controlled, grounded, numerical, and boundary
-  evidence; no raw protected dataset is included.
-- `contracts/`: declared finite-sample contract template.
-- `environment/`: recorded execution environment.
-- `requirements-routecert.txt`: portable dependency ranges.
-- `FILE_MANIFEST.json`: size and SHA256 for every packaged file.
-- `ANONYMITY_AND_SAFETY_QA.json`: fail-closed packaging audit.
+```text
+RouteCert/
+|-- reproduce.py           # Stable claim-oriented entry point
+|-- experiments/           # 23 packaged experiment entry points
+|-- implementation/        # 237 files preserving research provenance
+|-- evidence/              # 159 files of compact evidence and frozen outputs
+|-- formalization/         # Lean sources, pinned dependencies, and build logs
+|-- contracts/              # Finite-sample contract template
+|-- environment/           # Recorded software and hardware environment
+|-- CLAIM_TO_COMMAND.md    # Claim-to-evidence mapping
+|-- EVIDENCE_INDEX.md      # Frozen evidence inventory
+|-- FILE_MANIFEST.json     # Packaged-file integrity records
+`-- DATASETS.md            # Acquisition and redistribution boundaries
+```
 
-## Evidence boundary
+Counts for the experiment package refer to the original 441-entry manifest; the later Lean project is separate from that original inventory.
 
-The package distinguishes:
+## 7. Scientific scope and reproducibility boundaries
 
-1. exact controlled falsification;
-2. exposed METR-LA development/validation certificate diagnostics;
-3. artificial rectangular sensor-retention on frozen PEMS-BAY
-   adapter-fit mechanisms;
-4. a frozen natural PEMS-BAY risk-feature experiment;
-5. EEG, finance, and TGB boundary or negative evidence.
+- RouteCert certifies a contract-conditional loss displacement, not prediction correctness, absolute future loss, or action utility.
+- Zero observed violations are not a distribution-free population guarantee.
+- METR-LA certificate diagnostics concern exposed development/validation mechanisms. PEMS-BAY rectangular transport is a controlled intervention on real graph data, not observed natural sensor birth/death.
+- Natural PEMS-BAY evidence concerns frozen risk-feature complementarity, not full end-to-end certification or a guaranteed forecasting improvement.
+- Missing finite-sample mixing contracts remain explicit refusals. Protected outcomes must not be reopened to tune a threshold or endpoint.
+- Raw third-party traffic, EEG, finance, and TGB data are not redistributed.
 
-The PEMS-BAY natural study does not instantiate a full conditional
-certificate. The rectangular audit is not naturally occurring sensor
-birth/death. METR-LA certificate diagnostics are development-only.
-No negative endpoint is replaced post hoc.
+## 8. Citation
 
-## Protected and third-party data
+Please cite the accepted paper when referring to the method. The following is provisional bibliographic metadata, to be updated once the proceedings record is available.
 
-Raw traffic, EEG, finance, and TGB datasets are not redistributed.
-See `DATASETS.md` for acquisition, checksum, split, and license
-boundaries. The included controlled suites generate their own inputs.
+```bibtex
+@inproceedings{du2027routecert,
+  title     = {Can Confidence Outlive Its Evidence? {RouteCert} for Evolving Graphs},
+  author    = {Du, Ke and Bai, Boyang and Hou, Yuzhe and Yan, Jiaxing
+               and Ni, Weigiang and Wu, Di and Song, Youyi},
+  booktitle = {Proceedings of the 41st AAAI Conference on Artificial Intelligence},
+  year      = {2027},
+  note      = {Accepted; Ke Du and Boyang Bai contributed equally}
+}
+```
 
-## Confidential-review license
+## 9. Maintainer and publication status
 
-See `LICENSE_REVIEW_ONLY.txt`. Third-party data remain governed by
-their upstream terms.
+Repository maintainer: [Boyang Bai (@Adam-Bai)](https://github.com/Adam-Bai).
+
+Accepted at AAAI 2027. The final proceedings link and definitive citation will be added when published. The contribution statement above is the maintainer's account and does not alter formal paper authorship.
+
+## 10. License and data use
+
+**Public repository visibility is not an open-source license.** The inherited [review-only license](LICENSE_REVIEW_ONLY.txt) remains in place until a public release license is agreed by the relevant rights holders. No additional reuse or redistribution permission is granted by this README. Third-party assets remain subject to their upstream terms.
+
