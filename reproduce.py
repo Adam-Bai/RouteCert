@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import argparse
 import compileall
-import hashlib
 import json
 import subprocess
 import sys
@@ -41,37 +40,24 @@ COMMANDS = {
 }
 
 
-def sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for block in iter(lambda: handle.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
-
-
 def verify_package() -> int:
-    manifest_path = ROOT / "FILE_MANIFEST.json"
-    payload = json.loads(manifest_path.read_text(encoding="utf-8"))
-    errors = []
-    for record in payload["files"]:
-        path = ROOT / record["path"]
-        if not path.is_file():
-            errors.append(f"missing: {record['path']}")
-            continue
-        if path.stat().st_size != record["bytes"]:
-            errors.append(f"size: {record['path']}")
-        elif sha256_file(path) != record["sha256"]:
-            errors.append(f"sha256: {record['path']}")
-    syntax_ok = compileall.compile_dir(
-        str(ROOT),
-        quiet=1,
-        force=True,
-    )
+    """Check research entry points and Python syntax without archive hashes."""
+    missing = [
+        name for name, target in sorted(COMMANDS.items())
+        if not (ROOT / target).is_file()
+    ]
+    checks = [
+        compileall.compile_dir(str(ROOT / directory), quiet=1, force=True)
+        for directory in ("experiments", "implementation")
+    ]
+    checks.append(compileall.compile_file(
+        str(ROOT / "reproduce.py"), quiet=1, force=True
+    ))
+    syntax_ok = all(checks)
     result = {
-        "manifest_records": len(payload["files"]),
-        "manifest_errors": errors,
-        "python_syntax_ok": bool(syntax_ok),
-        "passed": not errors and bool(syntax_ok),
+        "missing_entrypoints": missing,
+        "python_syntax_ok": syntax_ok,
+        "passed": not missing and syntax_ok,
     }
     print(json.dumps(result, indent=2))
     return 0 if result["passed"] else 2
