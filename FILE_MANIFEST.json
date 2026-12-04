@@ -46,9 +46,9 @@
       "sha256": "fb237dbc88cdbcb626a3fe39750560eea0632d4d1ef0563ae218e579f370a416"
     },
     {
-      "bytes": 3067,
+      "bytes": 12947,
       "path": "README.md",
-      "sha256": "eb77f966bd548d33dfb83a3ccf9844fcfb2531fa2fef7e2e80599021b5d1e870"
+      "sha256": "86f3a3bb407520517074798639a76ec02e69c3ccddf10fa24ab2c5c2432722fb"
     },
     {
       "bytes": 800,
@@ -2211,7 +2211,11 @@
     "package_kind": "anonymous AAAI-27 supplementary code and data",
     "protected_outcome_reopened": false,
     "raw_third_party_data_included": false,
-    "source_archive_sha256": "bd1e0ebae2cdd777abd71d33feaeae63998a6cde7699acf328bb46508310bc82"
+    "source_archive_sha256": "bd1e0ebae2cdd777abd71d33feaeae63998a6cde7699acf328bb46508310bc82",
+    "repository_readme_revision": {
+      "original_archive_readme_sha256": "eb77f966bd548d33dfb83a3ccf9844fcfb2531fa2fef7e2e80599021b5d1e870",
+      "scope": "README only; original scientific artifacts and source archive digest unchanged; later formalization is not included in the original package inventory"
+    }
   },
   "schema_version": 1
 }
