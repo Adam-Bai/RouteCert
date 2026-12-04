@@ -1,0 +1,91 @@
+{
+  "backend_summaries": {
+    "APPNP": {
+      "bound_violations": 0,
+      "full_certificate_failure_aurc": 0.003587085570967585,
+      "raw_drift_failure_aurc": 0.005415837482575202,
+      "raw_drift_structural_ood_auc": 0.6666666666666666,
+      "routecert_aurc_gain_over_confidence_current": 0.0024062573639945938,
+      "routecert_mse_gain_over_confidence_current": 5.546450834781902e-05,
+      "routecert_structural_ood_auc": 0.8333333333333334,
+      "rows": 3360,
+      "task_pullback_failure_aurc": 0.0032773908943561332,
+      "task_visible_to_null_failure_ratio": 26.371308251582825,
+      "task_visible_to_null_pullback_ratio": 26.609402793265104
+    },
+    "GCN": {
+      "bound_violations": 0,
+      "full_certificate_failure_aurc": 0.0022350710832384512,
+      "raw_drift_failure_aurc": 0.003164020018520952,
+      "raw_drift_structural_ood_auc": 0.6666666666666666,
+      "routecert_aurc_gain_over_confidence_current": 0.001380673088777607,
+      "routecert_mse_gain_over_confidence_current": 8.951168395387076e-06,
+      "routecert_structural_ood_auc": 0.8333333333333334,
+      "rows": 3360,
+      "task_pullback_failure_aurc": 0.002241493489112811,
+      "task_visible_to_null_failure_ratio": 20.560671437690708,
+      "task_visible_to_null_pullback_ratio": 27.28443294753196
+    },
+    "SGC": {
+      "bound_violations": 0,
+      "full_certificate_failure_aurc": 0.004634133475489082,
+      "raw_drift_failure_aurc": 0.006612640383318787,
+      "raw_drift_structural_ood_auc": 0.6666666666666666,
+      "routecert_aurc_gain_over_confidence_current": 0.004046986962199602,
+      "routecert_mse_gain_over_confidence_current": 9.542161692026045e-05,
+      "routecert_structural_ood_auc": 0.8333333333333334,
+      "rows": 3360,
+      "task_pullback_failure_aurc": 0.004215793590728085,
+      "task_visible_to_null_failure_ratio": 29.3798501607616,
+      "task_visible_to_null_pullback_ratio": 30.95411745067013
+    }
+  },
+  "backends": [
+    "SGC",
+    "GCN",
+    "APPNP"
+  ],
+  "created_utc": "2026-07-19T19:57:47.481642+00:00",
+  "empirical_checks": {
+    "routecert_improves_confidence_current_mse_on_at_least_two_backends": true,
+    "routecert_legal_false_alarm_below_raw_for_all_backends": true
+  },
+  "families": [
+    "feature_only",
+    "joint_shift",
+    "legal_permutation",
+    "no_shift",
+    "node_birth",
+    "random_structure",
+    "task_null_structure",
+    "task_visible_structure",
+    "wrong_transport"
+  ],
+  "hard_checks": {
+    "all_backends_exercised": true,
+    "legal_transport_certificate_zero": true,
+    "legal_transport_prediction_invariant": true,
+    "rectangular_transport_exercised": true,
+    "wrong_correspondence_detectably_nonzero": true,
+    "zero_hidden_bound_violations": true,
+    "zero_output_bound_violations": true
+  },
+  "interpretation": {
+    "correspondence": "The wrong-transport placebo intentionally produces a false certificate despite invariant predictions, demonstrating why correspondence must be independently identified or gated.",
+    "structural_ood": "Raw/spectral graph shifts may be strong structural OOD detectors. This target does not establish task-visible failure.",
+    "task_failure": "The task pullback and transported hidden-state bound are evaluated against actual frozen-backend output displacement."
+  },
+  "legal_transport_max_full_certificate": 0.0,
+  "legal_transport_max_output_failure": 1.6653345369377348e-16,
+  "mode": "full",
+  "passed": true,
+  "replicates": 160,
+  "role_rows": {
+    "calibration": 2016,
+    "fit": 6048,
+    "validation": 2016
+  },
+  "rows": 10080,
+  "scope": "Exact synthetic multi-backend mechanism validation. This is not a real-world predictive benchmark and not a fresh lockbox.",
+  "wrong_transport_median_false_certificate": 3.305620578508635
+}

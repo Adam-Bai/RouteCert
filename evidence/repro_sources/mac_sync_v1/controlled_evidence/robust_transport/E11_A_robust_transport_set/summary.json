@@ -1,0 +1,13 @@
+{
+  "admitted_rows": 13310,
+  "created_utc": "2026-07-20T03:28:02.578986+00:00",
+  "experiment": "E11-A robust transport confidence set and refusal gate",
+  "maximum_sample_excess": 0.0,
+  "naive_certificate_violations": 80,
+  "passed": true,
+  "refused_rows": 10690,
+  "robust_certificate_violations": 0,
+  "rows": 24000,
+  "sampled_set_violations": 0,
+  "z_width_violations": 0
+}

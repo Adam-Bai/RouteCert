@@ -1,0 +1,41 @@
+{
+  "channels": [
+    1,
+    2,
+    4
+  ],
+  "claim_boundary": "The closed-form Hilbert--Schmidt quantity is a certified upper envelope, not the exact operator norm unless equality happens for the audited mechanism.",
+  "created_utc": "2026-07-26T02:18:56.897502+00:00",
+  "decision": "PASS_CERTIFIED_HS_RADIUS_UPPER_AUDIT",
+  "epsilon": 0.05,
+  "formula": "rho <= epsilon * ||J||_HS, with ||J||_HS computed exactly from Kronecker inner-product identities",
+  "frobenius_upper_ratio": {
+    "maximum": 1.7454306666299781,
+    "median": 1.2606071138339163,
+    "q95": 1.6622083804591428
+  },
+  "hard_checks": {
+    "all_values_finite": true,
+    "closed_form_matches_explicit_hs": true,
+    "frobenius_upper_never_underestimates": true,
+    "power_is_lower_diagnostic": true,
+    "product_upper_never_underestimates": true
+  },
+  "maximum_closed_form_relative_error": 5.773884018257542e-16,
+  "nu": 1.0,
+  "power_iterations": 100,
+  "product_upper_ratio": {
+    "maximum": 3.7593896351279334,
+    "median": 1.596298680567453,
+    "q95": 2.75305830043878
+  },
+  "replicates": 8,
+  "rows": 96,
+  "scope": "controlled numerical certification audit; no project performance data, protected outcome, calibration endpoint, or lockbox read",
+  "sizes": [
+    4,
+    8,
+    16,
+    32
+  ]
+}

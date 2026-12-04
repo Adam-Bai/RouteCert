@@ -1,0 +1,242 @@
+{
+  "ceiling": {
+    "claim_boundary": "The recovered q95 ceiling is descriptive validation sensitivity, not retroactively preregistered.",
+    "joint": {
+      "ceiling": 0.18876481572013235,
+      "certified_fraction": 0.99375,
+      "certified_rows": 477,
+      "refused_fraction": 0.006249999999999978,
+      "refused_rows": 3,
+      "rows": 480,
+      "violations_among_certified": 0
+    },
+    "separated": {
+      "ceiling": 0.18876481572013235,
+      "certified_fraction": 0.95,
+      "certified_rows": 456,
+      "refused_fraction": 0.050000000000000044,
+      "refused_rows": 24,
+      "rows": 480,
+      "violations_among_certified": 0
+    },
+    "status": "descriptive_validation_q95_not_preregistered"
+  },
+  "columns": {
+    "age": null,
+    "curvature": "curvature_min",
+    "displacement": "horizon_loss_displacement",
+    "gradient": "gradient_norm",
+    "hidden": null,
+    "identifier": "episode_id",
+    "joint": "certificate_oracle_horizon",
+    "omega": "omega_norm_reconstructed",
+    "raw": "raw_graph_drift",
+    "rollout": "rollout_lipschitz",
+    "separated": "certificate_routecert_frozen_calibration",
+    "split": "split",
+    "z": "z_norm"
+  },
+  "created_utc": "2026-07-27T01:59:37.839212+00:00",
+  "curvature_verifiability": {
+    "claim_boundary": "A precomputed local minimum does not by itself verify the entire unknown posterior segment.",
+    "column": "curvature_min",
+    "status": "LOCAL_OR_PRECOMPUTED_LOWER_BOUND_ONLY"
+  },
+  "decision": "PASS_DEVELOPMENT_REVIEWER_CLOSURE_AUDIT",
+  "episode_table": "${PACKAGE_ROOT}/results/realworld_metr_la/traffic_routecert_v4_prelockbox_n1440/traffic_routecert_v4_episode_contract.csv",
+  "finite_sample": {
+    "claim_boundary": "No beta-mixing envelope is inferred from a moving-block bootstrap. Fill the contract only with independently justified upper bounds.",
+    "contract": {
+      "beta_at_gap_upper": null,
+      "calibration_failure_probability": null,
+      "gap": null,
+      "notes": "Do not fill from the protected outcome. Every value must be an independently justified upper bound frozen before protected evaluation.",
+      "num_blocks": null,
+      "other_budget_miss_probability_upper": null,
+      "transport_miss_probability_upper": null
+    },
+    "empirical_zero_violation_reference": {
+      "iid_zero_violation_upper": 0.006221673636624847,
+      "one_sided_confidence_level": 0.95,
+      "rows": 480,
+      "scope": "binomial reference only; dependence requires the mixing contract below",
+      "violations": 0
+    },
+    "missing_fields": [
+      "calibration_failure_probability",
+      "num_blocks",
+      "gap",
+      "beta_at_gap_upper",
+      "transport_miss_probability_upper",
+      "other_budget_miss_probability_upper"
+    ],
+    "status": "REFUSE_FORMAL_MIXING_GUARANTEE"
+  },
+  "hard_checks": {
+    "all_selected_values_finite": true,
+    "joint_zero_violations_if_available": true,
+    "no_full_freshgnn_or_rest_claim": true,
+    "no_natural_nonidentity_claim_inferred": true,
+    "no_protected_split_without_authorization": true,
+    "required_episode_columns_resolved": true,
+    "separated_zero_violations": true
+  },
+  "joint_certificate": {
+    "bound": {
+      "max": 0.2112115921993486,
+      "median": 0.005665287164293752,
+      "min": 0.0,
+      "q05": 0.0,
+      "q25": 0.0,
+      "q75": 0.05192089474557563,
+      "q95": 0.11297451269480266
+    },
+    "bound_over_displacement_positive_rows": {
+      "max": 556571.769200458,
+      "median": 746.8285649038966,
+      "min": 22.2549721782265,
+      "q05": 86.61857141234836,
+      "q25": 307.5786839305499,
+      "q75": 1987.793114677793,
+      "q95": 14958.50957220041
+    },
+    "coverage": 1.0,
+    "displacement": {
+      "max": 0.003945572300352938,
+      "median": 1.198930779711116e-06,
+      "min": 0.0,
+      "q05": 0.0,
+      "q25": 0.0,
+      "q75": 2.7795239384648118e-05,
+      "q95": 0.00028398116313936827
+    },
+    "displacement_over_bound": {
+      "max": 0.04493377893225882,
+      "median": 9.036751327070824e-05,
+      "min": 0.0,
+      "q05": 0.0,
+      "q25": 0.0,
+      "q75": 0.0015028728082528097,
+      "q95": 0.00734294317563069
+    },
+    "log10_bound_over_displacement_positive_rows": {
+      "max": 5.7455211739861705,
+      "median": 2.8732163303497136,
+      "min": 1.3474270556910977,
+      "q05": 1.9374565620305733,
+      "q25": 2.4879558254993057,
+      "q75": 3.2981974294408367,
+      "q95": 4.172390143290941
+    },
+    "positive_displacement_rows": 258,
+    "rows": 480,
+    "slack_bound_minus_displacement": {
+      "max": 0.21111016087618795,
+      "median": 0.005654663160834192,
+      "min": 0.0,
+      "q05": 0.0,
+      "q25": 0.0,
+      "q75": 0.05187018990139453,
+      "q95": 0.11285732001035646
+    },
+    "violations": 0,
+    "zero_bound_positive_displacement_rows": 0,
+    "zero_displacement_rows": 222
+  },
+  "natural_nonidentity_full_certificate": {
+    "reason": "No naturally occurring entity birth/death or independently identified nonidentity correspondence was supplied.",
+    "status": "NOT_TESTED"
+  },
+  "projector_diagnostics": {
+    "claim_boundary": "Spectral diagnostics do not establish uniqueness of Pi; Pi must be derived and frozen by the declared downstream mechanism.",
+    "projector_matrices_found": 16,
+    "status": "NUMERIC_PROJECTOR_DIAGNOSTICS_AVAILABLE"
+  },
+  "refresh_policy": {
+    "claim_boundary": "FreshGNN-inspired and REST-inspired rows are equal-budget criteria, not reimplementations of their training systems.",
+    "policies": [
+      "gradient_stability",
+      "raw_graph_drift",
+      "rest_inspired_periodic_refresh",
+      "routecert_joint",
+      "routecert_separated",
+      "state_realized_omega",
+      "task_visible_z"
+    ],
+    "rows": 35,
+    "score_sources": {
+      "gradient_stability": "gradient_norm",
+      "raw_graph_drift": "raw_graph_drift",
+      "routecert_joint": "certificate_oracle_horizon",
+      "routecert_separated": "certificate_routecert_frozen_calibration",
+      "state_realized_omega": "omega_norm_reconstructed",
+      "task_visible_z": "z_norm"
+    }
+  },
+  "rows": 480,
+  "scope": "exposed development-validation mechanism audit; policy counterfactuals are not natural forecasting or lockbox results",
+  "self_test_fixture": null,
+  "separated_certificate": {
+    "bound": {
+      "max": 0.3026435135972108,
+      "median": 0.07904657381175002,
+      "min": 0.03137988757054057,
+      "q05": 0.04813486446508599,
+      "q25": 0.06296613765455764,
+      "q75": 0.11955320688733523,
+      "q95": 0.18876481572013243
+    },
+    "bound_over_displacement_positive_rows": {
+      "max": 6385716.801970422,
+      "median": 4183.294993980089,
+      "min": 58.884422459554706,
+      "q05": 291.43542062311604,
+      "q25": 1399.6328257229202,
+      "q75": 13420.918857952744,
+      "q95": 70458.47696177993
+    },
+    "coverage": 1.0,
+    "displacement": {
+      "max": 0.003945572300352938,
+      "median": 1.198930779711116e-06,
+      "min": 0.0,
+      "q05": 0.0,
+      "q25": 0.0,
+      "q75": 2.7795239384648118e-05,
+      "q95": 0.00028398116313936827
+    },
+    "displacement_over_bound": {
+      "max": 0.016982420107573594,
+      "median": 1.7717698995384394e-05,
+      "min": 0.0,
+      "q05": 0.0,
+      "q25": 0.0,
+      "q75": 0.0002904637986615561,
+      "q95": 0.00213513038330871
+    },
+    "log10_bound_over_displacement_positive_rows": {
+      "max": 6.805209654249035,
+      "median": 3.621518375964464,
+      "min": 1.7700004198358104,
+      "q05": 2.4637219840940476,
+      "q25": 3.1460140371567116,
+      "q75": 4.127719974925592,
+      "q95": 4.845955915235764
+    },
+    "positive_displacement_rows": 258,
+    "rows": 480,
+    "slack_bound_minus_displacement": {
+      "max": 0.30254208227405016,
+      "median": 0.07902492785118716,
+      "min": 0.03137988757054057,
+      "q05": 0.04813486446508599,
+      "q25": 0.06295864302511134,
+      "q75": 0.11950993580090935,
+      "q95": 0.18857870099233004
+    },
+    "violations": 0,
+    "zero_bound_positive_displacement_rows": 0,
+    "zero_displacement_rows": 222
+  },
+  "split": "validation"
+}

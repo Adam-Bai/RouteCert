@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-07-19T08:44:43.124372+00:00",
+  "experiment": "E9-E nonsmooth strongly-monotone posterior bound",
+  "failures": 0,
+  "maximum_stationarity_error": 6.319347861676024e-16,
+  "mean_solution_zero_fraction": 0.12930723905723904,
+  "minimum_bound_slack": 0.6341354603681013,
+  "passed": true,
+  "replicates": 300,
+  "rows": 300
+}

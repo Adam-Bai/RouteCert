@@ -1,0 +1,163 @@
+{
+  "algorithm_metrics_holdout": {
+    "native": {
+      "balanced_brier": 0.2019343642946071,
+      "balanced_log_loss": 0.5911436627170916,
+      "mrr": 0.11871674632259495
+    },
+    "routecert": {
+      "balanced_brier": 0.21137509183596617,
+      "balanced_log_loss": 0.6122745172017722,
+      "mrr": 0.06812836739902246
+    },
+    "same_lambda_nonstructural": {
+      "balanced_brier": 0.20507934555209037,
+      "balanced_log_loss": 0.5982185051453388,
+      "mrr": 0.07379047258746017
+    }
+  },
+  "bootstrap": {
+    "batches": 25,
+    "block_length": 5,
+    "primary_family": [
+      "risk_model_mse_gain",
+      "risk_model_aurc_reduction"
+    ],
+    "replicates": 5000,
+    "risk_model_aurc_delta": {
+      "ci_lower_95": 5.220594486504693e-05,
+      "ci_upper_95": 0.0002633606751272471,
+      "favorable_fraction": 0.0018,
+      "holm_p": 1.0,
+      "p_one_sided": 0.9982003599280144,
+      "point": 0.00016260400214662685
+    },
+    "risk_model_mse_gain": {
+      "ci_lower_95": -9.266019812435617e-06,
+      "ci_upper_95": 2.3111052252675197e-06,
+      "favorable_fraction": 0.1204,
+      "holm_p": 1.0,
+      "p_one_sided": 0.879624075184963,
+      "point": -3.2113002578549633e-06
+    },
+    "seed": 20260721,
+    "structural_log_loss_gain": {
+      "ci_lower_95": -0.016361772039296726,
+      "ci_upper_95": -0.011416574567694236,
+      "favorable_fraction": 0.0,
+      "p_one_sided_descriptive": 1.0,
+      "point": -0.014056012056433252,
+      "status": "preserved_direct-action_boundary_not_primary"
+    }
+  },
+  "created_utc": "2026-07-20T14:59:18.370840+00:00",
+  "decision": "BOUNDARY_TGB_TASK_PROJECTED_CERTIFICATE_NO_INCREMENT",
+  "environment": {
+    "cuda_available": false,
+    "device_requested": "cpu",
+    "python": "3.13.9",
+    "torch": "2.11.0+cu128"
+  },
+  "go_checks": {
+    "direct_action_no_go_preserved_not_repurposed_as_gate": true,
+    "task_projected_risk_aurc_block_ci_negative": false,
+    "task_projected_risk_aurc_delta_negative": false,
+    "task_projected_risk_mse_block_ci_positive": false,
+    "task_projected_risk_mse_gain_positive": false
+  },
+  "primary_deltas": {
+    "augmented_minus_baseline_aurc": 0.00016260400214662685,
+    "augmented_risk_mse_gain": -3.2113002578549633e-06,
+    "full_balanced_log_loss_gain": -0.02113085448468055,
+    "structural_balanced_log_loss_gain": -0.014056012056433365
+  },
+  "protected_data_access": {
+    "protected_negatives_loaded": false,
+    "protected_performance_read": false,
+    "protected_signal_loaded": false,
+    "validation_negatives_loaded": true
+  },
+  "protocol_manifest_errors": [],
+  "replay_audit": {
+    "adjoint_identity_relative_error_max": 9.361038771310392e-06,
+    "frozen_capacity": 9227,
+    "loaded_negative_sets": [
+      "val"
+    ],
+    "maximum_validation_negative_node": 9226,
+    "official_negative_candidates_excluded_from_mechanism_posterior": true,
+    "posterior_bound_violations": 0,
+    "stationarity_max": 9.094947017729282e-13,
+    "validation_batches": 119,
+    "validation_rows": 23621
+  },
+  "risk_metrics_holdout": {
+    "augmented": {
+      "alpha": 100.0,
+      "aurc": 0.5578338941972149,
+      "mse": 0.0031920208714435253,
+      "risk_at_20": 0.5421027580996295,
+      "risk_at_50": 0.5545061150649616,
+      "risk_at_80": 0.5746229613245691
+    },
+    "baseline": {
+      "alpha": 100.0,
+      "aurc": 0.5576712901950682,
+      "mse": 0.0031888095711856703,
+      "risk_at_20": 0.5421814717526482,
+      "risk_at_50": 0.5545028397280016,
+      "risk_at_80": 0.574833833966974
+    },
+    "secondary_augmented": {
+      "alpha": 10.0,
+      "aurc": 0.5581005408995614,
+      "mse": 0.003146160168359822,
+      "risk_at_20": 0.5424967891783399,
+      "risk_at_50": 0.5544467434712522,
+      "risk_at_80": 0.5741550779603268
+    }
+  },
+  "role_rows": {
+    "development_assessment": 4821,
+    "development_fit": 14200,
+    "development_select": 4600
+  },
+  "scope": "Official tgbl-wiki validation-only exploratory task projection after the preserved v1 NO-GO; no protected negative samples or protected performance read",
+  "source_v1_no_go": {
+    "decision": "BOUNDARY_TGB_NATURAL_LINK_RISK_CALIBRATION_NO_GO",
+    "manifest_valid": true,
+    "primary_deltas": {
+      "augmented_minus_baseline_aurc": -1.5904756213158677e-06,
+      "augmented_risk_mse_gain": 6.014147537619641e-09,
+      "full_balanced_log_loss_gain": -0.02113085448468055,
+      "structural_balanced_log_loss_gain": -0.014056012056433365
+    },
+    "summary_sha256": "63c4afb767ff512dc292c22a2bd357c62313b01ec008770e034dfd97cc1de37c"
+  },
+  "task_projection_self_test": {
+    "maximum_common_permutation_error": 5.551115123125783e-17,
+    "passed": true
+  },
+  "technical_checks": {
+    "adjoint_identity_within_tolerance": true,
+    "all_metrics_finite": true,
+    "all_task_projected_features_finite": true,
+    "chronological_partitions_nonempty": true,
+    "negative_candidates_excluded_from_mechanism_posterior": true,
+    "negative_ids_within_frozen_capacity": true,
+    "no_protected_negative_set_loaded": true,
+    "no_protected_performance_read": true,
+    "only_validation_negative_set_loaded": true,
+    "posterior_bound_zero_violations": true,
+    "protocol_manifest_valid": true,
+    "stationarity_within_tolerance": true,
+    "task_projection_common_permutation_invariant": true,
+    "task_projection_label_free_and_candidate_symmetric": true,
+    "v1_no_go_decision_preserved": true,
+    "v1_no_go_manifest_valid": true,
+    "validation_rows_expected": true
+  },
+  "v1_manifest_errors": [],
+  "validation_batches": 119,
+  "validation_rows": 23621
+}

@@ -1,0 +1,13 @@
+{
+  "DEVELOPMENT_STATUS.md": "c6ac4fd40d7eaef5cc014d687cbcbcc71583be58f196348e66294f44dac73450",
+  "DEVELOPMENT_TASK_PROJECTED_MODEL.json": "7c4a76e843f76dac05df2459d825dbadfaef6b67ef8df31377dc3548b4c18039",
+  "bootstrap_replicates.csv": "9e97075c42d17ec5cafea246fc668ad6828dd6950d3f971579e54504067d4fcd",
+  "development_assessment_query_predictions.csv": "3cce9d651a674f95ef4ec130530e1482bcb026a3593394f5cd68868263a4220e",
+  "development_assessment_risk_coverage_curves.csv": "c91eed3fbaa4224cae43fb6e73d04cea8f1c24ebd9ce85e4d38812bc5e6a6add",
+  "ridge_alpha_selection.csv": "91dded573ebd18d61deb5454094d574799530047487ed40d32e2440e14ece84a",
+  "run.log": "555849798e77794d923ba3f28b1dc44c3e40eaa6b816eecd072921d6dc36cace",
+  "source_sha256.json": "a32d734dd9d33bc2b9dcdcd5f980bfc0a045500b10c9efcb017773c23753a389",
+  "summary.json": "277e98de4ba60a4314e9e38b3e17ede1a7040a56c68cca6a6bb32453426c3bd7",
+  "validation_batch_metrics.csv": "530a4756fa662036580483171c5de7752524051294f816db8f224f28e136e49f",
+  "validation_query_metrics.csv": "bf8564d3a0e8ec4509744e7e089f270f472dec241ab700222e84e15c466ffbf4"
+}

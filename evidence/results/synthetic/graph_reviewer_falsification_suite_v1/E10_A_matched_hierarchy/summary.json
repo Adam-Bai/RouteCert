@@ -1,0 +1,40 @@
+{
+  "cancellation_maximum_complete_gradient": 0.0,
+  "cancellation_maximum_displacement": 0.0,
+  "complete_gradient_task_pair_accuracy": 1.0,
+  "created_utc": "2026-07-19T19:35:28.164926+00:00",
+  "experiment": "E10-A seven-cell matched graph-reviewer falsification",
+  "interpretation": "Raw graph drift, operator norm, and evidence norm are exactly matched between task-null and task-visible instances. Only the task pullback z separates them; only b+z handles cancellation.",
+  "legal_raw_drift_alarm_fraction": 1.0,
+  "legal_routecert_false_alarm_fraction": 0.0,
+  "matched_metric_maximum_errors": {
+    "curvature_max": 0.0,
+    "curvature_min": 0.0,
+    "head_norm": 0.0,
+    "omega_norm": 0.0,
+    "operator_defect_fro": 0.0,
+    "operator_defect_op": 0.0,
+    "raw_graph_drift_fro": 0.0,
+    "raw_graph_drift_op": 0.0
+  },
+  "mechanism_off_maximum_certificate": 0.0,
+  "omega_task_pair_accuracy": 0.5,
+  "operator_defect_task_pair_accuracy": 0.5,
+  "passed": true,
+  "posterior_bound_violations": 0,
+  "raw_drift_task_pair_accuracy": 0.5,
+  "regimes": [
+    "cancellation",
+    "evidence_null",
+    "legal_transport",
+    "mechanism_off",
+    "reference_only",
+    "task_null",
+    "task_visible"
+  ],
+  "replicates": 200,
+  "rows": 4200,
+  "task_null_maximum_z": 0.0,
+  "task_visible_minimum_z": 0.015626614760590646,
+  "z_task_pair_accuracy": 1.0
+}

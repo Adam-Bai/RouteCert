@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-07-19T08:44:43.098748+00:00",
+  "experiment": "E9-D sharp certificate-to-decision sensitivity",
+  "failures": 0,
+  "maximum_action_equality_error": 3.552713678800501e-15,
+  "maximum_regret_equality_error": 2.0539125955565396e-14,
+  "passed": true,
+  "replicates": 300,
+  "rows": 300
+}

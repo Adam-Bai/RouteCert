@@ -1,0 +1,111 @@
+{
+  "alignment": {
+    "omega_hidden_positive_block_fraction": 1.0,
+    "omega_hidden_valid_blocks": 54,
+    "omega_to_hidden_update_spearman": 0.7417484712399965,
+    "task_alignment_positive_block_fraction": 0.9814814814814815,
+    "task_alignment_valid_blocks": 54,
+    "task_z_to_task_hidden_update_spearman": 0.7070100834507613,
+    "z_hidden_cosine_median": -0.1068071648478508,
+    "z_hidden_positive_block_fraction": 0.9629629629629629,
+    "z_hidden_valid_blocks": 54,
+    "z_to_hidden_update_spearman": 0.7272932717000512
+  },
+  "anchor_stride": 12,
+  "anchors": 650,
+  "backend_checks": {
+    "actual_operator_and_state_exported": true,
+    "defect_hidden_block_consistency": true,
+    "defect_hidden_pooled_alignment": true,
+    "material_graph_counterfactual_effect": true,
+    "source_model_passed": true
+  },
+  "backend_passed": true,
+  "bootstrap": {
+    "omega_to_hidden": {
+      "block_length": 12,
+      "ci_lower_95": 0.6897794699135473,
+      "ci_upper_95": 0.7827729587992851,
+      "mean": 0.7385589108567828,
+      "positive_fraction": 1.0,
+      "replicates_finite": 5000,
+      "replicates_requested": 5000,
+      "seed": 20260722
+    },
+    "task_z_to_task_update": {
+      "block_length": 12,
+      "ci_lower_95": 0.6567846855629249,
+      "ci_upper_95": 0.7490762442154209,
+      "mean": 0.7054841882064804,
+      "positive_fraction": 1.0,
+      "replicates_finite": 5000,
+      "replicates_requested": 5000,
+      "seed": 20260724
+    },
+    "z_to_hidden": {
+      "block_length": 12,
+      "ci_lower_95": 0.6738176525707376,
+      "ci_upper_95": 0.7679133432399078,
+      "mean": 0.7248280998468221,
+      "positive_fraction": 1.0,
+      "replicates_finite": 5000,
+      "replicates_requested": 5000,
+      "seed": 20260723
+    }
+  },
+  "claim_boundary": "This is a mechanism gate, not a forecasting, risk, selective-risk, or protected-lockbox result.",
+  "created_utc": "2026-07-22T22:17:36.861864+00:00",
+  "decision": "GO_REUSE_PEMS_BAY_NATIVE_POSTERIOR_ADAPTER_FIT_ONLY",
+  "descriptive": {
+    "graph_prediction_median_abs_effect": 0.048377834260463715,
+    "hidden_update_median_fro": 25.061641693115234,
+    "omega_median_fro": 2.8571829795837402,
+    "operator_defect_median_fro": 0.938575267791748,
+    "z_median_fro": 2.2893075942993164
+  },
+  "geometry": "Pi=I and nu=1 for the mechanism gate",
+  "hard_checks": {
+    "all_exported_arrays_finite": true,
+    "exact_algebra_dimensions_valid": true,
+    "no_future_target_or_performance_evaluated": true,
+    "nonoverlapping_anchor_stride_not_shorter_than_horizon": true,
+    "only_adapter_fit_signal_read": true,
+    "source_checkpoint_hash_matches": true,
+    "source_data_manifest_valid": true,
+    "source_graph_hash_matches": true,
+    "source_model_manifest_valid": true,
+    "source_model_script_hash_matches": true
+  },
+  "mechanism_pairs": 649,
+  "native_posterior_checks": {
+    "pullback_hidden_block_consistency": true,
+    "pullback_hidden_pooled_alignment": true
+  },
+  "native_posterior_passed": true,
+  "next_action": "Freeze the native posterior geometry, then evaluate field closure on adapter_validation without retuning.",
+  "operator": "actual learned symmetric dynamic propagation; L=I-S",
+  "scope": "PEMS-BAY adapter_fit-only mechanism audit; no future target, adapter-validation, calibration, lockbox signal, or performance read",
+  "signal_access": {
+    "adapter_calibration_signal_read": false,
+    "adapter_validation_signal_read": false,
+    "dataset": "/data/block0_values",
+    "future_forecasting_target_constructed": false,
+    "global_slice_end_exclusive": 36470,
+    "global_slice_start_inclusive": 28670,
+    "lockbox_signal_read": false,
+    "maximum_signal_index_read": 36469,
+    "model_train_signal_read": false,
+    "performance_endpoint_evaluated": false,
+    "role": "adapter_fit"
+  },
+  "source_model_decision_preserved": "FROZEN_PEMS_BAY_DYNAMIC_GRAPH_MEMORY_MODEL_TRAIN_ONLY",
+  "state": "frozen task model node_state",
+  "thresholds": {
+    "block_length": 12,
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20260722,
+    "pooled_spearman": 0.1,
+    "positive_block_fraction": 0.6
+  },
+  "transport": "stable sensor identity P=I"
+}

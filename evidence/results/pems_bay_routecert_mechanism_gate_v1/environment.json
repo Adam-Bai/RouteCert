@@ -1,0 +1,11 @@
+{
+  "h5py": "3.16.0",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.17.0-40-generic-x86_64-with-glibc2.39",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "script": "${PACKAGE_ROOT}/implementation/192_audit_pems_bay_routecert_mechanism_gate_v1.py",
+  "script_sha256": "9fa424ccc653a012aa608312c9a47fc034a33903a833820e9ae64d0b3d783128",
+  "source_checkpoint_sha256": "f9079a9ddcc661924e48c140adcdd23cc6283ad4df723eb35c25b5f7fe18881e",
+  "source_model_script_sha256": "5fc9f6506df4629a25a006daf7195c8adb8515b6aa94b4fe8f6d9e423bfd8e26",
+  "torch": "2.11.0+cu128"
+}

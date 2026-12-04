@@ -1,0 +1,172 @@
+{
+  "E10_A": {
+    "cancellation_maximum_complete_gradient": 0.0,
+    "cancellation_maximum_displacement": 0.0,
+    "complete_gradient_task_pair_accuracy": 1.0,
+    "created_utc": "2026-07-19T14:59:05.045214+00:00",
+    "experiment": "E10-A seven-cell matched graph-reviewer falsification",
+    "interpretation": "Raw graph drift, operator norm, and evidence norm are exactly matched between task-null and task-visible instances. Only the task pullback z separates them; only b+z handles cancellation.",
+    "legal_raw_drift_alarm_fraction": 1.0,
+    "legal_routecert_false_alarm_fraction": 0.0,
+    "matched_metric_maximum_errors": {
+      "curvature_max": 0.0,
+      "curvature_min": 0.0,
+      "head_norm": 0.0,
+      "omega_norm": 0.0,
+      "operator_defect_fro": 0.0,
+      "operator_defect_op": 0.0,
+      "raw_graph_drift_fro": 0.0,
+      "raw_graph_drift_op": 0.0
+    },
+    "mechanism_off_maximum_certificate": 0.0,
+    "omega_task_pair_accuracy": 0.5,
+    "operator_defect_task_pair_accuracy": 0.5,
+    "passed": true,
+    "posterior_bound_violations": 0,
+    "raw_drift_task_pair_accuracy": 0.5,
+    "regimes": [
+      "cancellation",
+      "evidence_null",
+      "legal_transport",
+      "mechanism_off",
+      "reference_only",
+      "task_null",
+      "task_visible"
+    ],
+    "replicates": 200,
+    "rows": 4200,
+    "task_null_maximum_z": 0.0,
+    "task_visible_minimum_z": 0.015626614760590646,
+    "z_task_pair_accuracy": 1.0
+  },
+  "E10_B": {
+    "created_utc": "2026-07-19T14:59:05.186351+00:00",
+    "experiment": "E10-B correspondence-to-posterior sharp minimax",
+    "failures": 0,
+    "interpretation": "The two transports agree on the transported state but disagree on transported relational evidence. The sharp TV lower bound therefore propagates to the mechanism-aligned posterior.",
+    "lower_bound": "||z0-z1|| * (1-TV) / (2M)",
+    "maximum_curvature_equality_error": 0.0,
+    "maximum_sharp_equality_error": 0.0,
+    "maximum_state_transport_error": 0.0,
+    "minimum_estimator_slack": 0.0,
+    "minimum_relation_transport_difference": 2.0,
+    "passed": true,
+    "replicates": 200,
+    "rows": 7000,
+    "tv_levels": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.95,
+      1.0
+    ]
+  },
+  "E10_C": {
+    "created_utc": "2026-07-19T14:59:05.524549+00:00",
+    "experiment": "E10-C rectangular transported-MPNN hidden-state bound",
+    "failures": 0,
+    "interpretation": "D_l H_s^l is the state-specific forcing term. Coordinate transports commute with ReLU, while soft transports require the explicit activation-transport residual.",
+    "legal_permutation_maximum_defect": 0.0,
+    "legal_permutation_maximum_hidden_error": 4.0436549343196473e-16,
+    "minimum_one_step_slack": -4.0436549343196473e-16,
+    "minimum_unrolled_slack": -4.0436549343196473e-16,
+    "nonsoft_maximum_activation_transport_residual": 0.0,
+    "passed": true,
+    "replicates": 200,
+    "requires_self_adjoint_operator": false,
+    "rows": 2400,
+    "soft_positive_activation_residual_fraction": 1.0,
+    "supports_rectangular_transport": true
+  },
+  "E10_D": {
+    "admitted_rows": 600,
+    "corrected_certificate_violations": 0,
+    "created_utc": "2026-07-19T14:59:05.602934+00:00",
+    "experiment": "E10-D operator-misspecification gate and corrected budget",
+    "failures": 0,
+    "gate_threshold": 0.1,
+    "interpretation": "A certificate using a misspecified operator is not silently reported. Exact z error restores the conditional bound, and the mechanism gate refuses operators beyond the frozen threshold.",
+    "maximum_admitted_mismatch_ratio": 0.0707106781186548,
+    "mechanism_off_placebo_location": "E10-A mechanism_off regime",
+    "minimum_refused_mismatch_ratio": 0.1414213562373095,
+    "naive_certificate_violations": 935,
+    "passed": true,
+    "refused_rows": 1200,
+    "replicates": 200,
+    "rows": 1800
+  },
+  "E10_E": {
+    "created_utc": "2026-07-19T14:59:05.639193+00:00",
+    "experiment": "E10-E functional-map objective and entity-semantic ambiguity",
+    "identity_maximum_anchor_cost": 0.0,
+    "interpretation": "Equal commutator objectives can hide different entity-level evidence effects. With repeated spectrum, a wrong automorphism can have zero commutator, so entity semantics require independent anchors or longitudinal identity.",
+    "maximum_equal_objective_difference": 0.0,
+    "minimum_equal_objective_evidence_difference": 0.30890385157876316,
+    "passed": true,
+    "replicates": 200,
+    "rows": 800,
+    "wrong_automorphism_maximum_commutator": 0.0,
+    "wrong_automorphism_minimum_anchor_cost": 1.4142135623730951,
+    "wrong_automorphism_minimum_transport_error": 2.0
+  },
+  "E10_F": {
+    "channels": [
+      16,
+      64
+    ],
+    "complexity_claim": "The implicit computation forms L_t(PH)-P(L_sH) without constructing dense D; storage is linear in sparse operator, transport, and state sizes. Wall-clock slopes are diagnostic.",
+    "created_utc": "2026-07-19T14:59:07.457983+00:00",
+    "degrees": [
+      8,
+      16
+    ],
+    "experiment": "E10-F sparse implicit rectangular scaling",
+    "failures": 0,
+    "loglog_slopes": [
+      {
+        "channels": "16",
+        "degree": "8",
+        "loglog_slope": 0.9972159101836631
+      },
+      {
+        "channels": "64",
+        "degree": "8",
+        "loglog_slope": 1.0072741577764612
+      },
+      {
+        "channels": "16",
+        "degree": "16",
+        "loglog_slope": 1.0020785061550213
+      },
+      {
+        "channels": "64",
+        "degree": "16",
+        "loglog_slope": 1.0042853737796091
+      }
+    ],
+    "maximum_dense_reconstruction_error": 6.107101566557652e-14,
+    "median_loglog_slope": 1.0031819399673152,
+    "minimum_dense_storage_advantage": 4.053211586901763,
+    "mode": "full",
+    "passed": true,
+    "rows": 28,
+    "sizes": [
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "timing_repeats": 3
+  },
+  "created_utc": "2026-07-19T14:59:07.460664+00:00",
+  "mode": "full",
+  "passed": true,
+  "replicates": 200,
+  "scope": "exact synthetic graph-reviewer falsification and algorithm checks only",
+  "seed": 20260719
+}

@@ -1,0 +1,24 @@
+{
+  "by_construction": {
+    "lower_bound_equality": {
+      "failures": 0,
+      "maximum_equality_error": 6.661338147750939e-16,
+      "maximum_stationarity_error": 4.611102534756203e-16,
+      "rows": 200
+    },
+    "upper_bound_equality": {
+      "failures": 0,
+      "maximum_equality_error": 2.6645352591003757e-15,
+      "maximum_stationarity_error": 1.4013130168871e-15,
+      "rows": 200
+    }
+  },
+  "created_utc": "2026-07-19T06:37:47.828441+00:00",
+  "experiment": "E8-D sharp posterior curvature constants",
+  "failures": 0,
+  "maximum_equality_error": 2.6645352591003757e-15,
+  "maximum_stationarity_error": 1.4013130168871e-15,
+  "passed": true,
+  "replicates": 200,
+  "rows": 400
+}

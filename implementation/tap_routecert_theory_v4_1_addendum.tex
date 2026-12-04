@@ -1,0 +1,98 @@
+\section{Task-Aligned Projected ROUTECERT}
+\label{sec:tap-routecert}
+
+The raw evidence defect may contain directions that are invisible to the
+downstream task.  We therefore make the projection step of ROUTECERT
+algorithmic.  Let $s_t=-L_t^*\Omega_t^-$ denote the unit structural correction
+and let $g_t=\mu_t^{\mathrm{target}}-P_t\mu_{t-1}$ be a matured correction
+available only on the fitting split.  For a $d$-channel state define the
+symmetric task-alignment operator
+\begin{equation}
+  A=\frac12\,\mathbb E_{\mathrm{fit}}
+  \left[s_t^*g_t+g_t^*s_t\right].
+\end{equation}
+For a preregistered rank $r$, TAP-ROUTECERT uses
+\begin{equation}
+  \widehat\Pi_r=\widehat B_r^*\widehat B_r,
+  \qquad
+  \widehat B_r\widehat B_r^*=I_r,
+\end{equation}
+where the rows of $\widehat B_r$ are the leading $r$ eigenvectors of the
+fit-only estimate $\widehat A$.  The rank is selected on validation and the
+projector is frozen before calibration.  Consequently
+$\widehat\Pi_r^2=\widehat\Pi_r$,
+$\|\widehat\Pi_r\|_{\mathrm{op}}=1$, and
+$\operatorname{tr}(\widehat\Pi_r)=r$; the degenerate solution
+$\Pi=0$ is not feasible.
+
+\begin{proposition}[Fixed-rank task-alignment optimality]
+Let $A=A^*$ have eigenvalues $\lambda_1\ge\cdots\ge\lambda_d$.  Then
+\begin{equation}
+  \Pi_r\in\arg\max_{\Pi=\Pi^*=\Pi^2,\ \operatorname{tr}(\Pi)=r}
+  \operatorname{tr}(\Pi A)
+\end{equation}
+is the orthogonal projector onto a leading $r$-dimensional eigenspace of
+$A$, and the optimum is $\sum_{j=1}^r\lambda_j$.
+\end{proposition}
+\begin{proof}
+Write $A=U\operatorname{diag}(\lambda_1,\ldots,\lambda_d)U^*$ and put
+$C=U^*\Pi U$.  Since $\Pi$ is a rank-$r$ orthogonal projector,
+$0\le C_{jj}\le1$ and $\sum_j C_{jj}=r$.  Hence
+$\operatorname{tr}(\Pi A)=\sum_j\lambda_jC_{jj}$ is maximized by assigning
+unit mass to the $r$ largest eigenvalues.  This is attained by their spectral
+projector.
+\end{proof}
+
+\begin{theorem}[Projector estimation enters the certificate]
+Suppose the population alignment operator has eigengap
+$\gamma_r=\lambda_r(A)-\lambda_{r+1}(A)>0$ and
+$\|\widehat A-A\|_{\mathrm{op}}\le\varepsilon_A<\gamma_r/2$.
+Then the leading spectral projectors satisfy the conservative bound
+\begin{equation}
+  \|\widehat\Pi_r-\Pi_r\|_{\mathrm{op}}
+  \le \frac{2\varepsilon_A}{\gamma_r}.
+\end{equation}
+For $z_t=\nu_tL_t^*\Pi_r\Omega_t^-$ and the plug-in quantity obtained by
+replacing every argument with its estimate, the contribution due only to
+projector learning obeys
+\begin{equation}
+  \|\widehat z_t-z_t\|
+  \le
+  \nu_t\|L_t\|_{\mathrm{op}}\|\Omega_t^-\|
+  \frac{2\varepsilon_A}{\gamma_r},
+\end{equation}
+and adds to the existing $L,P,\mu,\Pi,\nu$ perturbation budget.  Conditional
+on the frozen fitting and validation splits, the posterior-displacement and
+horizon-risk theorems of Theory V4 therefore remain valid with this enlarged
+$\epsilon_{z,t,\delta}$.
+\end{theorem}
+\begin{proof}
+The first claim is the Davis--Kahan spectral-projector perturbation bound.
+For the second, subtract the two structural gradients while holding all other
+arguments fixed and apply submultiplicativity.  The complete plug-in result
+follows by adding this term to the telescoping perturbation decomposition of
+Theory V4.  Sample splitting makes $\widehat\Pi_r$ fixed with respect to the
+calibration and lockbox analyses.
+\end{proof}
+
+\paragraph{Feature-coordinate covariance.}
+Under an orthogonal channel reparameterization $V$, the alignment operator
+becomes $VAV^*$, its spectral projector becomes $V\Pi_rV^*$, and the projected
+structural gradient transforms covariantly.  Thus task-subspace learning does
+not introduce a preferred channel coordinate system.
+
+\paragraph{Sparse algorithm.}
+TAP-ROUTECERT retains the four memorable operations
+\emph{Transport--Compare--Project--Calibrate}.  Project fitting costs
+$O(Nd^2+d^3)$ for $N$ fit states.  A rank-$r$ projected posterior requires
+$r$ sparse linear solves and has per-iteration cost
+$O(r\,\operatorname{nnz}(L_t))$.  The certificate itself is computed without
+forming the dense defect and costs
+$O((\operatorname{nnz}(L_{t-1})+\operatorname{nnz}(L_t)
++\operatorname{nnz}(P_t))d)$.
+
+\paragraph{Novelty boundary.}
+The contribution is not the algebraic commutator alone.  It is the combination
+of (i) evidence-specific transport incompatibility, (ii) a non-collapsing,
+task-optimal learned geometry, (iii) a spectral estimation error that enters
+the certificate, and (iv) a calibrated posterior-to-horizon-risk guarantee.

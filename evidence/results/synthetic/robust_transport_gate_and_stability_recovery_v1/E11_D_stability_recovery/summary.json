@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-07-20T03:28:03.136521+00:00",
+  "experiment": "E11-D graph-stability recovery and task contraction",
+  "maximum_recovery_error": 7.771561172376096e-16,
+  "median_state_to_uniform_ratio": 0.6347768500269136,
+  "median_task_to_state_ratio": 0.3173801103273963,
+  "passed": true,
+  "rows": 500,
+  "state_bound_violations": 0,
+  "task_bound_violations": 0
+}

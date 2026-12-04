@@ -1,0 +1,26 @@
+{
+  "channels": 1,
+  "checksum": 1022.8423427457826,
+  "microseconds_per_episode": {
+    "max": 151.6925625,
+    "median": 81.10146093750001,
+    "min": 74.64203125,
+    "q05": 78.3793921875,
+    "q25": 80.46236328125,
+    "q75": 81.616015625,
+    "q95": 82.56915
+  },
+  "nodes": 207,
+  "operator_nnz": {
+    "max": 5670.0,
+    "median": 5670.0,
+    "min": 5664.0,
+    "q05": 5668.0,
+    "q25": 5670.0,
+    "q75": 5670.0,
+    "q95": 5670.0
+  },
+  "repeats": 200,
+  "sampled_episodes": 64,
+  "scope": "CSR matrix-free TwoRoute and task pullback; dense D and operator construction excluded"
+}

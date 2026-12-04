@@ -1,0 +1,453 @@
+accelerate==1.13.0
+aiobotocore @ file://${LOCAL_PATH_REDACTED}
+aiodns @ file://${LOCAL_PATH_REDACTED}
+aiohappyeyeballs @ file:///croot/aiohappyeyeballs_1755769838153/work
+aiohttp @ file://${LOCAL_PATH_REDACTED}
+aioitertools @ file:///croot/aioitertools_1754313755021/work
+aiosignal @ file:///croot/aiosignal_1755870803324/work
+akracer==0.0.14
+akshare==1.18.60
+alabaster @ file:///work/perseverance-python-buildout/croot/alabaster_1728406272751/work
+altair @ file:///croot/altair_1743016723624/work
+anaconda-anon-usage @ file:///opt/miniconda3/conda-bld/anaconda-anon-usage_1764636648062/work
+anaconda-auth @ file://${LOCAL_PATH_REDACTED}
+anaconda-catalogs @ file://${LOCAL_PATH_REDACTED}
+anaconda-cli-base @ file://${LOCAL_PATH_REDACTED}
+anaconda-client @ file://${LOCAL_PATH_REDACTED}
+anaconda-navigator @ file://${LOCAL_PATH_REDACTED}
+anaconda-project @ file:///croot/anaconda-project_1746215289992/work
+annotated-types @ file://${LOCAL_PATH_REDACTED}
+anyio @ file://${LOCAL_PATH_REDACTED}
+appdirs==1.4.4
+archspec @ file://${LOCAL_PATH_REDACTED}
+argon2-cffi @ file:///opt/conda/conda-bld/argon2-cffi_1645000214183/work
+argon2-cffi-bindings @ file://${LOCAL_PATH_REDACTED}
+args==0.1.0
+arrow @ file://${LOCAL_PATH_REDACTED}
+astroid @ file://${LOCAL_PATH_REDACTED}
+astropy @ file://${LOCAL_PATH_REDACTED}
+astropy-iers-data @ file://${LOCAL_PATH_REDACTED}
+asttokens @ file:///croot/asttokens_1743630435401/work
+async-lru @ file://${LOCAL_PATH_REDACTED}
+asyncssh @ file://${LOCAL_PATH_REDACTED}
+atomicwrites==1.4.0
+attrs @ file://${LOCAL_PATH_REDACTED}
+Automat @ file:///croot/automat_1743532562209/work
+autopep8 @ file:///croot/autopep8_1708962882016/work
+awscli==1.45.34
+babel @ file://${LOCAL_PATH_REDACTED}
+bcrypt @ file://${LOCAL_PATH_REDACTED}
+beautifulsoup4 @ file:///croot/beautifulsoup4-split_1756453090369/work
+binaryornot @ file:///tmp/build/80754af9/binaryornot_1617751525010/work
+black @ file://${LOCAL_PATH_REDACTED}
+bleach @ file://${LOCAL_PATH_REDACTED}
+blinker @ file:///croot/blinker_1737448726027/work
+blosc2==4.5.1
+bokeh @ file://${LOCAL_PATH_REDACTED}
+boltons @ file:///croot/boltons_1751383775419/work
+botocore==1.43.34
+Bottleneck @ file://${LOCAL_PATH_REDACTED}
+brotlicffi @ file://${LOCAL_PATH_REDACTED}
+cachetools @ file:///croot/cachetools_1738224668060/work
+cattrs @ file://${LOCAL_PATH_REDACTED}
+certifi @ file://${LOCAL_PATH_REDACTED}
+cffi @ file://${LOCAL_PATH_REDACTED}
+chardet @ file:///croot/chardet_1755516360657/work
+charset-normalizer @ file://${LOCAL_PATH_REDACTED}
+click @ file:///croot/click_1754477934456/work
+clint==0.5.1
+cloudpickle @ file:///croot/cloudpickle_1751309439603/work
+colorama==0.4.6
+colorcet @ file:///work/perseverance-python-buildout/croot/colorcet_1728398671655/work
+comm @ file://${LOCAL_PATH_REDACTED}
+conda @ file://${LOCAL_PATH_REDACTED}
+conda-anaconda-telemetry @ file:///croot/conda-anaconda-telemetry_1755883788794/work
+conda-anaconda-tos @ file:///croot/conda-anaconda-tos_1755123313635/work
+conda-build @ file://${LOCAL_PATH_REDACTED}
+conda-content-trust @ file:///work/perseverance-python-buildout/croot/conda-content-trust_1728487058234/work
+conda-libmamba-solver @ file:///C:/miniconda3/conda-bld/conda-libmamba-solver_1764245615235/work/src
+conda-pack @ file:///croot/conda-pack_1752674263201/work
+conda-package-handling @ file://${LOCAL_PATH_REDACTED}
+conda-repo-cli @ file:///croot/conda-repo-cli_1755793040148/work
+conda_index @ file://${LOCAL_PATH_REDACTED}
+conda_package_streaming @ file://${LOCAL_PATH_REDACTED}
+constantly @ file:///work/perseverance-python-buildout/croot/constantly_1728398697630/work
+contourpy @ file://${LOCAL_PATH_REDACTED}
+cookiecutter @ file:///croot/cookiecutter_1751313970804/work
+cryptography @ file://${LOCAL_PATH_REDACTED}
+cssselect @ file:///work/perseverance-python-buildout/croot/cssselect_1728396027002/work
+cuda-bindings==12.9.4
+cuda-pathfinder==1.2.2
+cuda-toolkit==12.8.1
+curl_cffi==0.15.0
+cycler @ file:///tmp/build/80754af9/cycler_1637851556182/work
+dask @ file://${LOCAL_PATH_REDACTED}
+datashader @ file:///croot/datashader_1756381952525/work
+debugpy @ file://${LOCAL_PATH_REDACTED}
+decorator @ file://${LOCAL_PATH_REDACTED}
+defusedxml @ file:///tmp/build/80754af9/defusedxml_1615228127516/work
+diff-match-patch @ file://${LOCAL_PATH_REDACTED}
+dill @ file://${LOCAL_PATH_REDACTED}
+distributed @ file://${LOCAL_PATH_REDACTED}
+distro @ file:///work/perseverance-python-buildout/croot/distro_1728396110052/work
+docstring-to-markdown @ file://${LOCAL_PATH_REDACTED}
+docutils==0.19
+einops==0.8.2
+et_xmlfile @ file:///croot/et_xmlfile_1756462486635/work
+evalidate @ file:///croot/evalidate_1743605997870/work
+executing @ file://${LOCAL_PATH_REDACTED}
+fastjsonschema @ file://${LOCAL_PATH_REDACTED}
+filelock @ file://${LOCAL_PATH_REDACTED}
+flake8 @ file:///work/perseverance-python-buildout/croot/flake8_1728399191681/work
+Flask @ file:///croot/flask_1756453126864/work
+flatbuffers==25.12.19
+fonttools @ file://${LOCAL_PATH_REDACTED}
+frozendict @ file://${LOCAL_PATH_REDACTED}
+frozenlist @ file://${LOCAL_PATH_REDACTED}
+fsspec @ file://${LOCAL_PATH_REDACTED}
+gdown==6.1.0
+gitdb @ file:///croot/gitdb_1753362118172/work
+GitPython @ file://${LOCAL_PATH_REDACTED}
+gmpy2 @ file:///croot/gmpy2_1738085463648/work
+greenlet @ file://${LOCAL_PATH_REDACTED}
+h11 @ file://${LOCAL_PATH_REDACTED}
+h5py==3.16.0
+HeapDict @ file://${LOCAL_PATH_REDACTED}
+hf-xet==1.4.3
+holoviews @ file://${LOCAL_PATH_REDACTED}
+html5lib @ file://${LOCAL_PATH_REDACTED}
+httpcore @ file:///croot/httpcore_1748526048470/work
+httpx @ file://${LOCAL_PATH_REDACTED}
+huggingface_hub==1.16.1
+hvplot @ file://${LOCAL_PATH_REDACTED}
+hyperlink @ file:///tmp/build/80754af9/hyperlink_1610130746837/work
+idna @ file://${LOCAL_PATH_REDACTED}
+ImageIO @ file://${LOCAL_PATH_REDACTED}
+imagesize @ file:///work/perseverance-python-buildout/croot/imagesize_1728396505813/work
+imbalanced-learn @ file:///croot/imbalanced-learn_1756460240467/work
+importlib_metadata @ file://${LOCAL_PATH_REDACTED}
+incremental @ file:///croot/incremental_1743512672142/work
+inflection @ file:///work/perseverance-python-buildout/croot/inflection_1728399544508/work
+iniconfig @ file:///croot/iniconfig_1752653729464/work
+intake @ file:///croot/intake_1752749524730/work
+intervaltree @ file://${LOCAL_PATH_REDACTED}
+ipykernel @ file://${LOCAL_PATH_REDACTED}
+ipympl @ file:///croot/ipympl_1752060836338/work
+ipython @ file://${LOCAL_PATH_REDACTED}
+ipython_pygments_lexers @ file:///croot/ipython_pygments_lexers_1744753235686/work
+ipywidgets @ file://${LOCAL_PATH_REDACTED}
+isort @ file://${LOCAL_PATH_REDACTED}
+itemadapter @ file:///croot/itemadapter_1756732890081/work
+itemloaders @ file:///croot/itemloaders_1743512857112/work
+itsdangerous @ file:///io/buildout/croot/itsdangerous_1732920215085/work
+jaraco.classes @ file:///croot/jaraco.classes_1755516327832/work
+jaraco.context @ file:///io/perseverance-python-buildout/croot/jaraco.context_1731706750665/work
+jaraco.functools @ file:///croot/jaraco.functools_1740408111753/work
+jedi @ file:///croot/jedi_1733987392413/work
+jeepney @ file:///tmp/build/80754af9/jeepney_1627537048313/work
+jellyfish @ file://${LOCAL_PATH_REDACTED}
+Jinja2 @ file:///croot/jinja2_1741710844255/work
+jmespath @ file:///work/perseverance-python-buildout/croot/jmespath_1728388559617/work
+joblib @ file://${LOCAL_PATH_REDACTED}
+json5 @ file://${LOCAL_PATH_REDACTED}
+jsonpatch @ file:///work/perseverance-python-buildout/croot/jsonpatch_1728399595941/work
+jsonpath==0.82.2
+jsonpointer @ file:///croot/jsonpointer_1753788433671/work
+jsonschema @ file://${LOCAL_PATH_REDACTED}
+jsonschema-specifications @ file://${LOCAL_PATH_REDACTED}
+jupyter @ file:///io/buildout/croot/jupyter_1742575498746/work
+jupyter-console @ file:///io/buildout/croot/jupyter_console_1739559740170/work
+jupyter-events @ file:///croot/jupyter_events_1741184577592/work
+jupyter-lsp @ file:///croot/jupyter-lsp-meta_1745827015155/work
+jupyter_client @ file://${LOCAL_PATH_REDACTED}
+jupyter_core @ file:///croot/jupyter_core_1751991368470/work
+jupyter_server @ file:///croot/jupyter_server_1751996616172/work
+jupyter_server_terminals @ file:///croot/jupyter_server_terminals_1744706698694/work
+jupyterlab @ file://${LOCAL_PATH_REDACTED}
+jupyterlab_pygments @ file:///croot/jupyterlab_pygments_1741124142640/work
+jupyterlab_server @ file://${LOCAL_PATH_REDACTED}
+jupyterlab_widgets @ file:///croot/jupyterlab_widgets_1752066547979/work
+keyring @ file://${LOCAL_PATH_REDACTED}
+kiwisolver @ file://${LOCAL_PATH_REDACTED}
+lazy_loader @ file:///work/perseverance-python-buildout/croot/lazy_loader_1728399784779/work
+lckr_jupyterlab_variableinspector @ file:///croot/jupyterlab-variableinspector_1744638296328/work
+libarchive-c @ file:///croot/python-libarchive-c_1726069797193/work
+libmambapy @ file://${LOCAL_PATH_REDACTED}
+lief @ file://${LOCAL_PATH_REDACTED}
+lightgbm==4.6.0
+linkify-it-py @ file://${LOCAL_PATH_REDACTED}
+llvmlite @ file://${LOCAL_PATH_REDACTED}
+lmdb @ file://${LOCAL_PATH_REDACTED}
+locket @ file:///work/perseverance-python-buildout/croot/locket_1728388620009/work
+loguru==0.7.3
+lsprotocol @ file://${LOCAL_PATH_REDACTED}
+lxml @ file://${LOCAL_PATH_REDACTED}
+lz4 @ file://${LOCAL_PATH_REDACTED}
+Markdown @ file:///croot/markdown_1746114451035/work
+markdown-it-py @ file:///work/perseverance-python-buildout/croot/markdown-it-py_1728387994477/work
+MarkupSafe @ file:///croot/markupsafe_1738584038848/work
+matplotlib==3.10.6
+matplotlib-inline @ file://${LOCAL_PATH_REDACTED}
+mccabe @ file:///opt/conda/conda-bld/mccabe_1644221741721/work
+mdit-py-plugins @ file:///croot/mdit-py-plugins_1756379978825/work
+mdurl @ file://${LOCAL_PATH_REDACTED}
+menuinst @ file://${LOCAL_PATH_REDACTED}
+mistune @ file:///croot/mistune_1741124011532/work
+mkl-service==2.5.2
+mkl_fft @ file://${LOCAL_PATH_REDACTED}
+mkl_random @ file://${LOCAL_PATH_REDACTED}
+ml_dtypes==0.5.4
+more-itertools @ file://${LOCAL_PATH_REDACTED}
+mpi4py @ file:///croot/mpi4py_1749458488241/work
+mpmath @ file:///work/perseverance-python-buildout/croot/mpmath_1728396928682/work
+msgpack @ file:///croot/msgpack-python_1750958623279/work
+multidict @ file://${LOCAL_PATH_REDACTED}
+multipledispatch @ file://${LOCAL_PATH_REDACTED}
+multitasking==0.0.13
+mypy @ file://${LOCAL_PATH_REDACTED}
+mypy_extensions @ file:///work/perseverance-python-buildout/croot/mypy_extensions_1728396986675/work
+narwhals @ file://${LOCAL_PATH_REDACTED}
+navigator-updater @ file://${LOCAL_PATH_REDACTED}
+nbclient @ file:///croot/nbclient_1741123995822/work
+nbconvert @ file:///croot/nbconvert-meta_1741184653315/work
+nbformat @ file:///work/perseverance-python-buildout/croot/nbformat_1728385580878/work
+ndindex==1.10.1
+nest_asyncio @ file:///work/perseverance-python-buildout/croot/nest-asyncio_1728387361665/work
+networkx @ file:///croot/networkx_1756709277056/work
+nltk @ file://${LOCAL_PATH_REDACTED}
+notebook @ file:///croot/notebook_1756709302552/work
+notebook_shim @ file:///croot/notebook-shim_1741707758683/work
+numba @ file://${LOCAL_PATH_REDACTED}
+numexpr @ file://${LOCAL_PATH_REDACTED}
+numpy @ file://${LOCAL_PATH_REDACTED}
+numpydoc @ file:///croot/numpydoc_1750958631691/work
+nvidia-cublas-cu12==12.8.4.1
+nvidia-cuda-cupti-cu12==12.8.90
+nvidia-cuda-nvrtc-cu12==12.8.93
+nvidia-cuda-runtime-cu12==12.8.90
+nvidia-cudnn-cu12==9.19.0.56
+nvidia-cufft-cu12==11.3.3.83
+nvidia-cufile-cu12==1.13.1.3
+nvidia-curand-cu12==10.3.9.90
+nvidia-cusolver-cu12==11.7.3.90
+nvidia-cusparse-cu12==12.5.8.93
+nvidia-cusparselt-cu12==0.7.1
+nvidia-ml-py==13.610.43
+nvidia-nccl-cu12==2.28.9
+nvidia-nvjitlink-cu12==12.8.93
+nvidia-nvshmem-cu12==3.4.5
+nvidia-nvtx-cu12==12.8.90
+onnx==1.22.0
+onnxruntime==1.27.0
+onnxslim==0.1.94
+opencv-python==4.13.0.92
+openpyxl @ file:///croot/openpyxl_1736366913861/work
+overrides @ file://${LOCAL_PATH_REDACTED}
+packaging @ file://${LOCAL_PATH_REDACTED}
+pandas @ file://${LOCAL_PATH_REDACTED}
+pandocfilters @ file://${LOCAL_PATH_REDACTED}
+panel @ file://${LOCAL_PATH_REDACTED}
+param @ file://${LOCAL_PATH_REDACTED}
+parsel @ file://${LOCAL_PATH_REDACTED}
+parso @ file://${LOCAL_PATH_REDACTED}
+partd @ file:///croot/partd_1736803412080/work
+pathspec @ file://${LOCAL_PATH_REDACTED}
+patsy @ file:///croot/patsy_1738159930729/work
+peewee==4.0.6
+pexpect @ file://${LOCAL_PATH_REDACTED}
+pickleshare @ file:///tmp/build/80754af9/pickleshare_1606932040724/work
+pillow @ file://${LOCAL_PATH_REDACTED}
+pkce @ file:///work/perseverance-python-buildout/croot/pkce_1728388093137/work
+pkginfo @ file://${LOCAL_PATH_REDACTED}
+platformdirs @ file://${LOCAL_PATH_REDACTED}
+plotext==5.3.2
+plotly @ file:///croot/plotly_1756453278963/work
+pluggy @ file:///croot/pluggy_1733169602837/work
+polars==1.40.1
+polars-runtime-32==1.40.1
+prometheus_client @ file:///croot/prometheus_client_1744271615306/work
+prompt_toolkit @ file://${LOCAL_PATH_REDACTED}
+propcache @ file:///croot/propcache_1744012718189/work
+Protego @ file:///croot/protego_1746474567874/work
+protobuf @ file:///croot/protobuf_1742419705443/work/bazel-bin/python/dist/protobuf-5.29.3-cp313-abi3-linux_x86_64.whl#sha256=e3cf18ebdc1833edadeb0b91088f8bff7c0957fbcc29f9faa4900cb1e2d91337
+psutil @ file://${LOCAL_PATH_REDACTED}
+ptyprocess @ file:///opt/miniconda3/conda-bld/ptyprocess_1762424170819/work/dist/ptyprocess-0.7.0-py2.py3-none-any.whl#sha256=3470be7f810474c8a2ecfcd6e02acc6aea8483ab595417fa4e336362a349933e
+pure_eval @ file://${LOCAL_PATH_REDACTED}
+py-cpuinfo @ file:///work/perseverance-python-buildout/croot/py-cpuinfo_1728397346788/work
+py-mini-racer==0.6.0
+py-tgb==2.2.0
+pyarrow @ file://${LOCAL_PATH_REDACTED}
+pyasn1 @ file:///io/perseverance-python-buildout/croot/pyasn1_1731718429936/work
+pyasn1_modules @ file:///croot/pyasn1-modules_1752042891371/work
+pycares @ file:///croot/pycares_1756217929773/work
+pycodestyle @ file:///work/perseverance-python-buildout/croot/pycodestyle_1728397371658/work
+pycosat @ file:///croot/pycosat_1736868416091/work
+pycparser @ file://${LOCAL_PATH_REDACTED}
+pyct @ file://${LOCAL_PATH_REDACTED}
+pycurl @ file://${LOCAL_PATH_REDACTED}
+pydantic @ file://${LOCAL_PATH_REDACTED}
+pydantic-settings @ file://${LOCAL_PATH_REDACTED}
+pydantic_core @ file://${LOCAL_PATH_REDACTED}
+pydicom==3.0.2
+PyDispatcher @ file:///croot/pydispatcher_1750159261691/work
+pydocstyle @ file:///work/perseverance-python-buildout/croot/pydocstyle_1728400513920/work
+pyerfa @ file:///croot/pyerfa_1738082786199/work
+pyflakes @ file:///work/perseverance-python-buildout/croot/pyflakes_1728397430848/work
+PyGithub @ file://${LOCAL_PATH_REDACTED}
+Pygments @ file://${LOCAL_PATH_REDACTED}
+PyJWT @ file:///io/buildout/croot/pyjwt_1739558969999/work
+pylint @ file:///croot/pylint_1756453312171/work
+pylint-venv @ file:///work/perseverance-python-buildout/croot/pylint-venv_1728410505059/work
+pyls-spyder==0.4.0
+PyNaCl @ file://${LOCAL_PATH_REDACTED}
+pyodbc @ file://${LOCAL_PATH_REDACTED}
+pyOpenSSL @ file://${LOCAL_PATH_REDACTED}
+pyparsing @ file://${LOCAL_PATH_REDACTED}
+PyQt5==5.15.11
+PyQt5_sip @ file://${LOCAL_PATH_REDACTED}
+PyQtWebEngine==5.15.7
+PySide6==6.9.2
+PySocks @ file://${LOCAL_PATH_REDACTED}
+pytest @ file://${LOCAL_PATH_REDACTED}
+python-dateutil @ file:///work/perseverance-python-buildout/croot/python-dateutil_1728385355105/work
+python-dotenv @ file:///croot/python-dotenv_1745610241282/work
+python-json-logger @ file:///croot/python-json-logger_1734370021104/work
+python-lsp-black @ file:///croot/python-lsp-black_1744023204540/work
+python-lsp-jsonrpc @ file:///croot/python-lsp-jsonrpc_1708962872556/work
+python-lsp-ruff @ file://${LOCAL_PATH_REDACTED}
+python-lsp-server @ file://${LOCAL_PATH_REDACTED}
+python-slugify @ file:///croot/python-slugify_1756292271338/work
+pytokens @ file://${LOCAL_PATH_REDACTED}
+pytoolconfig @ file:///work/perseverance-python-buildout/croot/pytoolconfig_1728397540000/work
+pytz @ file:///croot/pytz_1752135852232/work
+pyuca @ file:///work/perseverance-python-buildout/croot/pyuca_1728513781238/work
+pyviz_comms @ file://${LOCAL_PATH_REDACTED}
+PyWavelets @ file:///croot/pywavelets_1756715658224/work
+pyxdg @ file:///croot/pyxdg_1756815741876/work
+PyYAML @ file://${LOCAL_PATH_REDACTED}
+pyzmq @ file://${LOCAL_PATH_REDACTED}
+QDarkStyle @ file:///croot/qdarkstyle_1709231003551/work
+qstylizer @ file:///work/perseverance-python-buildout/croot/qstylizer_1728411340734/work/dist/qstylizer-0.2.2-py2.py3-none-any.whl#sha256=794fd94c256c524d9db40a08c2f7b207433891dabe1a29ef878308c282ba4e77
+QtAwesome @ file:///croot/qtawesome_1744810788162/work
+qtconsole @ file://${LOCAL_PATH_REDACTED}
+QtPy @ file://${LOCAL_PATH_REDACTED}
+queuelib @ file://${LOCAL_PATH_REDACTED}
+readchar @ file://${LOCAL_PATH_REDACTED}
+referencing @ file://${LOCAL_PATH_REDACTED}
+regex==2026.5.9
+requests==2.34.2
+requests-file @ file:///croot/requests-file_1749719340943/work
+requests-toolbelt @ file:///work/perseverance-python-buildout/croot/requests-toolbelt_1728411657696/work
+rfc3339_validator @ file:///work/perseverance-python-buildout/croot/rfc3339-validator_1728386296008/work
+rfc3986_validator @ file:///work/perseverance-python-buildout/croot/rfc3986-validator_1728386318037/work
+rich @ file://${LOCAL_PATH_REDACTED}
+roman-numerals-py @ file:///croot/roman-numerals-py_1744666280892/work
+rope @ file://${LOCAL_PATH_REDACTED}
+rpds-py @ file://${LOCAL_PATH_REDACTED}
+rsa==4.7.2
+rtree @ file:///croot/rtree_1755874860271/work
+ruamel.yaml @ file://${LOCAL_PATH_REDACTED}
+ruamel.yaml.clib @ file://${LOCAL_PATH_REDACTED}
+ruamel_yaml_conda @ file:///work/perseverance-python-buildout/croot/ruamel_yaml_1728411762420/work
+ruff @ file:///croot/ruff_1750775612670/work
+s3fs @ file://${LOCAL_PATH_REDACTED}
+s3transfer==0.19.0
+safetensors==0.7.0
+scikit-image @ file:///croot/scikit-image_1750419472910/work
+scikit-learn @ file://${LOCAL_PATH_REDACTED}
+scipy @ file://${LOCAL_PATH_REDACTED}
+Scrapy @ file:///croot/scrapy_1756709396639/work
+seaborn @ file:///croot/seaborn_1749110291192/work
+SecretStorage @ file://${LOCAL_PATH_REDACTED}
+semver @ file://${LOCAL_PATH_REDACTED}
+Send2Trash @ file:///croot/send2trash_1736540790175/work
+service-identity @ file:///croot/service_identity_1749714984647/work
+setuptools==80.9.0
+shellingham @ file://${LOCAL_PATH_REDACTED}
+shiboken6==6.9.2
+sip @ file:///croot/sip_1756223371714/work
+six @ file:///croot/six_1744271502820/work
+smmap @ file:///tmp/build/80754af9/smmap_1611694433573/work
+sniffio @ file:///work/perseverance-python-buildout/croot/sniffio_1728386342155/work
+snowballstemmer @ file:///croot/snowballstemmer_1756709967271/work
+sortedcontainers @ file:///tmp/build/80754af9/sortedcontainers_1623949099177/work
+soupsieve @ file:///work/perseverance-python-buildout/croot/soupsieve_1728385708765/work
+Sphinx @ file:///croot/sphinx_1744737143842/work
+sphinxcontrib-applehelp @ file:///croot/sphinxcontrib-applehelp_1744721330488/work
+sphinxcontrib-devhelp @ file:///croot/sphinxcontrib-devhelp_1744727995579/work
+sphinxcontrib-htmlhelp @ file:///croot/sphinxcontrib-htmlhelp_1744718370019/work
+sphinxcontrib-jsmath @ file://${LOCAL_PATH_REDACTED}
+sphinxcontrib-qthelp @ file:///croot/sphinxcontrib-qthelp_1744721051257/work
+sphinxcontrib-serializinghtml @ file:///croot/sphinxcontrib-serializinghtml_1744724097162/work
+spyder @ file://${LOCAL_PATH_REDACTED}
+spyder-kernels @ file://${LOCAL_PATH_REDACTED}
+SQLAlchemy @ file:///croot/sqlalchemy_1756710012687/work
+stack_data @ file://${LOCAL_PATH_REDACTED}
+statsmodels @ file:///croot/statsmodels_1753363813252/work
+streamlit @ file://${LOCAL_PATH_REDACTED}
+superqt @ file://${LOCAL_PATH_REDACTED}
+sympy @ file:///croot/sympy_1756713465822/work
+tables==3.11.1
+tabulate @ file:///work/perseverance-python-buildout/croot/tabulate_1728401375364/work
+tblib @ file:///croot/tblib_1749729848921/work
+tenacity @ file://${LOCAL_PATH_REDACTED}
+terminado @ file://${LOCAL_PATH_REDACTED}
+text-unidecode @ file://${LOCAL_PATH_REDACTED}
+textdistance @ file:///croot/textdistance_1751314504873/work
+textual==8.2.7
+textual-plotext==1.0.1
+threadpoolctl @ file:///croot/threadpoolctl_1731006087558/work
+three-merge @ file:///tmp/build/80754af9/three-merge_1607553261110/work
+tifffile @ file://${LOCAL_PATH_REDACTED}
+timm==1.0.26
+tinycss2 @ file:///io/buildout/croot/tinycss2_1739558158888/work
+tldextract @ file:///work/perseverance-python-buildout/croot/tldextract_1728412293461/work
+tokenizers==0.22.2
+toml @ file:///tmp/build/80754af9/toml_1616166611790/work
+tomli @ file:///croot/tomli_1753774587605/work
+tomlkit @ file://${LOCAL_PATH_REDACTED}
+toolz @ file:///croot/toolz_1736796253816/work
+torch==2.11.0+cu128
+torch-geometric==2.8.0
+torchvision==0.26.0+cu128
+tornado @ file:///croot/tornado_1748956929273/work
+tqdm @ file://${LOCAL_PATH_REDACTED}
+traitlets @ file:///work/perseverance-python-buildout/croot/traitlets_1728385099292/work
+transformers==5.9.0
+triton==3.6.0
+truststore @ file://${LOCAL_PATH_REDACTED}
+Twisted @ file://${LOCAL_PATH_REDACTED}
+typer==0.20.0
+typer-slim==0.20.0
+typing-inspection @ file://${LOCAL_PATH_REDACTED}
+typing_extensions @ file:///croot/typing_extensions_1756280817316/work
+tzdata @ file:///croot/python-tzdata_1746123641790/work
+uc-micro-py @ file://${LOCAL_PATH_REDACTED}
+ujson @ file://${LOCAL_PATH_REDACTED}
+ultralytics==8.4.90
+ultralytics-thop==2.0.19
+urllib3 @ file:///croot/urllib3_1750775463400/work
+uvloop @ file://${LOCAL_PATH_REDACTED}
+w3lib @ file://${LOCAL_PATH_REDACTED}
+watchdog @ file://${LOCAL_PATH_REDACTED}
+wcwidth @ file:///croot/wcwidth_1750352883074/work
+webencodings @ file:///work/perseverance-python-buildout/croot/webencodings_1728385731103/work
+websocket-client @ file:///work/perseverance-python-buildout/croot/websocket-client_1728386934860/work
+websockets==16.0
+Werkzeug @ file:///croot/werkzeug_1737448706492/work
+whatthepatch @ file://${LOCAL_PATH_REDACTED}
+wheel==0.45.1
+widgetsnbextension @ file://${LOCAL_PATH_REDACTED}
+wrapt @ file:///croot/wrapt_1736540904746/work
+wurlitzer @ file://${LOCAL_PATH_REDACTED}
+xarray @ file://${LOCAL_PATH_REDACTED}
+xlrd==2.0.2
+xxhash==3.8.1
+xyzservices @ file://${LOCAL_PATH_REDACTED}
+yapf @ file://${LOCAL_PATH_REDACTED}
+yarl @ file://${LOCAL_PATH_REDACTED}
+yfinance==1.4.1
+zict @ file:///work/perseverance-python-buildout/croot/zict_1728398062732/work
+zipp @ file://${LOCAL_PATH_REDACTED}
+zope.interface @ file://${LOCAL_PATH_REDACTED}
+zstandard @ file://${LOCAL_PATH_REDACTED}

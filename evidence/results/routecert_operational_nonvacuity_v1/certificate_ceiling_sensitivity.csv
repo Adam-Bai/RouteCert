@@ -1,0 +1,5 @@
+ceiling_source,ceiling,rows,certified_rows,refused_rows,certified_fraction,bound_violations_among_certified,median_tightness_among_certified,status
+validation_bound_q0.50,0.07904657381175001,480,240,240,0.5,0,0.0,descriptive development sensitivity; not a retuned threshold
+validation_bound_q0.75,0.11955320688733517,480,360,120,0.75,0,0.0,descriptive development sensitivity; not a retuned threshold
+validation_bound_q0.90,0.16596997152710358,480,432,48,0.9,0,6.5659896902643e-07,descriptive development sensitivity; not a retuned threshold
+validation_bound_q0.95,0.18876481572013235,480,456,24,0.95,0,1.0111298565723347e-05,descriptive development sensitivity; not a retuned threshold

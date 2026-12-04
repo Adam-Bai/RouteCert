@@ -1,0 +1,28 @@
+{
+  "claim_boundary": "No beta-mixing envelope is inferred from a moving-block bootstrap. Fill the contract only with independently justified upper bounds.",
+  "contract": {
+    "beta_at_gap_upper": null,
+    "calibration_failure_probability": null,
+    "gap": null,
+    "notes": "Do not fill from the protected outcome. Every value must be an independently justified upper bound frozen before protected evaluation.",
+    "num_blocks": null,
+    "other_budget_miss_probability_upper": null,
+    "transport_miss_probability_upper": null
+  },
+  "empirical_zero_violation_reference": {
+    "iid_zero_violation_upper": 0.006221673636624847,
+    "one_sided_confidence_level": 0.95,
+    "rows": 480,
+    "scope": "binomial reference only; dependence requires the mixing contract below",
+    "violations": 0
+  },
+  "missing_fields": [
+    "calibration_failure_probability",
+    "num_blocks",
+    "gap",
+    "beta_at_gap_upper",
+    "transport_miss_probability_upper",
+    "other_budget_miss_probability_upper"
+  ],
+  "status": "REFUSE_FORMAL_MIXING_GUARANTEE"
+}

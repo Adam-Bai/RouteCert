@@ -1,0 +1,96 @@
+{
+  "E8_A": {
+    "created_utc": "2026-07-19T06:37:47.088444+00:00",
+    "experiment": "E8-A rectangular multi-step cocycle and streaming recursion",
+    "failures": 0,
+    "maximum_cocycle_error": 1.4840822939610538e-16,
+    "maximum_recursion_error": 1.1098502675518225e-16,
+    "maximum_streaming_error": 3.033894482845504e-16,
+    "minimum_bound_slack": 0.009847299727299204,
+    "passed": true,
+    "rectangular_chain_fraction": 1.0,
+    "replicates": 200,
+    "rows": 200
+  },
+  "E8_B": {
+    "contractive_max_propagation_ratio": 0.6718445833469925,
+    "created_utc": "2026-07-19T06:37:47.331487+00:00",
+    "expansive_min_propagation_ratio": 1.3632292187259158,
+    "expansive_omega_exceeds_contractive_for_every_replicate": true,
+    "experiment": "E8-B contractive additive accumulation and expansive amplification",
+    "failures": 0,
+    "interpretation": "The construction aligns all local contributions. Contractive transports cannot exceed the unweighted local sum, whereas expansive transports amplify it. This is a controlled mechanism check, not a claim that every expansive chain must have larger defect.",
+    "passed": true,
+    "replicates": 200,
+    "rows": 800
+  },
+  "E8_C": {
+    "created_utc": "2026-07-19T06:37:47.503920+00:00",
+    "experiment": "E8-C sharp noisy-correspondence minimax lower bound",
+    "failures": 0,
+    "identical_law_ratio": 0.5,
+    "interpretation": "A maximal-coupling proof strengthens the preliminary quarter-Delta constant to the sharp half-Delta constant. The symmetric Bernoulli experiment and likelihood rule attain equality at every TV level.",
+    "lower_bound": "Delta * (1 - total_variation) / 2",
+    "maximum_sharp_construction_equality_error": 0.0,
+    "minimum_random_estimator_slack": 0.0,
+    "passed": true,
+    "replicates": 200,
+    "rows": 12600,
+    "tv_levels": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.95,
+      1.0
+    ]
+  },
+  "E8_D": {
+    "by_construction": {
+      "lower_bound_equality": {
+        "failures": 0,
+        "maximum_equality_error": 6.661338147750939e-16,
+        "maximum_stationarity_error": 4.611102534756203e-16,
+        "rows": 200
+      },
+      "upper_bound_equality": {
+        "failures": 0,
+        "maximum_equality_error": 2.6645352591003757e-15,
+        "maximum_stationarity_error": 1.4013130168871e-15,
+        "rows": 200
+      }
+    },
+    "created_utc": "2026-07-19T06:37:47.828441+00:00",
+    "experiment": "E8-D sharp posterior curvature constants",
+    "failures": 0,
+    "maximum_equality_error": 2.6645352591003757e-15,
+    "maximum_stationarity_error": 1.4013130168871e-15,
+    "passed": true,
+    "replicates": 200,
+    "rows": 400
+  },
+  "E8_E": {
+    "created_utc": "2026-07-19T06:37:47.918394+00:00",
+    "experiment": "E8-E certified positive task subspace and safe fallback",
+    "failures": 0,
+    "fallback_fraction": 1.0,
+    "interpretation": "The variable-rank projector selects only empirically positive directions above a fit-only error threshold. When none survives, the task subspace is declared unidentified and the base identity ROUTECERT geometry is retained.",
+    "maximum_objective_identity_error": 1.1102230246251565e-15,
+    "passed": true,
+    "positive_population_alignment_fraction": 1.0,
+    "projector_bound_violations": 0,
+    "rank_recovery_fraction": 1.0,
+    "replicates": 200,
+    "rows": 400
+  },
+  "created_utc": "2026-07-19T06:37:47.934906+00:00",
+  "mode": "full",
+  "passed": true,
+  "replicates": 200,
+  "scope": "exact synthetic theorem and algorithm validation only",
+  "seed": 20260719,
+  "theory_revision": {
+    "noisy_correspondence_constant": "strengthened from Delta*(1-TV)/4 to the sharp Delta*(1-TV)/2 by maximal coupling"
+  }
+}

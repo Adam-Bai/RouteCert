@@ -1,0 +1,73 @@
+{
+  "E9_A": {
+    "created_utc": "2026-07-19T08:44:43.013088+00:00",
+    "experiment": "E9-A rectangular background-quotient leakage identity",
+    "failures": 0,
+    "maximum_identity_error": 1.4949598521148772e-14,
+    "minimum_bound_slack": 1.4250346036506478,
+    "passed": true,
+    "rectangular_fraction": 1.0,
+    "replicates": 300,
+    "rows": 300
+  },
+  "E9_B": {
+    "created_utc": "2026-07-19T08:44:43.059901+00:00",
+    "experiment": "E9-B invariant-background zero-leakage reduction",
+    "failures": 0,
+    "maximum_equality_error": 6.051008629458494e-14,
+    "maximum_leakage": 2.622198552199174e-15,
+    "passed": true,
+    "replicates": 300,
+    "rows": 300
+  },
+  "E9_C": {
+    "created_utc": "2026-07-19T08:44:43.080295+00:00",
+    "experiment": "E9-C task visibility and exact task-nullspace boundary",
+    "failures": 0,
+    "maximum_null_ratio": 1.2737962534661849e-16,
+    "minimum_visible_ratio": 0.9999999999999994,
+    "nonzero_evidence_fraction": 1.0,
+    "passed": true,
+    "replicates": 300,
+    "rows": 600
+  },
+  "E9_D": {
+    "created_utc": "2026-07-19T08:44:43.098748+00:00",
+    "experiment": "E9-D sharp certificate-to-decision sensitivity",
+    "failures": 0,
+    "maximum_action_equality_error": 3.552713678800501e-15,
+    "maximum_regret_equality_error": 2.0539125955565396e-14,
+    "passed": true,
+    "replicates": 300,
+    "rows": 300
+  },
+  "E9_E": {
+    "created_utc": "2026-07-19T08:44:43.124372+00:00",
+    "experiment": "E9-E nonsmooth strongly-monotone posterior bound",
+    "failures": 0,
+    "maximum_stationarity_error": 6.319347861676024e-16,
+    "mean_solution_zero_fraction": 0.12930723905723904,
+    "minimum_bound_slack": 0.6341354603681013,
+    "passed": true,
+    "replicates": 300,
+    "rows": 300
+  },
+  "E9_F": {
+    "created_utc": "2026-07-19T08:44:43.193627+00:00",
+    "experiment": "E9-F CVaR and maximum-drawdown risk stability",
+    "failures": 0,
+    "interpretation": "Empirical CVaR is one-Lipschitz in scenario sup norm. Maximum drawdown of cumulative additive paths is bounded by twice the cumulative-path sup norm, hence by 2*sqrt(h)*increment-L2.",
+    "minimum_cvar_bound_slack": 0.0,
+    "minimum_drawdown_bound_slack": 0.027002521642676622,
+    "passed": true,
+    "replicates": 300,
+    "rows": 300
+  },
+  "created_utc": "2026-07-19T08:44:43.199439+00:00",
+  "domain_adaptation_gate": "Only after all E9 checks pass may finance, EEG, and traffic contracts use background quotienting or decision adapters.",
+  "mode": "full",
+  "passed": true,
+  "replicates": 300,
+  "scope": "exact synthetic Theory V6 and algorithm validation only",
+  "seed": 20260719
+}

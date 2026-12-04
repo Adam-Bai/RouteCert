@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-07-19T08:44:43.080295+00:00",
+  "experiment": "E9-C task visibility and exact task-nullspace boundary",
+  "failures": 0,
+  "maximum_null_ratio": 1.2737962534661849e-16,
+  "minimum_visible_ratio": 0.9999999999999994,
+  "nonzero_evidence_fraction": 1.0,
+  "passed": true,
+  "replicates": 300,
+  "rows": 600
+}

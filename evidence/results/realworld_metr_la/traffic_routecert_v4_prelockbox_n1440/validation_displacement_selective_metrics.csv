@@ -1,0 +1,7 @@
+score,target,status,aurc,risk_at_20,accepted_at_20,risk_at_50,accepted_at_50,risk_at_80,accepted_at_80
+confidence,horizon_loss_displacement,development_validation_only,0.00011125146816421705,0.00016550992988531696,96,9.441509525361298e-05,240,7.156405013156797e-05,384
+raw_graph_drift,horizon_loss_displacement,development_validation_only,1.843235727631416e-05,0.0,96,2.5906722604367912e-05,240,3.32135863820986e-05,384
+omega,horizon_loss_displacement,development_validation_only,1.3109321444725536e-05,0.0,96,2.479588388550087e-06,240,3.1875838542844484e-05,384
+z,horizon_loss_displacement,development_validation_only,1.285099494531842e-05,0.0,96,2.6266287638600055e-06,240,3.441476659390406e-05,384
+oracle_horizon_certificate,horizon_loss_displacement,development_validation_only,1.0482658174956089e-05,0.0,96,2.941952936482469e-06,240,2.2545479407264807e-05,384
+development_routecert,horizon_loss_displacement,development_validation_only,1.324618033190392e-05,4.639610382868456e-06,96,6.195844152683374e-06,240,2.298231741673621e-05,384

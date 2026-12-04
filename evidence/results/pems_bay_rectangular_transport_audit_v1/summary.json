@@ -1,0 +1,113 @@
+{
+  "channels": 32,
+  "claim_boundary": "A grounded nonidentity transport falsification, not evidence of naturally occurring sensor birth/death or downstream risk benefit.",
+  "created_utc": "2026-07-24T02:57:28.821714+00:00",
+  "decision": "PASS_PEMS_BAY_RECTANGULAR_TRANSPORT_GROUNDED_AUDIT",
+  "grouped_alignment": [
+    {
+      "median_wrong_correspondence_omega_difference": 10.339453690285367,
+      "omega_to_hidden_update_spearman": 0.6854354935710868,
+      "retention_fraction": 0.6,
+      "rows": 649,
+      "seed": 20260723,
+      "z_to_hidden_update_spearman": 0.7316841162603874
+    },
+    {
+      "median_wrong_correspondence_omega_difference": 12.150006296156425,
+      "omega_to_hidden_update_spearman": 0.7551507688795824,
+      "retention_fraction": 0.8,
+      "rows": 649,
+      "seed": 20260723,
+      "z_to_hidden_update_spearman": 0.7945794757659165
+    },
+    {
+      "median_wrong_correspondence_omega_difference": 12.518110692456013,
+      "omega_to_hidden_update_spearman": 0.7802714234917625,
+      "retention_fraction": 0.9,
+      "rows": 649,
+      "seed": 20260723,
+      "z_to_hidden_update_spearman": 0.7579773835706038
+    },
+    {
+      "median_wrong_correspondence_omega_difference": 10.351106755362828,
+      "omega_to_hidden_update_spearman": 0.6571184245760517,
+      "retention_fraction": 0.6,
+      "rows": 649,
+      "seed": 20260724,
+      "z_to_hidden_update_spearman": 0.7313235791201893
+    },
+    {
+      "median_wrong_correspondence_omega_difference": 11.724877760473664,
+      "omega_to_hidden_update_spearman": 0.7280394558360661,
+      "retention_fraction": 0.8,
+      "rows": 649,
+      "seed": 20260724,
+      "z_to_hidden_update_spearman": 0.7669786522328896
+    },
+    {
+      "median_wrong_correspondence_omega_difference": 12.855198997925358,
+      "omega_to_hidden_update_spearman": 0.7942304838915009,
+      "retention_fraction": 0.9,
+      "rows": 649,
+      "seed": 20260724,
+      "z_to_hidden_update_spearman": 0.7621336353539744
+    },
+    {
+      "median_wrong_correspondence_omega_difference": 10.36498692973196,
+      "omega_to_hidden_update_spearman": 0.662926659028354,
+      "retention_fraction": 0.6,
+      "rows": 649,
+      "seed": 20260725,
+      "z_to_hidden_update_spearman": 0.7286490722083943
+    },
+    {
+      "median_wrong_correspondence_omega_difference": 11.844876747287055,
+      "omega_to_hidden_update_spearman": 0.7689553948875983,
+      "retention_fraction": 0.8,
+      "rows": 649,
+      "seed": 20260725,
+      "z_to_hidden_update_spearman": 0.7906508369220234
+    },
+    {
+      "median_wrong_correspondence_omega_difference": 12.72273839517421,
+      "omega_to_hidden_update_spearman": 0.789327389496881,
+      "retention_fraction": 0.9,
+      "rows": 649,
+      "seed": 20260725,
+      "z_to_hidden_update_spearman": 0.7643696416577773
+    }
+  ],
+  "hard_checks": {
+    "adapter_fit_only": true,
+    "all_outputs_finite": true,
+    "coordinate_covariance_within_tolerance": true,
+    "legal_rectangular_no_alarm_within_tolerance": true,
+    "no_future_target_or_performance_read": true,
+    "rectangular_transport_used": true,
+    "source_decision_admitted": true,
+    "source_manifest_valid": true,
+    "two_route_identity_within_tolerance": true,
+    "wrong_correspondence_placebo_nontrivial": true
+  },
+  "maximum_coordinate_covariance_error": 8.906588801647118e-16,
+  "maximum_legal_rectangular_no_alarm_error": 0.0,
+  "maximum_two_route_identity_error": 4.5359768298681685e-15,
+  "median_wrong_correspondence_omega_difference": 11.85201412945631,
+  "nodes": 325,
+  "pairs": 649,
+  "retention_fractions": [
+    0.6,
+    0.8,
+    0.9
+  ],
+  "rows": 5841,
+  "scope": "PEMS-BAY adapter-fit mechanism only; predeclared artificial sensor retention creates rectangular transport without reading any future forecast target or protected performance",
+  "selection_seeds": [
+    20260723,
+    20260724,
+    20260725
+  ],
+  "source": "${PACKAGE_ROOT}/results/pems_bay_routecert_mechanism_gate_v1",
+  "source_decision": "GO_REUSE_PEMS_BAY_NATIVE_POSTERIOR_ADAPTER_FIT_ONLY",
+  "source_manifest_errors": []
+}

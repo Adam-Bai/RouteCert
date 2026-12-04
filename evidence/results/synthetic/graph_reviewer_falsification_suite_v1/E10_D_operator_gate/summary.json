@@ -1,0 +1,17 @@
+{
+  "admitted_rows": 600,
+  "corrected_certificate_violations": 0,
+  "created_utc": "2026-07-19T19:35:29.679366+00:00",
+  "experiment": "E10-D operator-misspecification gate and corrected budget",
+  "failures": 0,
+  "gate_threshold": 0.1,
+  "interpretation": "A certificate using a misspecified operator is not silently reported. Exact z error restores the conditional bound, and the mechanism gate refuses operators beyond the frozen threshold.",
+  "maximum_admitted_mismatch_ratio": 0.0707106781186548,
+  "mechanism_off_placebo_location": "E10-A mechanism_off regime",
+  "minimum_refused_mismatch_ratio": 0.1414213562373095,
+  "naive_certificate_violations": 935,
+  "passed": true,
+  "refused_rows": 1200,
+  "replicates": 200,
+  "rows": 1800
+}

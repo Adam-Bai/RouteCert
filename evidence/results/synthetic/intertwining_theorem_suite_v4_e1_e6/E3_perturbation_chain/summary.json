@@ -1,0 +1,21 @@
+{
+  "bound_violations": 0,
+  "cancelling_D_slope_median": 2.000000000000198,
+  "cancelling_D_slope_range": [
+    1.99999999999407,
+    2.0000000000057514
+  ],
+  "cancelling_slope_pass": true,
+  "created_utc": "2026-07-18T23:37:02.369081+00:00",
+  "experiment": "E3 full L/P/mu/Pi/nu perturbation chain",
+  "generic_D_slope_median": 1.0000078222519766,
+  "generic_D_slope_range": [
+    0.9996319170759549,
+    1.0002406109880462
+  ],
+  "generic_slope_pass": true,
+  "interpretation": "Zero bound violations are mandatory. A slope near one is expected only for a nonzero first variation; the predeclared cancelling direction has a D slope near two.",
+  "passed": true,
+  "replicates": 100,
+  "rows": 1800
+}

@@ -1,0 +1,159 @@
+{
+  "budget_components": [
+    {
+      "component": "nuisance_B",
+      "median_fraction": 0.9273144708911852,
+      "q05_fraction": 0.37670226178337946,
+      "q95_fraction": 0.9999996745056293
+    },
+    {
+      "component": "task_visible_z",
+      "median_fraction": 0.07268522727307647,
+      "q05_fraction": 0.0,
+      "q95_fraction": 0.623297615602115
+    },
+    {
+      "component": "numeric_epsilon_z",
+      "median_fraction": 3.018357382288117e-07,
+      "q05_fraction": 1.22614505485477e-07,
+      "q95_fraction": 3.254943705266481e-07
+    },
+    {
+      "component": "transport_radius",
+      "median_fraction": 0.0,
+      "q05_fraction": 0.0,
+      "q95_fraction": 0.0
+    }
+  ],
+  "cancellation_aware_exact_internal_diagnostic": {
+    "availability": "b+z is exactly reconstructed in this exposed semi-real mechanism",
+    "bound_violations": 0,
+    "bound_width": {
+      "max": 0.2153772167290008,
+      "median": 0.005689419952231076,
+      "min": 1.021397675197009e-08,
+      "q05": 1.680231373170033e-08,
+      "q25": 2.5884030976213907e-08,
+      "q75": 0.05225443196081362,
+      "q95": 0.11328133726237825
+    },
+    "coverage": 1.0,
+    "median_width_ratio_joint_over_separated": 0.07780060103338272,
+    "tightness_displacement_over_bound": {
+      "max": 0.044384641093749094,
+      "median": 8.870027765982142e-05,
+      "min": 0.0,
+      "q05": 0.0,
+      "q25": 0.0,
+      "q75": 0.0014892059119371863,
+      "q95": 0.007236417766341835
+    }
+  },
+  "ceiling_sensitivity_file": "certificate_ceiling_sensitivity.csv",
+  "created_utc": "2026-07-23T13:17:05.210956+00:00",
+  "curvature": {
+    "configured_lower_bound": 0.75,
+    "exact_minimums": {
+      "max": 0.7933290600776672,
+      "median": 0.7559728920459747,
+      "min": 0.7500375509262085,
+      "q05": 0.75054771900177,
+      "q25": 0.7525455802679062,
+      "q75": 0.7622215002775192,
+      "q95": 0.7764995694160461
+    },
+    "failed_rows": 0
+  },
+  "decision": "PASS_DEVELOPMENT_OPERATIONAL_NONVACUITY_AUDIT",
+  "hard_checks": {
+    "all_required_columns_present": true,
+    "all_values_finite": true,
+    "curvature_lower_bound_valid": true,
+    "joint_bound_zero_violations": true,
+    "no_protected_split_in_contract": true,
+    "selected_split_not_protected": true,
+    "separated_bound_zero_violations": true
+  },
+  "latency": {
+    "channels": 1,
+    "checksum": 1022.8423427457826,
+    "microseconds_per_episode": {
+      "max": 151.6925625,
+      "median": 81.10146093750001,
+      "min": 74.64203125,
+      "q05": 78.3793921875,
+      "q25": 80.46236328125,
+      "q75": 81.616015625,
+      "q95": 82.56915
+    },
+    "nodes": 207,
+    "operator_nnz": {
+      "max": 5670.0,
+      "median": 5670.0,
+      "min": 5664.0,
+      "q05": 5668.0,
+      "q25": 5670.0,
+      "q75": 5670.0,
+      "q95": 5670.0
+    },
+    "repeats": 200,
+    "sampled_episodes": 64,
+    "scope": "CSR matrix-free TwoRoute and task pullback; dense D and operator construction excluded"
+  },
+  "natural_pems_boundary": "The PEMS-BAY study is a frozen feature-complementarity risk model, not a full ROUTECERT bound; certificate coverage and refusal are N/A.",
+  "robust_transport": {
+    "certified_fraction": 0.5545833333333333,
+    "certified_rows": 13310,
+    "point_transport_violations": 80,
+    "refused_fraction": 0.4454166666666667,
+    "refused_rows": 10690,
+    "robust_certificate_violations": 0,
+    "rows": 24000,
+    "source": "${PACKAGE_ROOT}/results/synthetic/robust_transport_gate_and_stability_recovery_v1/E11_A_robust_transport_set/summary.json"
+  },
+  "rollout_lipschitz": {
+    "max": 0.534626432907319,
+    "median": 0.18955940956686734,
+    "min": 0.0854962165168145,
+    "q05": 0.13011331222613542,
+    "q25": 0.1595409053233554,
+    "q75": 0.22065836969588035,
+    "q95": 0.3107172733602349
+  },
+  "rows": 480,
+  "scope": "development-only validation operational diagnostic; no threshold or model selection and no protected performance access",
+  "separated_certificate": {
+    "bound_violations": 0,
+    "bound_width": {
+      "max": 0.3026435135972108,
+      "median": 0.07904657381175001,
+      "min": 0.0313798875705405,
+      "q05": 0.04813486446508593,
+      "q25": 0.06296613765455764,
+      "q75": 0.11955320688733517,
+      "q95": 0.18876481572013235
+    },
+    "coverage": 1.0,
+    "loss_displacement": {
+      "max": 0.0039455723003529,
+      "median": 1.198930779711116e-06,
+      "min": 0.0,
+      "q05": 0.0,
+      "q25": 0.0,
+      "q75": 2.779523938464812e-05,
+      "q95": 0.00028398116313929476
+    },
+    "tightness_displacement_over_bound": {
+      "max": 0.016982420107573438,
+      "median": 1.7717698995384408e-05,
+      "min": 0.0,
+      "q05": 0.0,
+      "q25": 0.0,
+      "q75": 0.0002904637986615564,
+      "q95": 0.002135130383308054
+    }
+  },
+  "split": "validation",
+  "traffic_root": "${PACKAGE_ROOT}/results/realworld_metr_la/traffic_routecert_v4_prelockbox_n1440",
+  "transport": "identity; transport radius equals zero"
+}

@@ -1,0 +1,96 @@
+{
+  "E1": {
+    "by_check": {
+      "E1_A_legal_transport": {
+        "failures": 0,
+        "max_lhs_minus_rhs": 0.0,
+        "rows": 100
+      },
+      "E1_B_coordinate_covariance": {
+        "failures": 0,
+        "max_lhs_minus_rhs": 3.666954319625488e-15,
+        "rows": 100
+      },
+      "E1_C_heat_semigroup": {
+        "failures": 0,
+        "max_lhs_minus_rhs": -5.762802919752341e-05,
+        "rows": 500
+      },
+      "E1_D_orthogonal_UID_collapse": {
+        "failures": 0,
+        "max_lhs_minus_rhs": 7.105427357601002e-15,
+        "rows": 100
+      }
+    },
+    "created_utc": "2026-07-18T07:23:20.051871+00:00",
+    "experiment": "E1 exact transport, covariance, heat consequence, UID boundary",
+    "failures": 0,
+    "passed": true,
+    "replicates": 100,
+    "rows": 800
+  },
+  "E3": {
+    "bound_violations": 0,
+    "cancelling_D_slope_median": 2.0000000000003286,
+    "cancelling_D_slope_range": [
+      1.9999999999949336,
+      2.0000000000068945
+    ],
+    "cancelling_slope_pass": true,
+    "created_utc": "2026-07-18T07:23:20.535144+00:00",
+    "experiment": "E3 full L/P/mu/Pi/nu perturbation chain",
+    "generic_D_slope_median": 1.0000078222506534,
+    "generic_D_slope_range": [
+      0.9996319170684709,
+      1.0002406109840858
+    ],
+    "generic_slope_pass": true,
+    "interpretation": "Zero bound violations are mandatory. A slope near one is expected only for a nonzero first variation; the predeclared cancelling direction has a D slope near two.",
+    "passed": true,
+    "replicates": 100,
+    "rows": 1800
+  },
+  "E4": {
+    "by_check": {
+      "E4_curvature_degeneration": {
+        "failures": 0,
+        "rows": 500
+      },
+      "E4_exact_cancellation": {
+        "failures": 0,
+        "rows": 100
+      },
+      "E4_posterior_nonquadratic_logcosh": {
+        "failures": 0,
+        "rows": 100
+      },
+      "E4_posterior_quadratic": {
+        "failures": 0,
+        "rows": 100
+      },
+      "E4_task_nullspace": {
+        "failures": 0,
+        "rows": 100
+      }
+    },
+    "created_utc": "2026-07-18T07:23:20.926914+00:00",
+    "curvature_loglog_slope_median": -1.0000000000000002,
+    "curvature_slope_pass": true,
+    "experiment": "E4 mechanism-aligned posterior and necessity map",
+    "failures": 0,
+    "gradient_identity_max_error": 1.7483809675615383e-15,
+    "passed": true,
+    "posterior_stationarity_max_error": 4.662128866583193e-08,
+    "replicates": 100,
+    "rows": 900
+  },
+  "created_utc": "2026-07-18T07:23:20.937809+00:00",
+  "mode": "full",
+  "not_yet_implemented": {
+    "E2": "minimax anonymous non-identifiability plus matched empirical consequence",
+    "E5": "horizon risk certificate with reference risk separated from displacement",
+    "E6": "paired reliability-utility swap and natural-data boundary"
+  },
+  "passed": true,
+  "replicates": 100
+}

@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-07-19T06:37:47.503920+00:00",
+  "experiment": "E8-C sharp noisy-correspondence minimax lower bound",
+  "failures": 0,
+  "identical_law_ratio": 0.5,
+  "interpretation": "A maximal-coupling proof strengthens the preliminary quarter-Delta constant to the sharp half-Delta constant. The symmetric Bernoulli experiment and likelihood rule attain equality at every TV level.",
+  "lower_bound": "Delta * (1 - total_variation) / 2",
+  "maximum_sharp_construction_equality_error": 0.0,
+  "minimum_random_estimator_slack": 0.0,
+  "passed": true,
+  "replicates": 200,
+  "rows": 12600,
+  "tv_levels": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.95,
+    1.0
+  ]
+}

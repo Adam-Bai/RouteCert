@@ -1,0 +1,76 @@
+{
+  "alignment": {
+    "omega_to_hidden_update_spearman": 0.4365472104717057,
+    "omega_to_task_pullback_spearman": 0.26678106792242,
+    "task_pullback_to_hidden_update_spearman": -0.05758639955303695
+  },
+  "anchors": 68,
+  "checkpoint": "${PACKAGE_ROOT}/external/TGB_official_20260720/examples/linkproppred/tgbl-wiki/routecert_frozen_model_smoke_v7_explicit_capacity/seed_20260720_run_0/frozen_tgn_development_only.pth",
+  "checkpoint_sha256": "5b08eb62a119bf68aafaac956135c64e990bb3193062f46f3e921747392e0ffa",
+  "claim_boundary": "This establishes or rejects mechanism alignment only. It is not a test result, a natural-risk improvement claim, or a deployment certificate. Attention weights alone are not labeled as the complete nonlinear TGN operator.",
+  "created_utc": "2026-07-20T06:57:13.747151+00:00",
+  "dataset": "tgbl-wiki",
+  "decision": "BOUNDARY_TGB_MECHANISM_GATE_NOT_PASSED",
+  "device": "cpu",
+  "environment": {
+    "cuda_available": false,
+    "python": "3.13.9",
+    "torch": "2.11.0+cu128"
+  },
+  "hard_checks": {
+    "attention_route_reproduces_frozen_gnn": true,
+    "checkpoint_hash_matches_frozen_metadata": true,
+    "defect_hidden_alignment_gate": false,
+    "material_graph_counterfactual_effect": true,
+    "native_aggregator_self_test": true,
+    "no_future_failure_endpoint_exported": true,
+    "nonzero_route_defect_present": true,
+    "official_source_hashes_match": true,
+    "permutation_prediction_invariance": true,
+    "permutation_state_equivariance": true,
+    "rectangular_transport_present": true,
+    "train_rows_expected": true,
+    "validation_mechanism_rows_available": true,
+    "validation_rows_expected": true
+  },
+  "mode": "full",
+  "model_contract": {
+    "compatibility_weight_nu": 1.0,
+    "embedding_dimension": 100,
+    "memory_dimension": 100,
+    "message_dimension": 172,
+    "neighbors": 10,
+    "node_capacity": 9227,
+    "operator": "exact frozen TransformerConv nonlinear route plus returned state-conditioned attention weights",
+    "state": "pre-event TGN node memory",
+    "task_geometry": "identity on route-embedding space",
+    "time_dimension": 100,
+    "transport": "rectangular partial identity between consecutive active global-node sets"
+  },
+  "official_module_sha256": {
+    "decoder.py": "efbf21afa5125303101a0ca03aa0df51d70fbae30e7c7c574b04e57614e56eb5",
+    "emb_module.py": "c06c570816d7792d4b9027912fe64aa75139610b9f1c2048f6024eb953f3ff86",
+    "memory_module.py": "e84773828444474def7ea369268b2fcd4880674210dc048164f34534ef9ae04e",
+    "msg_func.py": "12ea4a8359153447a2d930e39d4c640c165032fb68501f94ccffcf3ca6b42eea",
+    "neighbor_loader.py": "54e2ababefd7e7789a31db7aeba588f7980cbcdd55366cca533aad798885fce7",
+    "time_enc.py": "335e49608b251ee64a3fbcaf41f76add072234bbbfd4f4382d38df0cb1affdad"
+  },
+  "official_tgn_sha256": "23e2af35b76ae4cdd3b23bff1c93264958e0f8a1de8a64e1e0f900d33bed9c39",
+  "passed": false,
+  "role_counts": {
+    "adapter_fit": 55,
+    "adapter_validation": 12
+  },
+  "rows": 67,
+  "scope": "Frozen TGB TGN development-only mechanism export; train and validation positive events only; no protected negative samples or protected performance queried.",
+  "statistics": {
+    "attention_reconstruction_error_max": 0.0,
+    "graph_counterfactual_effect_median": 0.6448679566383362,
+    "hidden_update_median": 94.75285339355469,
+    "nonlinearity_residual_relative_median": 0.06514835715003488,
+    "omega_median": 91.90827178955078,
+    "permutation_prediction_error_max": 0.0,
+    "permutation_state_error_max": 0.0,
+    "task_pullback_median": 728.898193359375
+  }
+}

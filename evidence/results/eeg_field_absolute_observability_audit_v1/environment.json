@@ -1,0 +1,6 @@
+{
+  "platform": "Linux-6.17.0-40-generic-x86_64-with-glibc2.39",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "script": "${PACKAGE_ROOT}/implementation/187_audit_eeg_field_absolute_observability_v1.py",
+  "script_sha256": "df7f5fe98a5b3a842d6a120bbb3f03d5d203b95e0dcd771204fe2bb7dbe71fb0"
+}

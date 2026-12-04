@@ -1,0 +1,12 @@
+{
+  "contractive_max_propagation_ratio": 0.6718445833469925,
+  "created_utc": "2026-07-19T06:37:47.331487+00:00",
+  "expansive_min_propagation_ratio": 1.3632292187259158,
+  "expansive_omega_exceeds_contractive_for_every_replicate": true,
+  "experiment": "E8-B contractive additive accumulation and expansive amplification",
+  "failures": 0,
+  "interpretation": "The construction aligns all local contributions. Contractive transports cannot exceed the unweighted local sum, whereas expansive transports amplify it. This is a controlled mechanism check, not a claim that every expansive chain must have larger defect.",
+  "passed": true,
+  "replicates": 200,
+  "rows": 800
+}

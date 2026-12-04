@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-07-20T06:57:13.746962+00:00",
+  "operator_semantics": "TransformerConv-returned state-conditioned mean-head attention is exported sparsely for audit. Exact old/new route tensors are the authoritative nonlinear mechanism objects.",
+  "row_file_column": "tensor_file",
+  "rows": 67,
+  "storage": "one compressed NPZ per mechanism row",
+  "task_pullback_semantics": "Autograd VJP of one-half squared exact nonlinear route defect with respect to transported pre-event TGN memory; Pi is the identity embedding geometry and nu equals one.",
+  "tensor_names": [
+    "global_node_ids_prev",
+    "global_node_ids_current",
+    "memory_prev",
+    "memory_current",
+    "memory_transported",
+    "transport_src",
+    "transport_dst",
+    "transport_weight",
+    "operator_prev_src",
+    "operator_prev_dst",
+    "operator_prev_weight",
+    "operator_current_src",
+    "operator_current_dst",
+    "operator_current_weight",
+    "old_route",
+    "new_route",
+    "omega_prior",
+    "task_pullback",
+    "defect_hidden_alignment_target",
+    "nonlinearity_jvp",
+    "nonlinearity_residual",
+    "native_prediction",
+    "native_confidence"
+  ]
+}

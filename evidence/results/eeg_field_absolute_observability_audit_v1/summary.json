@@ -1,0 +1,108 @@
+{
+  "absolute_gate": {
+    "hidden_absolute_pass": false,
+    "hidden_increment_over_scalar_pass": true,
+    "hidden_zero_predictor_normalized_mse": 1.0,
+    "logit_absolute_pass": false,
+    "logit_increment_over_scalar_pass": false,
+    "selected_graph_hidden_macro_cosine": 0.009010241994860814,
+    "selected_graph_hidden_normalized_mse": 1.0650427983985304,
+    "selected_graph_logit_correlation": 0.008694452038593703
+  },
+  "claim_boundary": "Stage 186 remains archived as an incremental result. The main paper must not call the learned field forecast absolutely state- or logit-observable unless both absolute gates pass.",
+  "created_utc": "2026-07-22T02:36:14.891052+00:00",
+  "decision": "BOUNDARY_EEG_TASK_VISIBLE_FIELD_FORECAST_NOT_OBSERVABLE",
+  "forecast_visibility_gap": {
+    "hidden_nmse_excess_over_zero_predictor": 0.06504279839853044,
+    "hidden_oracle_to_forecast_nmse_gap": 0.16242980181979227,
+    "logit_oracle_to_forecast_correlation_gap": 0.8202537024233818,
+    "logit_oracle_to_forecast_mse_gap": 8.482410991795154e-05
+  },
+  "hard_checks": {
+    "frozen_aggregates_only": true,
+    "no_label_or_future_loss_read": true,
+    "no_refit_or_model_selection": true,
+    "no_tensor_or_probability_table_read": true,
+    "no_test_or_lockbox_asset_read": true,
+    "source_decision_recognized": true,
+    "source_hard_checks_all_passed": true,
+    "source_manifest_valid": true,
+    "zero_predictor_gate_is_parameter_free": true
+  },
+  "interpretation": "The task channel is visible to the realized posterior field, but the frozen one-step graph-field forecast does not preserve enough task-visible direction to beat the parameter-free zero predictor in hidden-state energy or to improve the logit probe stably. This is an empirical task-quotient/nullspace boundary, not evidence that the task channel is absent.",
+  "oracle_channel_diagnostic": {
+    "joint_task_channel_visible": true,
+    "oracle_hidden_channel_visible": true,
+    "oracle_hidden_cosine": 0.2607636965281733,
+    "oracle_hidden_normalized_mse": 0.9026129965787382,
+    "oracle_logit_channel_visible": true,
+    "oracle_logit_correlation": 0.8289481544619755,
+    "oracle_logit_mse": 2.1897126738665323e-05
+  },
+  "scope": "No-refit absolute interpretation audit of frozen stage-186 aggregates only; no tensor, probability table, label, future loss, test, or lockbox asset read",
+  "source_decision_preserved": "GO_EEG_FIELD_STATE_OBSERVABLE_LOGIT_BOUNDARY",
+  "source_metrics": {
+    "hidden_graph": {
+      "macro_recording_cosine": 0.009010241994860814,
+      "macro_recording_normalized_mse": 1.0747975984473475,
+      "model": "selected_graph_field",
+      "pooled_normalized_mse": 1.0650427983985304,
+      "rows": 337
+    },
+    "hidden_increment": {
+      "macro_recording_normalized_mse": 0.0008817014223820863,
+      "pooled_normalized_mse": 0.0008341080656235622,
+      "recording_bootstrap": {
+        "ci_lower_95": 0.0006517540251079479,
+        "ci_upper_95": 0.001222589281491576,
+        "favorable_bootstrap_fraction": 1.0,
+        "maximum_gain": 0.001976107653568926,
+        "median_gain": 0.0007689923072364824,
+        "minimum_gain": 0.0005535075632525643,
+        "point_macro_gain": 0.000881701422382114,
+        "positive_recording_fraction": 1.0,
+        "recordings": 8,
+        "replicates": 10000,
+        "seed": 20260722
+      }
+    },
+    "hidden_scalar": {
+      "macro_recording_cosine": 0.008679595694394573,
+      "macro_recording_normalized_mse": 1.0756792998697295,
+      "model": "stable_scalar",
+      "pooled_normalized_mse": 1.065876906464154,
+      "rows": 337
+    },
+    "logit_graph": {
+      "macro_recording_mse": 0.00012123977952742758,
+      "model": "selected_graph_field",
+      "pooled_mse": 0.00010672123665661687,
+      "prediction_target_correlation": 0.008694452038593703,
+      "rows": 337
+    },
+    "logit_increment": {
+      "macro_recording_mse": 1.4326636961436935e-07,
+      "pooled_mse": 8.283908689407291e-08,
+      "recording_bootstrap": {
+        "ci_lower_95": -2.6798609929301055e-07,
+        "ci_upper_95": 5.24626060838229e-07,
+        "favorable_bootstrap_fraction": 0.7626,
+        "maximum_gain": 9.668677057147112e-07,
+        "median_gain": 1.3729105211283293e-07,
+        "minimum_gain": -9.527280683416727e-07,
+        "point_macro_gain": 1.4326636961436427e-07,
+        "positive_recording_fraction": 0.625,
+        "recordings": 8,
+        "replicates": 10000,
+        "seed": 20260723
+      }
+    },
+    "logit_scalar": {
+      "macro_recording_mse": 0.00012138304589704194,
+      "model": "stable_scalar",
+      "pooled_mse": 0.00010680407574351094,
+      "prediction_target_correlation": 0.009892785920977353,
+      "rows": 337
+    }
+  }
+}

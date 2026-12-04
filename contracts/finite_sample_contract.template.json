@@ -1,0 +1,9 @@
+{
+  "calibration_failure_probability": null,
+  "num_blocks": null,
+  "gap": null,
+  "beta_at_gap_upper": null,
+  "transport_miss_probability_upper": null,
+  "other_budget_miss_probability_upper": null,
+  "notes": "Do not fill from the protected outcome. Every value must be an independently justified upper bound frozen before protected evaluation."
+}

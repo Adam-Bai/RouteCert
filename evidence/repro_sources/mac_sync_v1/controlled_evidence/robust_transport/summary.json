@@ -1,0 +1,61 @@
+{
+  "E11_A": {
+    "admitted_rows": 13310,
+    "created_utc": "2026-07-20T03:28:02.578986+00:00",
+    "experiment": "E11-A robust transport confidence set and refusal gate",
+    "maximum_sample_excess": 0.0,
+    "naive_certificate_violations": 80,
+    "passed": true,
+    "refused_rows": 10690,
+    "robust_certificate_violations": 0,
+    "rows": 24000,
+    "sampled_set_violations": 0,
+    "z_width_violations": 0
+  },
+  "E11_B": {
+    "correct_radius_violations": 0,
+    "created_utc": "2026-07-20T03:28:03.075307+00:00",
+    "experiment": "E11-B confidence-set misspecification boundary",
+    "miscalibrated_violations": 500,
+    "passed": true,
+    "rows": 500,
+    "truth_outside_reported_fraction": 1.0
+  },
+  "E11_C": {
+    "created_utc": "2026-07-20T03:28:03.087896+00:00",
+    "experiment": "E11-C sharp scalar robust-width construction",
+    "failures": 0,
+    "maximum_equality_error": 4.440892098500626e-16,
+    "passed": true,
+    "rows": 500
+  },
+  "E11_D": {
+    "created_utc": "2026-07-20T03:28:03.136521+00:00",
+    "experiment": "E11-D graph-stability recovery and task contraction",
+    "maximum_recovery_error": 7.771561172376096e-16,
+    "median_state_to_uniform_ratio": 0.6347768500269136,
+    "median_task_to_state_ratio": 0.3173801103273963,
+    "passed": true,
+    "rows": 500,
+    "state_bound_violations": 0,
+    "task_bound_violations": 0
+  },
+  "claim_boundary": "Coverage is conditional on the true transport lying inside the declared uncertainty set. The safe gate refuses broad sets; it cannot repair a falsely narrow confidence set.",
+  "created_utc": "2026-07-20T03:28:03.142368+00:00",
+  "hard_checks": {
+    "broad_transport_sets_are_refused": true,
+    "classical_stability_recovered_exactly": true,
+    "corrected_set_restores_coverage": true,
+    "misspecified_set_can_break_coverage": true,
+    "naive_point_transport_can_fail": true,
+    "robust_set_zero_certificate_violations": true,
+    "robust_set_zero_z_width_violations": true,
+    "robust_width_constant_is_sharp": true,
+    "sampled_uncertainty_set_zero_violations": true
+  },
+  "mode": "full",
+  "passed": true,
+  "replicates": 500,
+  "scope": "exact synthetic theorem and algorithm validation only",
+  "seed": 20260720
+}

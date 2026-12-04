@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-07-18T23:37:00.819703+00:00",
+  "mode": "full",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "platform": "Linux-6.17.0-40-generic-x86_64-with-glibc2.39",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "replicates": 100
+}

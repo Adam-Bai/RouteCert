@@ -1,0 +1,250 @@
+{
+  "dominance_bound_coverage": 1.0,
+  "intended_regime_counts": {
+    "repair": 480,
+    "reset": 480,
+    "retrieve": 480
+  },
+  "max_coordinate_covariance_error": 0.0,
+  "max_coordinate_omega_error": 0.0,
+  "max_omega_identity_error": 0.0,
+  "max_posterior_gradient_error": 0.0,
+  "metric_by_regime": {
+    "repair": {
+      "anonymous_identity_defect_fro": {
+        "max": 7.836924041341291,
+        "mean": 7.24329821723616,
+        "min": 6.43094828546124,
+        "std": 0.247125803275002
+      },
+      "certificate_gradient_exact": {
+        "max": 0.22805072503833623,
+        "mean": 0.04167812622503283,
+        "min": 0.006196066911655164,
+        "std": 0.03229523828293558
+      },
+      "certificate_oracle_decomposed": {
+        "max": 0.30045018877356283,
+        "mean": 0.0534852566263701,
+        "min": 0.007337143349557918,
+        "std": 0.04178088800515012
+      },
+      "certificate_structural_only": {
+        "max": 0.20884239227518656,
+        "mean": 0.03886614532995692,
+        "min": 0.006063817894661893,
+        "std": 0.03003227965274573
+      },
+      "confidence_ensemble": {
+        "max": 0.8276571079243332,
+        "mean": 0.3371974970550793,
+        "min": 0.18153104393177832,
+        "std": 0.10444341371394036
+      },
+      "current_error": {
+        "max": 4603.355327209172,
+        "mean": 63.29552523671718,
+        "min": 0.001277985339481506,
+        "std": 317.21304688985487
+      },
+      "evidence_defect_norm": {
+        "max": 0.2550303080032495,
+        "mean": 0.051973782259908986,
+        "min": 0.008257411735368847,
+        "std": 0.037885274067966095
+      },
+      "future_failure_magnitude": {
+        "max": 0.0004210102318662472,
+        "mean": 1.5524110505897204e-05,
+        "min": 0.0,
+        "std": 2.8381456728858026e-05
+      },
+      "operator_defect_fro": {
+        "max": 0.2911088059278471,
+        "mean": 0.18134793607741267,
+        "min": 0.10757624275237257,
+        "std": 0.03184761175975582
+      },
+      "operator_defect_spectral": {
+        "max": 0.15415140457736143,
+        "mean": 0.08034945461780851,
+        "min": 0.03954363852616466,
+        "std": 0.020199730088974164
+      },
+      "posterior_displacement": {
+        "max": 0.15905037881710188,
+        "mean": 0.022868252634692117,
+        "min": 0.003453882274154363,
+        "std": 0.018351896782430373
+      },
+      "raw_graph_drift": {
+        "max": 0.13654166520719838,
+        "mean": 0.07939175412900089,
+        "min": 0.02314221137616364,
+        "std": 0.01777030709256828
+      }
+    },
+    "reset": {
+      "anonymous_identity_defect_fro": {
+        "max": 7.817748704557915,
+        "mean": 7.200240671232466,
+        "min": 6.4641068627797225,
+        "std": 0.21853884559736128
+      },
+      "certificate_gradient_exact": {
+        "max": 1.1308618368810472,
+        "mean": 0.45767191638769233,
+        "min": 0.03579016324975097,
+        "std": 0.18398358061757178
+      },
+      "certificate_oracle_decomposed": {
+        "max": 1.380840757124892,
+        "mean": 0.5464308793248025,
+        "min": 0.04274113737334275,
+        "std": 0.2231265207418725
+      },
+      "certificate_structural_only": {
+        "max": 1.0947347738826625,
+        "mean": 0.44514710927710655,
+        "min": 0.03492662588373916,
+        "std": 0.17844286131898177
+      },
+      "confidence_ensemble": {
+        "max": 0.8463990775332272,
+        "mean": 0.3404522230570438,
+        "min": 0.20191979969078047,
+        "std": 0.10615693498360415
+      },
+      "current_error": {
+        "max": 147.3269820776468,
+        "mean": 40.211974294861285,
+        "min": 0.0013282780336661502,
+        "std": 31.823363650691515
+      },
+      "evidence_defect_norm": {
+        "max": 1.3250940948853491,
+        "mean": 0.5811461460384728,
+        "min": 0.04607365964086878,
+        "std": 0.2226279751515039
+      },
+      "future_failure_magnitude": {
+        "max": 0.008555833762870361,
+        "mean": 0.0006596159302330704,
+        "min": 0.0,
+        "std": 0.0008172659216126948
+      },
+      "operator_defect_fro": {
+        "max": 2.238312840885828,
+        "mean": 1.6807809530606903,
+        "min": 0.2863210797583378,
+        "std": 0.3840304463207483
+      },
+      "operator_defect_spectral": {
+        "max": 0.5277580889587392,
+        "mean": 0.32100277102307107,
+        "min": 0.046269710198545894,
+        "std": 0.07437607573500701
+      },
+      "posterior_displacement": {
+        "max": 0.6408151638390441,
+        "mean": 0.2495308446181924,
+        "min": 0.024269028361475636,
+        "std": 0.10296649122112887
+      },
+      "raw_graph_drift": {
+        "max": 0.910139680099244,
+        "mean": 0.35276897887148756,
+        "min": 0.05762834705921225,
+        "std": 0.08749677700681444
+      }
+    },
+    "retrieve": {
+      "anonymous_identity_defect_fro": {
+        "max": 7.834309834814418,
+        "mean": 7.22678778045701,
+        "min": 6.450484334979718,
+        "std": 0.2653870452315919
+      },
+      "certificate_gradient_exact": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "std": 0.0
+      },
+      "certificate_oracle_decomposed": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "std": 0.0
+      },
+      "certificate_structural_only": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "std": 0.0
+      },
+      "confidence_ensemble": {
+        "max": 0.8383801171014835,
+        "mean": 0.33937061926929746,
+        "min": 0.15914152834659792,
+        "std": 0.10843569540661828
+      },
+      "current_error": {
+        "max": 4672.102156190255,
+        "mean": 118.16861456088594,
+        "min": 0.0014157207959676198,
+        "std": 549.118202654455
+      },
+      "evidence_defect_norm": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "std": 0.0
+      },
+      "future_failure_magnitude": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "std": 0.0
+      },
+      "operator_defect_fro": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "std": 0.0
+      },
+      "operator_defect_spectral": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "std": 0.0
+      },
+      "posterior_displacement": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "std": 0.0
+      },
+      "raw_graph_drift": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "std": 0.0
+      }
+    }
+  },
+  "n_episodes": 1440,
+  "oracle_action_counts": {
+    "repair": 28,
+    "reset": 417,
+    "retrieve": 995
+  },
+  "oracle_match_rate": 0.6243055555555556,
+  "posterior_bound_coverage": 1.0,
+  "risk_bound_coverage": 1.0,
+  "split_counts": {
+    "calibration": 480,
+    "inner_train": 480,
+    "validation": 480
+  }
+}

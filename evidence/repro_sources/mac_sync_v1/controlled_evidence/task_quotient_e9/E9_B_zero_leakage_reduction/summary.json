@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-07-19T08:44:43.059901+00:00",
+  "experiment": "E9-B invariant-background zero-leakage reduction",
+  "failures": 0,
+  "maximum_equality_error": 6.051008629458494e-14,
+  "maximum_leakage": 2.622198552199174e-15,
+  "passed": true,
+  "replicates": 300,
+  "rows": 300
+}

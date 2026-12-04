@@ -1,0 +1,10 @@
+CONFIDENTIAL PEER-REVIEW MATERIAL
+
+This anonymous code and data supplement is provided solely for
+confidential evaluation of the accompanying submission. No permission
+is granted to redistribute, publish, or use it for another purpose
+during review.
+
+Third-party datasets are not redistributed and remain governed by
+their respective upstream licenses and terms. A public release license
+may be supplied separately after the review process.

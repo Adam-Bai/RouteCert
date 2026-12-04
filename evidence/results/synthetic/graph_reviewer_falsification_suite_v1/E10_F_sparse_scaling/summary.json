@@ -1,0 +1,52 @@
+{
+  "channels": [
+    16,
+    64
+  ],
+  "complexity_claim": "The implicit computation forms L_t(PH)-P(L_sH) without constructing dense D; storage is linear in sparse operator, transport, and state sizes. Wall-clock slopes are diagnostic.",
+  "created_utc": "2026-07-19T19:35:35.337982+00:00",
+  "degrees": [
+    8,
+    16
+  ],
+  "experiment": "E10-F sparse implicit rectangular scaling",
+  "failures": 0,
+  "loglog_slopes": [
+    {
+      "channels": "16",
+      "degree": "8",
+      "loglog_slope": 1.01247499166247
+    },
+    {
+      "channels": "64",
+      "degree": "8",
+      "loglog_slope": 1.0618809939185676
+    },
+    {
+      "channels": "16",
+      "degree": "16",
+      "loglog_slope": 1.0244369641190205
+    },
+    {
+      "channels": "64",
+      "degree": "16",
+      "loglog_slope": 1.067918690755474
+    }
+  ],
+  "maximum_dense_reconstruction_error": 5.4145433810598697e-14,
+  "median_loglog_slope": 1.043158979018794,
+  "minimum_dense_storage_advantage": 4.053211586901763,
+  "mode": "full",
+  "passed": true,
+  "rows": 28,
+  "sizes": [
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192
+  ],
+  "timing_repeats": 3
+}

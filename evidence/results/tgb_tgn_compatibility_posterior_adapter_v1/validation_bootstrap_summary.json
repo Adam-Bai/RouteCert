@@ -1,0 +1,14 @@
+{
+  "block_length": 5,
+  "bridge_delta_ci_lower_95": -1.469985860089461,
+  "bridge_delta_ci_upper_95": -1.226227568462491,
+  "bridge_delta_point": -1.4252530088027318,
+  "bridge_favorable_fraction": 1.0,
+  "compatibility_delta_ci_lower_95": -3.5774184415737786,
+  "compatibility_delta_ci_upper_95": -3.0793945540984473,
+  "compatibility_delta_point": -3.48781905323267,
+  "compatibility_favorable_fraction": 1.0,
+  "replicates": 5000,
+  "rows": 12,
+  "seed": 20260720
+}

@@ -1,0 +1,112 @@
+{
+  "algebra_checks": {
+    "attention_is_target_stochastic": true,
+    "hidden_update_reconstructed": true,
+    "route_defect_reconstructed": true,
+    "source_manifest_valid": true,
+    "transport_is_partial_identity": true,
+    "transported_memory_reconstructed": true,
+    "zero_tensor_audit_errors": true
+  },
+  "backend_checks": {
+    "algebra_contract_passed": true,
+    "attention_reproduces_frozen_route": true,
+    "defect_hidden_block_consistency": true,
+    "defect_hidden_pooled_alignment": true,
+    "material_graph_counterfactual_effect": true,
+    "permutation_prediction_invariance": true,
+    "permutation_state_equivariance": true
+  },
+  "backend_passed": true,
+  "block_alignment": {
+    "block_length": 5,
+    "omega_hidden_positive_fraction": 0.6923076923076923,
+    "omega_hidden_valid_blocks": 13,
+    "pullback_hidden_positive_fraction": 0.46153846153846156,
+    "pullback_hidden_valid_blocks": 13
+  },
+  "bootstrap": {
+    "omega_to_hidden": {
+      "ci_lower_95": 0.12483090052439468,
+      "ci_upper_95": 0.6410907102433322,
+      "mean": 0.4157528506987679
+    },
+    "omega_to_pullback": {
+      "ci_lower_95": 0.013815903958544401,
+      "ci_upper_95": 0.5148397905472403,
+      "mean": 0.2597512301588189
+    },
+    "pullback_to_hidden": {
+      "ci_lower_95": -0.3272202931976454,
+      "ci_upper_95": 0.26122061146751746,
+      "mean": -0.04837627879268051
+    },
+    "replicates": 5000,
+    "seed": 20260720
+  },
+  "claim_boundary": "The original 171 full decision is preserved. No gate or threshold was changed after observing its result. This audit only separates two logically different predeclared mechanism questions.",
+  "created_utc": "2026-07-20T07:04:43.994051+00:00",
+  "decision": "GO_BUILD_TGB_COMPATIBILITY_POSTERIOR_ADAPTER",
+  "interpretation": "The backend gate asks whether the frozen TGN exposes a real, graph-sensitive, equivariant transported memory whose route defect aligns with native state displacement. The distinct native-posterior gate asks whether the ROUTECERT compatibility pullback already governs the unmodified TGN memory update. A backend pass with native-posterior failure authorizes a frozen compatibility posterior adapter; it does not relabel the native TGN as mechanism-aligned posterior inference.",
+  "maxima": {
+    "attention_reconstruction_error": 0.0,
+    "attention_target_sum_error": 1.341104507446289e-07,
+    "hidden_update_identity_error": 5.960464477539063e-08,
+    "memory_transport_error": 0.0,
+    "omega_identity_error": 1.5497207641601562e-06,
+    "permutation_prediction_error": 0.0,
+    "permutation_state_error": 0.0,
+    "transport_identity_error": 0.0
+  },
+  "medians": {
+    "graph_cf_hidden_effect": 0.6448679566383362,
+    "nonlinearity_residual_fro": 23.019877946749656
+  },
+  "native_posterior_checks": {
+    "pullback_hidden_block_consistency": false,
+    "pullback_hidden_pooled_alignment": false
+  },
+  "native_posterior_passed": false,
+  "point_alignment": {
+    "omega_to_hidden": 0.4365472104717057,
+    "omega_to_pullback": 0.26678106792242,
+    "pullback_to_hidden": -0.05758639955303695
+  },
+  "role_alignment": [
+    {
+      "omega_to_hidden": 0.3403318903318904,
+      "omega_to_pullback": 0.25829725829725836,
+      "pullback_to_hidden": -0.16839826839826844,
+      "role": "adapter_fit",
+      "rows": 55
+    },
+    {
+      "omega_to_hidden": 0.44755244755244755,
+      "omega_to_pullback": 0.1328671328671329,
+      "pullback_to_hidden": 0.4755244755244756,
+      "role": "adapter_validation",
+      "rows": 12
+    }
+  ],
+  "roles": [
+    "adapter_fit",
+    "adapter_validation"
+  ],
+  "rows": 67,
+  "scope": "Development/validation mechanism audit only. No future endpoint, negative-sample performance, test, or lockbox asset was read.",
+  "source_export_decision_preserved": "BOUNDARY_TGB_MECHANISM_GATE_NOT_PASSED",
+  "source_export_passed_preserved": false,
+  "source_manifest_errors": [],
+  "thresholds": {
+    "attention_reconstruction_tolerance": 1e-06,
+    "attention_sum_tolerance": 2e-05,
+    "defect_hidden_pooled_spearman": 0.1,
+    "defect_hidden_positive_block_fraction": 0.6,
+    "graph_hidden_median_relative_effect": 0.001,
+    "identity_tolerance": 5e-05,
+    "native_pullback_hidden_pooled_spearman": 0.1,
+    "native_pullback_hidden_positive_block_fraction": 0.6,
+    "permutation_prediction_tolerance": 1e-05,
+    "permutation_state_tolerance": 1e-05
+  }
+}

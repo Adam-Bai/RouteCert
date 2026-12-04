@@ -1,0 +1,31 @@
+#!/usr/bin/env python3
+"""Reviewer-facing entry point: theorem-suite."""
+
+from __future__ import annotations
+
+import subprocess
+import sys
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[2]
+TARGET = ROOT / "implementation" / '137b_run_intertwining_theorem_suite_v4_complete.py'
+
+
+def main() -> int:
+    if TARGET.suffix == ".sh":
+        command = ["bash", str(TARGET), *sys.argv[1:]]
+        return subprocess.run(command, cwd=ROOT, check=False).returncode
+    sys.argv[0] = Path(__file__).name
+    source = TARGET.read_bytes()
+    namespace = {
+        "__name__": "__main__",
+        "__file__": str(TARGET),
+        "__package__": None,
+    }
+    exec(compile(source, str(TARGET), "exec"), namespace)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

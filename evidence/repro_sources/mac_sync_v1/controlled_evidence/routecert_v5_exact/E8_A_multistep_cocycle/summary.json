@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-07-19T06:37:47.088444+00:00",
+  "experiment": "E8-A rectangular multi-step cocycle and streaming recursion",
+  "failures": 0,
+  "maximum_cocycle_error": 1.4840822939610538e-16,
+  "maximum_recursion_error": 1.1098502675518225e-16,
+  "maximum_streaming_error": 3.033894482845504e-16,
+  "minimum_bound_slack": 0.009847299727299204,
+  "passed": true,
+  "rectangular_chain_fraction": 1.0,
+  "replicates": 200,
+  "rows": 200
+}

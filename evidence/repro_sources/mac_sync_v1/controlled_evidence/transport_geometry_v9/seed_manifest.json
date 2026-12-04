@@ -1,0 +1,10 @@
+{
+  "executable": "${LOCAL_PATH_REDACTED}",
+  "numpy_version": "2.3.5",
+  "pid": 10156,
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "python": "3.12.13 (main, Mar  3 2026, 15:35:03) [Clang 21.1.4 ]",
+  "script": "${LOCAL_PATH_REDACTED}",
+  "script_sha256": "8f3e7e6a5a92c8f2d6e8949e8bc219f897c363fd4d38993df4e0aa9e6fc5c053",
+  "seed": 20260721
+}

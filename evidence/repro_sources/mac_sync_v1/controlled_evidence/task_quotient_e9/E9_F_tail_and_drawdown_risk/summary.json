@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-07-19T08:44:43.193627+00:00",
+  "experiment": "E9-F CVaR and maximum-drawdown risk stability",
+  "failures": 0,
+  "interpretation": "Empirical CVaR is one-Lipschitz in scenario sup norm. Maximum drawdown of cumulative additive paths is bounded by twice the cumulative-path sup norm, hence by 2*sqrt(h)*increment-L2.",
+  "minimum_cvar_bound_slack": 0.0,
+  "minimum_drawdown_bound_slack": 0.027002521642676622,
+  "passed": true,
+  "replicates": 300,
+  "rows": 300
+}

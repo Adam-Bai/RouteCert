@@ -1,0 +1,9 @@
+{
+  "correct_radius_violations": 0,
+  "created_utc": "2026-07-20T03:28:03.075307+00:00",
+  "experiment": "E11-B confidence-set misspecification boundary",
+  "miscalibrated_violations": 500,
+  "passed": true,
+  "rows": 500,
+  "truth_outside_reported_fraction": 1.0
+}

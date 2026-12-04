@@ -1,0 +1,116 @@
+{
+  "algorithm": {
+    "Pi": "identity route-embedding geometry",
+    "actual_nonlinear_route_used_for_final_audit": true,
+    "name": "two-direction local Gauss-Newton ROUTECERT adapter",
+    "objective": "0.5||Delta-Delta_native||^2 + lambda/2||Delta||^2 + nu/2||Omega + J Delta||^2",
+    "subspace": "span(native TGN update, exact compatibility pullback)"
+  },
+  "created_utc": "2026-07-20T07:38:55.613418+00:00",
+  "decision": "GO_TGB_COMPATIBILITY_POSTERIOR_GRID_CLOSED_DEVELOPMENT_ONLY",
+  "empirical_go_checks": {
+    "fit_only_hyperparameter_grid_closed": true,
+    "structural_weight_selected": true,
+    "validation_bridge_improves_native_update": true,
+    "validation_bridge_improves_same_lambda_nonstructural": true,
+    "validation_compatibility_improves_same_lambda_nonstructural": true
+  },
+  "empirical_passed": true,
+  "environment": {
+    "cuda_available": false,
+    "device": "cpu",
+    "python": "3.13.9",
+    "torch": "2.11.0+cu128"
+  },
+  "fit_summary": {
+    "native_actual_bridge_mean": 6.841895034096522,
+    "prediction_mean_abs_change_median": 0.06844765692949295,
+    "rows": 55,
+    "same_lambda_actual_bridge_mean": 2.268912243978544,
+    "selected_actual_bridge_mean": 0.8504319291223179,
+    "selected_minus_native_bridge_mean": -5.991463104974204,
+    "selected_minus_same_lambda_bridge_mean": -1.4184803148562257,
+    "selected_minus_same_lambda_compatibility_mean": -3.4521816183220255,
+    "selected_nonlinearity_relative_median": 0.13931943476200104
+  },
+  "hard_checks": {
+    "autograd_adjoint_identity": true,
+    "deterministic_replay_matches_export": true,
+    "fit_only_selection_used": true,
+    "no_future_risk_or_protected_performance_read": true,
+    "posterior_bounds_zero_violations": true,
+    "source_backend_gate_passed": true,
+    "source_decision_authorizes_adapter": true,
+    "source_export_manifest_valid": true,
+    "source_gate_manifest_valid": true,
+    "source_native_posterior_failed": true,
+    "stationarity_within_tolerance": true,
+    "validation_rows_available": true
+  },
+  "lambda_at_upper_grid_boundary": false,
+  "lambda_grid": [
+    0.0,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "limitations": [
+    "This is a mechanism-posterior audit, not a future link-risk result.",
+    "The posterior is a local Gauss-Newton approximation restricted to a two-direction task subspace.",
+    "The validation sample contains only the frozen mechanism anchors and is not a fresh lockbox.",
+    "A later risk protocol must be frozen before any protected negatives or protected performance are opened."
+  ],
+  "nu_at_upper_grid_boundary": false,
+  "nu_grid": [
+    0.0,
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    30.0,
+    100.0
+  ],
+  "pullback_identity_relative_error_max": 1.1263435739693856e-05,
+  "role_counts": {
+    "adapter_fit": 55,
+    "adapter_validation": 12
+  },
+  "rows": 67,
+  "scope": "TGB tgbl-wiki development-only local Gauss-Newton compatibility-posterior adapter; adapter_fit selects parameters and adapter_validation is evaluated once. No future-risk or protected performance is read.",
+  "selected_lambda": 1.0,
+  "selected_nu": 1.0,
+  "source_171_decision_preserved": "BOUNDARY_TGB_MECHANISM_GATE_NOT_PASSED",
+  "source_172_decision": "GO_BUILD_TGB_COMPATIBILITY_POSTERIOR_ADAPTER",
+  "technical_passed": true,
+  "validation_bootstrap": {
+    "block_length": 5,
+    "bridge_delta_ci_lower_95": -1.469985860089461,
+    "bridge_delta_ci_upper_95": -1.226227568462491,
+    "bridge_delta_point": -1.4252530088027318,
+    "bridge_favorable_fraction": 1.0,
+    "compatibility_delta_ci_lower_95": -3.5774184415737786,
+    "compatibility_delta_ci_upper_95": -3.0793945540984473,
+    "compatibility_delta_point": -3.48781905323267,
+    "compatibility_favorable_fraction": 1.0,
+    "replicates": 5000,
+    "rows": 12,
+    "seed": 20260720
+  },
+  "validation_summary": {
+    "native_actual_bridge_mean": 6.925569117069343,
+    "prediction_mean_abs_change_median": 0.0696582980453968,
+    "rows": 12,
+    "same_lambda_actual_bridge_mean": 2.2830150884886584,
+    "selected_actual_bridge_mean": 0.8577620796859264,
+    "selected_minus_native_bridge_mean": -6.0678070373834165,
+    "selected_minus_same_lambda_bridge_mean": -1.4252530088027318,
+    "selected_minus_same_lambda_compatibility_mean": -3.48781905323267,
+    "selected_nonlinearity_relative_median": 0.12155019864439964
+  }
+}

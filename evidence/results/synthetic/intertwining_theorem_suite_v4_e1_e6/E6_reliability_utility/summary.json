@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-07-18T23:37:04.434356+00:00",
+  "experiment": "E6 reliability-utility non-implication",
+  "failure_prediction_auc": 1.0,
+  "interpretation": "With reliability fixed inside each loss-swapped pair, any certificate-only action is correct in exactly one world and incurs pair-average regret |a-b|/2. The observational diagnostic may differ from 0.5; natural action AUC is not constrained by the non-implication theorem.",
+  "maximum_pair_accuracy_error_from_half": 0.0,
+  "maximum_pair_regret_identity_error": 5.551115123125783e-17,
+  "maximum_paired_reliability_difference": 0.0,
+  "observational_action_auc_diagnostic": 1.0,
+  "paired_certificate_only_action_accuracy": 0.5,
+  "passed": true,
+  "replicates": 100,
+  "rows": 200
+}

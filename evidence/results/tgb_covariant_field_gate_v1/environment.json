@@ -1,0 +1,9 @@
+{
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "platform": "Linux-6.17.0-40-generic-x86_64-with-glibc2.39",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "scipy": "1.16.3",
+  "script": "${PACKAGE_ROOT}/implementation/189_run_finance_tgb_covariant_field_gate_v1.py",
+  "script_sha256": "d66c253fa608eeb1f5bec39f627382429153b7666af5190c0aeffd4bbe5176c0"
+}

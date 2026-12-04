@@ -1,0 +1,30 @@
+{
+  "by_check": {
+    "E1_A_legal_transport": {
+      "failures": 0,
+      "max_lhs_minus_rhs": 0.0,
+      "rows": 100
+    },
+    "E1_B_coordinate_covariance": {
+      "failures": 0,
+      "max_lhs_minus_rhs": 3.666954319625488e-15,
+      "rows": 100
+    },
+    "E1_C_heat_semigroup": {
+      "failures": 0,
+      "max_lhs_minus_rhs": -5.762802919752341e-05,
+      "rows": 500
+    },
+    "E1_D_orthogonal_UID_collapse": {
+      "failures": 0,
+      "max_lhs_minus_rhs": 7.105427357601002e-15,
+      "rows": 100
+    }
+  },
+  "created_utc": "2026-07-18T07:23:20.051871+00:00",
+  "experiment": "E1 exact transport, covariance, heat consequence, UID boundary",
+  "failures": 0,
+  "passed": true,
+  "replicates": 100,
+  "rows": 800
+}

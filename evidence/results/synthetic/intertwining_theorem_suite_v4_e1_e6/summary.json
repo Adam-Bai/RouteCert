@@ -1,0 +1,264 @@
+{
+  "E1": {
+    "by_check": {
+      "E1_A_legal_transport": {
+        "failures": 0,
+        "max_lhs_minus_rhs": 0.0,
+        "rows": 100
+      },
+      "E1_B_coordinate_covariance": {
+        "failures": 0,
+        "max_lhs_minus_rhs": 3.9309431085684906e-15,
+        "rows": 100
+      },
+      "E1_C_heat_semigroup": {
+        "failures": 0,
+        "max_lhs_minus_rhs": -5.7628029197634434e-05,
+        "rows": 500
+      },
+      "E1_D_orthogonal_UID_collapse": {
+        "failures": 0,
+        "max_lhs_minus_rhs": 7.549516567451064e-15,
+        "rows": 100
+      }
+    },
+    "created_utc": "2026-07-18T23:37:01.009122+00:00",
+    "experiment": "E1 exact transport, covariance, heat consequence, UID boundary",
+    "failures": 0,
+    "passed": true,
+    "replicates": 100,
+    "rows": 800
+  },
+  "E2": {
+    "anonymous_entity_error_median": 0.5214241278680669,
+    "created_utc": "2026-07-18T23:37:01.049624+00:00",
+    "experiment": "E2 minimax anonymous non-identifiability",
+    "failures": 0,
+    "interpretation": "The two worlds have identical anonymous snapshots and different legal correspondences. Every shared anonymous estimate incurs at least half the two-world separation on one world.",
+    "matched_anonymous_minus_stable_error": 0.5280638974707662,
+    "minimax_violations": 0,
+    "omega_separation_min": 0.6065827596418776,
+    "passed": true,
+    "replicates": 100,
+    "rows": 800,
+    "stable_entity_error_max": 0.0
+  },
+  "E3": {
+    "bound_violations": 0,
+    "cancelling_D_slope_median": 2.000000000000198,
+    "cancelling_D_slope_range": [
+      1.99999999999407,
+      2.0000000000057514
+    ],
+    "cancelling_slope_pass": true,
+    "created_utc": "2026-07-18T23:37:02.369081+00:00",
+    "experiment": "E3 full L/P/mu/Pi/nu perturbation chain",
+    "generic_D_slope_median": 1.0000078222519766,
+    "generic_D_slope_range": [
+      0.9996319170759549,
+      1.0002406109880462
+    ],
+    "generic_slope_pass": true,
+    "interpretation": "Zero bound violations are mandatory. A slope near one is expected only for a nonzero first variation; the predeclared cancelling direction has a D slope near two.",
+    "passed": true,
+    "replicates": 100,
+    "rows": 1800
+  },
+  "E4": {
+    "by_check": {
+      "E4_curvature_degeneration": {
+        "failures": 0,
+        "rows": 500
+      },
+      "E4_exact_cancellation": {
+        "failures": 0,
+        "rows": 100
+      },
+      "E4_posterior_nonquadratic_logcosh": {
+        "failures": 0,
+        "rows": 100
+      },
+      "E4_posterior_quadratic": {
+        "failures": 0,
+        "rows": 100
+      },
+      "E4_task_nullspace": {
+        "failures": 0,
+        "rows": 100
+      }
+    },
+    "created_utc": "2026-07-18T23:37:04.324051+00:00",
+    "curvature_loglog_slope_median": -1.0000000000000007,
+    "curvature_slope_pass": true,
+    "experiment": "E4 mechanism-aligned posterior and necessity map",
+    "failures": 0,
+    "gradient_identity_max_error": 2.4650951625709315e-15,
+    "passed": true,
+    "posterior_stationarity_max_error": 1.5580432100287093e-08,
+    "replicates": 100,
+    "rows": 900
+  },
+  "E5": {
+    "aurc_by_horizon_and_score": [
+      {
+        "aurc": 0.3197123038148935,
+        "horizon": 1,
+        "score": "confidence"
+      },
+      {
+        "aurc": 0.31741089780654663,
+        "horizon": 1,
+        "score": "omega_proxy"
+      },
+      {
+        "aurc": 0.3418635485855115,
+        "horizon": 1,
+        "score": "z_norm"
+      },
+      {
+        "aurc": 0.322630838620818,
+        "horizon": 1,
+        "score": "oracle_displacement_certificate"
+      },
+      {
+        "aurc": 0.3218453766571072,
+        "horizon": 1,
+        "score": "estimated_displacement_certificate"
+      },
+      {
+        "aurc": 0.23787311204993322,
+        "horizon": 1,
+        "score": "reference_plus_estimated_certificate"
+      },
+      {
+        "aurc": 0.25448617001967233,
+        "horizon": 3,
+        "score": "confidence"
+      },
+      {
+        "aurc": 0.2250585528801635,
+        "horizon": 3,
+        "score": "omega_proxy"
+      },
+      {
+        "aurc": 0.21811382825419923,
+        "horizon": 3,
+        "score": "z_norm"
+      },
+      {
+        "aurc": 0.24275446954426277,
+        "horizon": 3,
+        "score": "oracle_displacement_certificate"
+      },
+      {
+        "aurc": 0.24384292382905753,
+        "horizon": 3,
+        "score": "estimated_displacement_certificate"
+      },
+      {
+        "aurc": 0.1645522788347333,
+        "horizon": 3,
+        "score": "reference_plus_estimated_certificate"
+      },
+      {
+        "aurc": 0.2287659003001747,
+        "horizon": 5,
+        "score": "confidence"
+      },
+      {
+        "aurc": 0.23730827116236575,
+        "horizon": 5,
+        "score": "omega_proxy"
+      },
+      {
+        "aurc": 0.2267015053823761,
+        "horizon": 5,
+        "score": "z_norm"
+      },
+      {
+        "aurc": 0.22533814933638624,
+        "horizon": 5,
+        "score": "oracle_displacement_certificate"
+      },
+      {
+        "aurc": 0.22535080458188297,
+        "horizon": 5,
+        "score": "estimated_displacement_certificate"
+      },
+      {
+        "aurc": 0.1416804584582617,
+        "horizon": 5,
+        "score": "reference_plus_estimated_certificate"
+      },
+      {
+        "aurc": 0.20541523542655346,
+        "horizon": 10,
+        "score": "confidence"
+      },
+      {
+        "aurc": 0.23427518411578566,
+        "horizon": 10,
+        "score": "omega_proxy"
+      },
+      {
+        "aurc": 0.23157822378127274,
+        "horizon": 10,
+        "score": "z_norm"
+      },
+      {
+        "aurc": 0.21204929352746357,
+        "horizon": 10,
+        "score": "oracle_displacement_certificate"
+      },
+      {
+        "aurc": 0.21205855614412317,
+        "horizon": 10,
+        "score": "estimated_displacement_certificate"
+      },
+      {
+        "aurc": 0.1297268334246958,
+        "horizon": 10,
+        "score": "reference_plus_estimated_certificate"
+      }
+    ],
+    "created_utc": "2026-07-18T23:37:04.404201+00:00",
+    "displacement_bound_violations": 0,
+    "experiment": "E5 horizon risk certificate",
+    "finite_sample_note": "The Hoeffding column is an independent-sample theorem check for this iid synthetic experiment. It is not a block-bootstrap UCB.",
+    "horizons": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "independent_sample_ucb_violations": 0,
+    "loss": "clipped absolute scalar loss; bounded in [0,1] and 1-Lipschitz",
+    "maximum_certificate_tightness": 0.41877054033193073,
+    "mean_actual_loss_displacement": 0.05098935575135769,
+    "mean_estimated_certificate": 0.4530989570304905,
+    "mean_reference_risk": 0.2619568068899369,
+    "median_certificate_tightness": 0.10364332907105776,
+    "passed": true,
+    "replicates": 100,
+    "rows": 400,
+    "total_risk_bound_violations": 0
+  },
+  "E6": {
+    "created_utc": "2026-07-18T23:37:04.434356+00:00",
+    "experiment": "E6 reliability-utility non-implication",
+    "failure_prediction_auc": 1.0,
+    "interpretation": "With reliability fixed inside each loss-swapped pair, any certificate-only action is correct in exactly one world and incurs pair-average regret |a-b|/2. The observational diagnostic may differ from 0.5; natural action AUC is not constrained by the non-implication theorem.",
+    "maximum_pair_accuracy_error_from_half": 0.0,
+    "maximum_pair_regret_identity_error": 5.551115123125783e-17,
+    "maximum_paired_reliability_difference": 0.0,
+    "observational_action_auc_diagnostic": 1.0,
+    "paired_certificate_only_action_accuracy": 0.5,
+    "passed": true,
+    "replicates": 100,
+    "rows": 200
+  },
+  "created_utc": "2026-07-18T23:37:04.439272+00:00",
+  "mode": "full",
+  "passed": true,
+  "replicates": 100
+}

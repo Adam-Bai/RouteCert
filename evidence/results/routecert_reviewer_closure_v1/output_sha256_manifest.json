@@ -1,0 +1,12 @@
+{
+  "FROZEN_STATUS.md": "5be443db156406897beeb1becef80d84eb0d46aa387e5fb6cebd8977b55a5a85",
+  "column_resolution.json": "a49c6a607732497d566d699410b1ba995d86b387ee34b1b3fa1ac0c304299aee",
+  "finite_sample_contract_result.json": "b6044f218dc678ea3148d67a2db00f5fe98a3ed6a5f61e44582361e3d899b505",
+  "npz_contract_inventory.csv": "7db6ed56577e7d53a0657fbdead1eae4ba10e2ff8149f5bda44a014e19b2799d",
+  "paper_results_snippet.tex": "7ed12c3039ef4655c4e4bcad2cdb7811fd309a4a12cd19bc4cb20a301de87829",
+  "per_episode_tightness.csv": "8d004dc0ebad773b2468d17f6ad52de1ad223a0d425e0461080cadbd3e9142a4",
+  "projector_stability.csv": "cdf797cacfb7dd5cf91d17211f454bc939854e2268d901067b9b30b3135fa066",
+  "refresh_policy_tradeoff.csv": "aae9196a3c458cf95aae2eb6bc415231c1e63150d3b76e9da02a926b30f51391",
+  "required_object_provenance.csv": "9893505b687ff434720b87d666023d21a7fdd4be664b7dd20025418278ddb7c2",
+  "summary.json": "c45b1bdeb878f980907e4979a2ae49ce58e3fb1688149b503695c73961c26755"
+}

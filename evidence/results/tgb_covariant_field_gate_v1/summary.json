@@ -1,0 +1,140 @@
+{
+  "bootstrap": {
+    "persistence_minus_graph": {
+      "ci_lower_95": 0.001897729870244653,
+      "ci_upper_95": 0.009541770864003601,
+      "favorable_fraction": 1.0,
+      "point_gain": 0.005530268276404683
+    },
+    "scalar_minus_graph": {
+      "ci_lower_95": -3.829412289455345e-05,
+      "ci_upper_95": 5.22367008152917e-05,
+      "favorable_fraction": 0.5915,
+      "point_gain": 4.673167898358302e-06
+    }
+  },
+  "claim_boundary": "Passing G1--G3 establishes development-only graph-field dynamics and model-state observability. It is not natural task-risk evidence, an action-utility result, or a protected-test claim. G4 remains separately gated.",
+  "created_utc": "2026-07-22T03:11:43.955470+00:00",
+  "decision": "BOUNDARY_TGB_FIELD_PREDICTABLE_NOT_GRAPH_SPECIFIC",
+  "domain": "tgb",
+  "equation": "q_next = a Pq + b Pz + sum_k c_k P L^k q + residual",
+  "fit_select_transitions": 11,
+  "fit_train_transitions": 43,
+  "fit_transitions": 54,
+  "gates": {
+    "G0_MECHANISM_ALIGNMENT": {
+      "basis": {
+        "adapter_decision": "GO_TGB_COMPATIBILITY_POSTERIOR_GRID_CLOSED_DEVELOPMENT_ONLY",
+        "adapter_manifest_valid": true,
+        "source_decision": "BOUNDARY_TGB_MECHANISM_GATE_NOT_PASSED",
+        "source_files": [
+          "${PACKAGE_ROOT}/results/tgb_tgn_routecert_mechanism_export_v1_full/mechanism_rows.csv",
+          "${PACKAGE_ROOT}/results/tgb_tgn_compatibility_posterior_adapter_gridclosure_v1/selected_adapter_rows.csv"
+        ],
+        "source_manifest_valid": true,
+        "source_rows_read": 67
+      },
+      "passed": true
+    },
+    "G1_AMBIENT_FIELD_PREDICTABILITY": {
+      "checks": {
+        "absolute_nmse_below_one": true,
+        "macro_nmse_beats_persistence": true,
+        "persistence_gain_bootstrap_lower_positive": true,
+        "pooled_nmse_beats_persistence": true
+      },
+      "passed": true
+    },
+    "G2_GRAPH_SPECIFIC_INCREMENT": {
+      "checks": {
+        "macro_nmse_beats_scalar": true,
+        "model_order_not_upper_boundary": true,
+        "model_order_positive": false,
+        "pooled_nmse_beats_scalar": false,
+        "positive_block_fraction_at_least_threshold": false,
+        "scalar_gain_bootstrap_lower_positive": false,
+        "structural_coefficient_nonzero": false
+      },
+      "passed": false
+    },
+    "G3_ABSOLUTE_OBSERVABILITY": {
+      "checks": {
+        "actual_state_nmse_below_one": true,
+        "graph_beats_scalar_block_stably": false,
+        "state_direction_cosine_positive": true
+      },
+      "passed": false
+    },
+    "G4_TASK_VISIBLE_INCREMENT": {
+      "passed": null,
+      "status": "NOT_EVALUATED_REQUIRES_SEPARATE_FROZEN_TASK_STAGE"
+    }
+  },
+  "hard_checks": {
+    "adapter_calibration_not_read": true,
+    "all_metrics_finite": true,
+    "development_roles_only": true,
+    "fit_only_hyperparameter_selection": true,
+    "no_test_lockbox_or_protected_path": true,
+    "rectangular_entity_transport_used": true,
+    "same_equation_and_gate_logic_for_finance_and_tgb": true,
+    "source_manifest_valid": true,
+    "validation_not_used_for_selection": true,
+    "zero_predictor_absolute_gate_included": true
+  },
+  "metrics": [
+    {
+      "macro_transition_cosine": 0.0,
+      "macro_transition_mse": 0.004590231111363994,
+      "macro_transition_normalized_mse": 1.0,
+      "model": "zero",
+      "pooled_mse": 0.004461535244562087,
+      "pooled_normalized_mse": 1.0,
+      "pooled_prediction_target_correlation": 0.0
+    },
+    {
+      "macro_transition_cosine": -0.17901318817370526,
+      "macro_transition_mse": 0.01011944613743307,
+      "macro_transition_normalized_mse": 8.825510817706878,
+      "model": "persistence",
+      "pooled_mse": 0.009543772143092493,
+      "pooled_normalized_mse": 2.1391228848242,
+      "pooled_prediction_target_correlation": -0.07809004454750992
+    },
+    {
+      "macro_transition_cosine": 0.17991407487754255,
+      "macro_transition_mse": 0.004593851028926744,
+      "macro_transition_normalized_mse": 1.0707947562893818,
+      "model": "stable_scalar",
+      "pooled_mse": 0.004458046372959255,
+      "pooled_normalized_mse": 0.9992180109734459,
+      "pooled_prediction_target_correlation": 0.07813644469497379
+    },
+    {
+      "macro_transition_cosine": 0.17916362915725711,
+      "macro_transition_mse": 0.0045891778610283865,
+      "macro_transition_normalized_mse": 0.9990749196443496,
+      "model": "selected_graph",
+      "pooled_mse": 0.004460509278275828,
+      "pooled_normalized_mse": 0.9997700418734764,
+      "pooled_prediction_target_correlation": 0.07810416002867851
+    }
+  ],
+  "positive_block_fractions": {
+    "persistence_minus_graph": 1.0,
+    "scalar_minus_graph": 0.5
+  },
+  "scalar_alpha": 0.0,
+  "scope": "tgb development-only G1--G3 covariant-field audit; adapter_calibration, test, lockbox, protected performance, action utility, and G4 task labels were not read",
+  "selected_alpha": 100.0,
+  "selected_order": 0,
+  "selected_order_at_upper_boundary": false,
+  "snapshots": 67,
+  "statistics": {
+    "block_length": 5,
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20260722,
+    "minimum_positive_block_fraction": 0.6
+  },
+  "validation_transitions": 11
+}

@@ -1,0 +1,39 @@
+{
+  "checks": {
+    "adjoint_identity": true,
+    "affine_identity": true,
+    "matrix_free_radius": true,
+    "minimal_radius_attained": true,
+    "task_null_exact_radius_zero": true,
+    "task_null_product_relaxation_positive": true,
+    "zero_exact_radius_violations": true,
+    "zero_posterior_bound_violations": true,
+    "zero_product_bound_violations": true,
+    "zero_task_gradient_bound_violations": true
+  },
+  "created_utc": "2026-07-21T04:20:27.848168+00:00",
+  "exact_radius_violations": 0,
+  "maximum_adjoint_error": 8.881784197001252e-16,
+  "maximum_affine_error": 7.411310411386368e-16,
+  "maximum_attainment_error": 1.1102230246251565e-15,
+  "maximum_power_radius_error": 1.1031027757901768e-09,
+  "maximum_product_to_exact_ratio": 16.54458374572149,
+  "median_product_to_exact_ratio": 3.332628441646853,
+  "mode": "full",
+  "passed": true,
+  "posterior_bound_violations": 0,
+  "product_bound_violations": 0,
+  "replicates": 500,
+  "rows": 500,
+  "scope": "exact synthetic Theory V9 validation only; no project data read",
+  "script": "${LOCAL_PATH_REDACTED}",
+  "script_sha256": "8f3e7e6a5a92c8f2d6e8949e8bc219f897c363fd4d38993df4e0aa9e6fc5c053",
+  "seed": 20260721,
+  "task_gradient_bound_violations": 0,
+  "task_null_construction": {
+    "exact_radius": 0.0,
+    "exact_zero": true,
+    "product_positive": true,
+    "product_relaxation": 2.0
+  }
+}

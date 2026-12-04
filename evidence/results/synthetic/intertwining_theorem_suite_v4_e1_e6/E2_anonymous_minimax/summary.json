@@ -1,0 +1,14 @@
+{
+  "anonymous_entity_error_median": 0.5214241278680669,
+  "created_utc": "2026-07-18T23:37:01.049624+00:00",
+  "experiment": "E2 minimax anonymous non-identifiability",
+  "failures": 0,
+  "interpretation": "The two worlds have identical anonymous snapshots and different legal correspondences. Every shared anonymous estimate incurs at least half the two-world separation on one world.",
+  "matched_anonymous_minus_stable_error": 0.5280638974707662,
+  "minimax_violations": 0,
+  "omega_separation_min": 0.6065827596418776,
+  "passed": true,
+  "replicates": 100,
+  "rows": 800,
+  "stable_entity_error_max": 0.0
+}

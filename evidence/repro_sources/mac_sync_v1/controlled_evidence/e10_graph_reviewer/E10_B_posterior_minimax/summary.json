@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-07-19T14:59:05.186351+00:00",
+  "experiment": "E10-B correspondence-to-posterior sharp minimax",
+  "failures": 0,
+  "interpretation": "The two transports agree on the transported state but disagree on transported relational evidence. The sharp TV lower bound therefore propagates to the mechanism-aligned posterior.",
+  "lower_bound": "||z0-z1|| * (1-TV) / (2M)",
+  "maximum_curvature_equality_error": 0.0,
+  "maximum_sharp_equality_error": 0.0,
+  "maximum_state_transport_error": 0.0,
+  "minimum_estimator_slack": 0.0,
+  "minimum_relation_transport_difference": 2.0,
+  "passed": true,
+  "replicates": 200,
+  "rows": 7000,
+  "tv_levels": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.95,
+    1.0
+  ]
+}

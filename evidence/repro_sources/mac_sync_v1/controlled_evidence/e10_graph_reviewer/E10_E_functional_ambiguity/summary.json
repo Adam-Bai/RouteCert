@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-07-19T14:59:05.639193+00:00",
+  "experiment": "E10-E functional-map objective and entity-semantic ambiguity",
+  "identity_maximum_anchor_cost": 0.0,
+  "interpretation": "Equal commutator objectives can hide different entity-level evidence effects. With repeated spectrum, a wrong automorphism can have zero commutator, so entity semantics require independent anchors or longitudinal identity.",
+  "maximum_equal_objective_difference": 0.0,
+  "minimum_equal_objective_evidence_difference": 0.30890385157876316,
+  "passed": true,
+  "replicates": 200,
+  "rows": 800,
+  "wrong_automorphism_maximum_commutator": 0.0,
+  "wrong_automorphism_minimum_anchor_cost": 1.4142135623730951,
+  "wrong_automorphism_minimum_transport_error": 2.0
+}

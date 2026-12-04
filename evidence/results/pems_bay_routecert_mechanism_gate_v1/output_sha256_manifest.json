@@ -1,0 +1,10 @@
+{
+  "FROZEN_STATUS.md": "76eaddcef3c91f36ab67e85cc9d3a8a423b209045ebe704d9d242bfebac7a02c",
+  "adapter_fit_mechanism_contract.npz": "e68e55a796cd426aa6f047eabf84fa82616042e0087fa4f19e6995cdd68ed80f",
+  "adapter_fit_mechanism_rows.csv": "5b9bf5aa63f5dcc9126a516d2cf12daf8b6d67d48aa7c117b7f6f9ad841218b1",
+  "audit.log": "a639af1f8f372e548919916643a8eac16fc38bf5d9ac5c4b779280a6aabd3a76",
+  "config.json": "4e67cab5719ebf46985ea30a9b40edf847916055639c40e45bd13559a04f204e",
+  "environment.json": "1ebfc52c7aac7a25f6befc83a50d5c220cdd01b4fb9e4635400f3f8b2176ef37",
+  "signal_access_audit.json": "d2e255997942e1d86964f281e759e86e9c2aea1b0e035a99b237d0cb89acddd1",
+  "summary.json": "be7e6f3d8d924f7f51944d0732c8992ee8a3d3aa59b7191fa95382053fb00499"
+}

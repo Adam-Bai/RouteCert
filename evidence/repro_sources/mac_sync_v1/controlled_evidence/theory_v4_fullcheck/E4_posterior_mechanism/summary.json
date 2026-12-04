@@ -1,0 +1,34 @@
+{
+  "by_check": {
+    "E4_curvature_degeneration": {
+      "failures": 0,
+      "rows": 500
+    },
+    "E4_exact_cancellation": {
+      "failures": 0,
+      "rows": 100
+    },
+    "E4_posterior_nonquadratic_logcosh": {
+      "failures": 0,
+      "rows": 100
+    },
+    "E4_posterior_quadratic": {
+      "failures": 0,
+      "rows": 100
+    },
+    "E4_task_nullspace": {
+      "failures": 0,
+      "rows": 100
+    }
+  },
+  "created_utc": "2026-07-18T07:23:20.926914+00:00",
+  "curvature_loglog_slope_median": -1.0000000000000002,
+  "curvature_slope_pass": true,
+  "experiment": "E4 mechanism-aligned posterior and necessity map",
+  "failures": 0,
+  "gradient_identity_max_error": 1.7483809675615383e-15,
+  "passed": true,
+  "posterior_stationarity_max_error": 4.662128866583193e-08,
+  "replicates": 100,
+  "rows": 900
+}

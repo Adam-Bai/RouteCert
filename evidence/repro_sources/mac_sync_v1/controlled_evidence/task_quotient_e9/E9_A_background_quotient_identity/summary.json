@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-07-19T08:44:43.013088+00:00",
+  "experiment": "E9-A rectangular background-quotient leakage identity",
+  "failures": 0,
+  "maximum_identity_error": 1.4949598521148772e-14,
+  "minimum_bound_slack": 1.4250346036506478,
+  "passed": true,
+  "rectangular_fraction": 1.0,
+  "replicates": 300,
+  "rows": 300
+}

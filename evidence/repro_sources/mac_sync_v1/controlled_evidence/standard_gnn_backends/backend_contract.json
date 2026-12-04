@@ -1,0 +1,86 @@
+{
+  "backends": {
+    "APPNP": {
+      "appnp_alpha": 0.15,
+      "appnp_steps": 5,
+      "array_sha256": {
+        "W0": "7b4044a2801794a916bf00db9d5db87a5705c168279c1eb69449b1e60c598fc7",
+        "head": "0211270235898bf3e1c64b15e7c91b53b0b1196b1b1edd448cc65be6d1dc0acd"
+      },
+      "array_shapes": {
+        "W0": [
+          6,
+          6
+        ],
+        "head": [
+          6
+        ]
+      },
+      "formula": "H0=ReLU(X W0); H[k+1]=(1-alpha) S H[k]+alpha H0; invariant persistent-node mean readout",
+      "operator_norms": {
+        "W0": 0.8560117214405284,
+        "head": 0.9999999999999999
+      }
+    },
+    "GCN": {
+      "appnp_alpha": null,
+      "appnp_steps": null,
+      "array_sha256": {
+        "W1": "dee653ecb973a8de3de3c95c1486d97f7fce941dac8d20b7799f0cbb0a2bc048",
+        "W2": "b991dd422076e4a383a6e0a7d3860cd90d09e1f10d6ad44895730463dca0301e",
+        "head": "71a034a714134c9e525158e4237b1745eba2d438509fac1d674e78203c787dd7"
+      },
+      "array_shapes": {
+        "W1": [
+          6,
+          6
+        ],
+        "W2": [
+          6,
+          6
+        ],
+        "head": [
+          6
+        ]
+      },
+      "formula": "H1=ReLU(S X W1); H2=S H1 W2; invariant persistent-node mean readout",
+      "operator_norms": {
+        "W1": 0.8093566021042966,
+        "W2": 0.9310232741494118,
+        "head": 1.0
+      }
+    },
+    "SGC": {
+      "appnp_alpha": null,
+      "appnp_steps": null,
+      "array_sha256": {
+        "W1": "a1cd5d36a3c2c562963f495696c3f90e94ebe151c8ba1e376deaebafe116345c",
+        "W2": "dff4eb243fea7e3b1c41c7a2852864719385b081ca060254ebd08ee5ef7a5cfc",
+        "head": "dbb9bebd8a2b27c082e0c3cc00f55a825d0e54db30dd1c3f877b26ec4fe4fc3d"
+      },
+      "array_shapes": {
+        "W1": [
+          6,
+          6
+        ],
+        "W2": [
+          6,
+          6
+        ],
+        "head": [
+          6
+        ]
+      },
+      "formula": "H1=S X W1; H2=S H1 W2; invariant persistent-node mean readout",
+      "operator_norms": {
+        "W1": 0.862102123118421,
+        "W2": 0.901630654221871,
+        "head": 0.9999999999999999
+      }
+    }
+  },
+  "claim_boundary": "These implement the mathematical SGC/GCN/APPNP propagation rules; they are not framework-throughput or public-dataset benchmark runs.",
+  "permutation_invariant_readout": true,
+  "rectangular_transport_readout": "mean over persistent nodes identified by P",
+  "status": "frozen exact NumPy reference implementations"
+}

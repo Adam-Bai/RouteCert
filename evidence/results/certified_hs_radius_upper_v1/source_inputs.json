@@ -1,0 +1,13 @@
+{
+  "environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "numpy": "2.3.5",
+    "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]"
+  },
+  "library": "${PACKAGE_ROOT}/implementation/lib/routecert_certified_radius.py",
+  "library_sha256": "31cc3e5b00a5c2f1681da098a33ea54d3d080ccd3b46ab30acbcfa3eb31441fb",
+  "script": "${PACKAGE_ROOT}/implementation/214_audit_certified_hs_radius_upper_v1.py",
+  "script_sha256": "c262599428da78cc538ec6bce65cfda7099dc096e7f16cb919fd5b5d0e31f972"
+}

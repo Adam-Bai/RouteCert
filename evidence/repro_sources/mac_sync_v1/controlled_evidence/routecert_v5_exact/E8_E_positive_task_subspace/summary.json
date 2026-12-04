@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-07-19T06:37:47.918394+00:00",
+  "experiment": "E8-E certified positive task subspace and safe fallback",
+  "failures": 0,
+  "fallback_fraction": 1.0,
+  "interpretation": "The variable-rank projector selects only empirically positive directions above a fit-only error threshold. When none survives, the task subspace is declared unidentified and the base identity ROUTECERT geometry is retained.",
+  "maximum_objective_identity_error": 1.1102230246251565e-15,
+  "passed": true,
+  "positive_population_alignment_fraction": 1.0,
+  "projector_bound_violations": 0,
+  "rank_recovery_fraction": 1.0,
+  "replicates": 200,
+  "rows": 400
+}
