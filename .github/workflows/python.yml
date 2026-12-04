@@ -32,7 +32,7 @@ jobs:
           python-version: "3.13"
       - name: Install controlled-suite dependencies
         run: python -m pip install "numpy==2.2.6" "pandas==2.2.3"
-      - name: Verify manifest and Python syntax
+      - name: Verify research entry points and Python syntax
         run: python reproduce.py verify
       - name: Check experiment entry points
         run: python reproduce.py list
