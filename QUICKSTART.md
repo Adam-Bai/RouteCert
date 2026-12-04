@@ -1,6 +1,6 @@
 # Quickstart
 
-## Level A: integrity and syntax
+## Level A: entry points and Python syntax
 
 ```bash
 python reproduce.py verify
