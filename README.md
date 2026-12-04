@@ -125,9 +125,9 @@ source .venv/bin/activate
 python -m pip install -r requirements-routecert.txt
 ```
 
-### Integrity and smoke tests
+### Syntax and smoke tests
 
-The [GitHub Actions verification workflows](https://github.com/Adam-Bai/RouteCert/actions) run on pushes and pull requests to `main`, and can be dispatched manually. Lean CI builds the pinned proof project and checks the selected axiom dependencies with `verify.sh`. Python CI verifies the manifest, compiles Python sources, and runs the three controlled suites with eight replicates each; it requires every resulting `summary.json` to report `passed: true`, not merely a successful process exit. CI archives the generated controlled-suite outputs and Lean log. These checks do not rerun the full protected natural-data experiments or certify the Python implementation in Lean.
+The [GitHub Actions verification workflows](https://github.com/Adam-Bai/RouteCert/actions) run on pushes and pull requests to `main`, and can be dispatched manually. Lean CI builds the pinned proof project and checks the selected axiom dependencies with `verify.sh`. Python CI checks research entry points, compiles Python sources, and runs the three controlled suites with eight replicates each; it requires every resulting `summary.json` to report `passed: true`, not merely a successful process exit. CI archives the generated controlled-suite outputs and Lean log. These checks do not rerun the full protected natural-data experiments or certify the Python implementation in Lean.
 
 ```bash
 python reproduce.py verify
@@ -135,7 +135,7 @@ python reproduce.py list
 python reproduce.py smoke
 ```
 
-`verify` checks manifest-listed files against recorded sizes and SHA-256 hashes, then checks Python syntax. `smoke` runs compact controlled theorem, necessity, and robust-transport suites. Neither command substitutes for a full natural-data replication or Lean verification.
+`verify` checks the declared experiment entry points and Python syntax; archived file hashes are not enforced against the evolving repository. `smoke` runs compact controlled theorem, necessity, and robust-transport suites. Neither command substitutes for a full natural-data replication or Lean verification.
 
 ### Research entry points
 
@@ -165,11 +165,11 @@ RouteCert/
 |-- environment/           # Recorded software and hardware environment
 |-- CLAIM_TO_COMMAND.md    # Claim-to-evidence mapping
 |-- EVIDENCE_INDEX.md      # Frozen evidence inventory
-|-- FILE_MANIFEST.json     # Packaged-file integrity records
+|-- FILE_MANIFEST.json     # Historical package inventory
 `-- DATASETS.md            # Acquisition and redistribution boundaries
 ```
 
-Counts for the experiment package refer to the original 441-entry manifest; the later Lean project is separate from that original inventory.
+Counts for the experiment package refer to the original 441-entry manifest; the later Lean project is separate from that original inventory. The manifest preserves historical package records and is not a live checksum requirement for the current repository.
 
 ## 7. Scientific scope and reproducibility boundaries
 
