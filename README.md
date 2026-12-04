@@ -1,5 +1,7 @@
 # RouteCert
 
+[![Lean verification](https://github.com/Adam-Bai/RouteCert/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/Adam-Bai/RouteCert/actions/workflows/lean.yml) [![Python verification](https://github.com/Adam-Bai/RouteCert/actions/workflows/python.yml/badge.svg?branch=main)](https://github.com/Adam-Bai/RouteCert/actions/workflows/python.yml)
+
 **Can Confidence Outlive Its Evidence? RouteCert for Evolving Graphs**
 
 **AAAI 2027 (AAAI-27)** | Learning theory, evolving graphs, reliability certification, and machine-checked mathematics
@@ -124,6 +126,8 @@ python -m pip install -r requirements-routecert.txt
 ```
 
 ### Integrity and smoke tests
+
+The [GitHub Actions verification workflows](https://github.com/Adam-Bai/RouteCert/actions) run on pushes and pull requests to `main`, and can be dispatched manually. Lean CI builds the pinned proof project and checks the selected axiom dependencies with `verify.sh`. Python CI verifies the manifest, compiles Python sources, and runs the three controlled suites with eight replicates each; it requires every resulting `summary.json` to report `passed: true`, not merely a successful process exit. CI archives the generated controlled-suite outputs and Lean log. These checks do not rerun the full protected natural-data experiments or certify the Python implementation in Lean.
 
 ```bash
 python reproduce.py verify
