@@ -1,0 +1,77 @@
+⚠ [2793/2808] Replayed RouteCert.Routes
+warning: ././././RouteCert/Routes.lean:27:0: automatically included section variable(s) unused in theorem 'RouteCert.two_routes':
+  [Fintype k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype k] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RouteCert/Routes.lean:32:0: automatically included section variable(s) unused in theorem 'RouteCert.legal_no_alarm':
+  [Fintype k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype k] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RouteCert/Routes.lean:39:0: automatically included section variable(s) unused in theorem 'RouteCert.task_null':
+  [Fintype k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype k] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2794/2808] Replayed RouteCert.Certificate
+warning: ././././RouteCert/Certificate.lean:37:0: automatically included section variable(s) unused in theorem 'RouteCert.cancellation_implies_no_displacement':
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RouteCert/Certificate.lean:38:13: unused variable `hm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ././././RouteCert/Certificate.lean:46:0: automatically included section variable(s) unused in theorem 'RouteCert.loss_displacement_bound':
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RouteCert/Certificate.lean:61:0: automatically included section variable(s) unused in theorem 'RouteCert.separated_gradient_budget':
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2795/2808] Replayed RouteCert.Radius
+warning: ././././RouteCert/Radius.lean:23:0: automatically included section variable(s) unused in theorem 'RouteCert.exact_radius_least':
+  [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E]
+  [InnerProductSpace ℝ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup E] [InnerProductSpace ℝ E] [InnerProductSpace ℝ F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RouteCert/Radius.lean:34:0: automatically included section variable(s) unused in theorem 'RouteCert.exact_radius_mono':
+  [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E]
+  [InnerProductSpace ℝ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup E] [InnerProductSpace ℝ E] [InnerProductSpace ℝ F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2804/2808] Replayed RouteCert.Adapters
+warning: ././././RouteCert/Adapters.lean:19:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././RouteCert/Adapters.lean:19:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././RouteCert/Adapters.lean:24:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2805/2808] Replayed RouteCert.Matched
+warning: ././././RouteCert/Matched.lean:42:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././RouteCert/Matched.lean:56:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././RouteCert/Matched.lean:57:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [2807/2808] Built RouteCert
+info: ././././RouteCert.lean:13:0: 'RouteCert.same_first_order_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RouteCert.lean:14:0: 'RouteCert.matched_operator_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RouteCert.lean:15:0: 'RouteCert.common_loss_separation_and_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RouteCert.lean:16:0: 'RouteCert.multistep_cocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RouteCert.lean:17:0: 'RouteCert.posterior_from_path_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RouteCert.lean:18:0: 'RouteCert.norm_ball_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RouteCert.lean:19:0: 'RouteCert.coordinate_hs_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RouteCert.lean:20:0: 'RouteCert.deterministic_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RouteCert.lean:21:0: 'RouteCert.fixed_reference_finite_solver' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RouteCert.lean:22:0: 'RouteCert.marginal_certified_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RouteCert.lean:23:0: 'RouteCert.structural_radius_is_not_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RouteCert.lean:24:0: 'RouteCert.zero_failure_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

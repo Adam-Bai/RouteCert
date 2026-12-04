@@ -1,0 +1,33 @@
+✔ [0/2] Ran job computation
+✖ [1/2] (Optional) Fetching proofwidgets:package.optRelease
+trace: .> tar -xvvz -f ././.lake/packages/proofwidgets/.lake/ProofWidgets4.tar.gz -C ././.lake/packages/proofwidgets/.lake/build
+trace: stdout:
+drwxr-xr-x runner/docker     0 2025-05-02 00:03 ./
+drwxr-xr-x runner/docker     0 2025-05-02 00:03 ./lib/
+drwxr-xr-x runner/docker     0 2025-05-02 00:03 ./lib/lean/
+-rw-r--r-- runner/docker 19336 2025-05-02 00:03 ./lib/lean/ProofWidgets.olean
+-rw-r--r-- runner/docker    18 2025-05-02 00:03 ./lib/lean/ProofWidgets.ilean.hash
+-rw-r--r-- runner/docker   416 2025-05-02 00:03 ./lib/lean/ProofWidgets.trace
+-rw-r--r-- runner/docker    53 2025-05-02 00:03 ./lib/lean/ProofWidgets.ilean
+drwxr-xr-x runner/docker     0 2025-05-02 00:03 ./lib/lean/ProofWidgets/
+-rw-r--r-- runner/docker   435 2025-05-02 00:03 ./lib/lean/ProofWidgets/Util.trace
+drwxr-xr-x runner/docker     0 2025-05-02 00:03 ./lib/lean/ProofWidgets/Presentation/
+-rw-r--r-- runner/docker    19 2025-05-02 00:03 ./lib/lean/ProofWidgets/Presentation/Expr.olean.hash
+-rw-r--r-- runner/docker 624192 2025-05-02 00:03 ./lib/lean/ProofWidgets/Presentation/Expr.olean
+-rw-r--r-- runner/docker    488 2025-05-02 00:03 ./lib/lean/ProofWidgets/Presentation/Expr.trace
+-rw-r--r-- runner/docker  15462 2025-05-02 00:03 ./lib/lean/ProofWidgets/Presentation/Expr.ilean
+-rw-r--r-- runner/docker     19 2025-05-02 00:03 ./lib/lean/ProofWidgets/Presentation/Expr.ilean.hash
+-rw-r--r-- runner/docker     19 2025-05-02 00:03 ./lib/lean/ProofWidgets/Util.ilean.hash
+drwxr-xr-x runner/docker      0 2025-05-02 00:03 ./lib/lean/ProofWidgets/Component/
+-rw-r--r-- runner/docker 339176 2025-05-02 00:03 ./lib/lean/ProofWidgets/Component/Basic.olean
+trace: stderr:
+gzip: stdin: unexpected end of file
+tar: Unexpected EOF in archive
+tar: Unexpected EOF in archive
+tar: Error is not recoverable: exiting now
+error: external command 'tar' exited with code 2
+✖ [2/2] Running proofwidgets:release
+error: failed to fetch GitHub release (see 'proofwidgets:package.optRelease' for details)
+Some required builds logged failures:
+- proofwidgets:release
+error: build failed

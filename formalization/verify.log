@@ -1,0 +1,95 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2799/2808] Built RouteCert.FiniteProbability
+✖ [2800/2808] Building RouteCert.Routes
+trace: .> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib/lean:././.lake/packages/batteries/.lake/build/lib/lean:././.lake/packages/Qq/.lake/build/lib/lean:././.lake/packages/aesop/.lake/build/lib/lean:././.lake/packages/proofwidgets/.lake/build/lib/lean:././.lake/packages/importGraph/.lake/build/lib/lean:././.lake/packages/LeanSearchClient/.lake/build/lib/lean:././.lake/packages/plausible/.lake/build/lib/lean:././.lake/packages/mathlib/.lake/build/lib/lean:././.lake/build/lib/lean /home/dell/.local/opt/lean-4.19.0/bin/lean ././././RouteCert/Routes.lean -R ./././. -o ././.lake/build/lib/lean/RouteCert/Routes.olean -i ././.lake/build/lib/lean/RouteCert/Routes.ilean -c ././.lake/build/ir/RouteCert/Routes.c --json
+error: ././././RouteCert/Routes.lean:23:22: unexpected token 'Π'; expected ')'
+warning: ././././RouteCert/Routes.lean:26:0: automatically included section variable(s) unused in theorem 'RouteCert.two_routes':
+  [Fintype k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype k] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+error: ././././RouteCert/Routes.lean:31:34: unexpected token 'Π'; expected ')'
+error: ././././RouteCert/Routes.lean:38:28: unexpected token 'Π'; expected ')'
+error: ././././RouteCert/Routes.lean:116:24: invalid field notation, function 'LinearMap.ker' does not have argument with type (LinearMap ...) that can be used, it must be explicit or implicit with a unique name
+error: ././././RouteCert/Routes.lean:116:33: unsolved goals
+E : Type u_4
+inst✝¹ : NormedAddCommGroup E
+inst✝ : InnerProductSpace ℝ E
+T : E →ₗ[ℝ] E
+x y : E
+⊢ T x = T y ↔ x - y ∈ sorry ()
+error: Lean exited with code 1
+⚠ [2801/2808] Built RouteCert.Certificate
+warning: ././././RouteCert/Certificate.lean:37:0: automatically included section variable(s) unused in theorem 'RouteCert.cancellation_implies_no_displacement':
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RouteCert/Certificate.lean:38:13: unused variable `hm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ././././RouteCert/Certificate.lean:46:0: automatically included section variable(s) unused in theorem 'RouteCert.loss_displacement_bound':
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RouteCert/Certificate.lean:61:0: automatically included section variable(s) unused in theorem 'RouteCert.separated_gradient_budget':
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2802/2808] Built RouteCert.Adapters
+warning: ././././RouteCert/Adapters.lean:19:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././RouteCert/Adapters.lean:19:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././RouteCert/Adapters.lean:24:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✖ [2803/2808] Building RouteCert.Radius
+trace: .> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib/lean:././.lake/packages/batteries/.lake/build/lib/lean:././.lake/packages/Qq/.lake/build/lib/lean:././.lake/packages/aesop/.lake/build/lib/lean:././.lake/packages/proofwidgets/.lake/build/lib/lean:././.lake/packages/importGraph/.lake/build/lib/lean:././.lake/packages/LeanSearchClient/.lake/build/lib/lean:././.lake/packages/plausible/.lake/build/lib/lean:././.lake/packages/mathlib/.lake/build/lib/lean:././.lake/build/lib/lean /home/dell/.local/opt/lean-4.19.0/bin/lean ././././RouteCert/Radius.lean -R ./././. -o ././.lake/build/lib/lean/RouteCert/Radius.olean -i ././.lake/build/lib/lean/RouteCert/Radius.ilean -c ././.lake/build/ir/RouteCert/Radius.c --json
+warning: ././././RouteCert/Radius.lean:23:0: automatically included section variable(s) unused in theorem 'RouteCert.exact_radius_least':
+  [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E]
+  [InnerProductSpace ℝ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup E] [InnerProductSpace ℝ E] [InnerProductSpace ℝ F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RouteCert/Radius.lean:34:0: automatically included section variable(s) unused in theorem 'RouteCert.exact_radius_mono':
+  [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E]
+  [InnerProductSpace ℝ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup E] [InnerProductSpace ℝ E] [InnerProductSpace ℝ F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+error: ././././RouteCert/Radius.lean:58:39: unsolved goals
+F : Type u_2
+inst✝¹ : NormedAddCommGroup F
+inst✝ : InnerProductSpace ℝ F
+y : F
+r : ℝ
+hr : 0 ≤ r
+h : ∀ (v : F), ‖v‖ ≤ 1 → ⟪y, v⟫_ℝ ≤ r
+hy : ¬y = 0
+hp : 0 < ‖y‖
+hv : ‖‖y‖⁻¹ • y‖ ≤ 1
+h' : ‖y‖⁻¹ * ‖y‖ ^ 2 ≤ r
+⊢ ‖y‖ ^ 2 = ‖y‖ * ‖y‖
+error: ././././RouteCert/Radius.lean:96:33: invalid field 'symm', the environment does not contain 'Not.symm'
+  hz
+has type
+  ¬ε = 0
+error: ././././RouteCert/Radius.lean:96:33: invalid field notation, type is not of the form (C ...) where C is a constant
+  hz
+has type
+  ε = 0 → False
+error: Lean exited with code 1
+⚠ [2806/2808] Built RouteCert.Matched
+warning: ././././RouteCert/Matched.lean:42:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././RouteCert/Matched.lean:56:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././RouteCert/Matched.lean:57:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Some required builds logged failures:
+- RouteCert.Routes
+- RouteCert.Radius
+error: build failed

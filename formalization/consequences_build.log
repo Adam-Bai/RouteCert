@@ -1,0 +1,35 @@
+⚠ [2793/2795] Replayed RouteCert.Certificate
+warning: ././././RouteCert/Certificate.lean:37:0: automatically included section variable(s) unused in theorem 'RouteCert.cancellation_implies_no_displacement':
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RouteCert/Certificate.lean:38:13: unused variable `hm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ././././RouteCert/Certificate.lean:46:0: automatically included section variable(s) unused in theorem 'RouteCert.loss_displacement_bound':
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RouteCert/Certificate.lean:61:0: automatically included section variable(s) unused in theorem 'RouteCert.separated_gradient_budget':
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2794/2795] Replayed RouteCert.Radius
+warning: ././././RouteCert/Radius.lean:23:0: automatically included section variable(s) unused in theorem 'RouteCert.exact_radius_least':
+  [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E]
+  [InnerProductSpace ℝ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup E] [InnerProductSpace ℝ E] [InnerProductSpace ℝ F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RouteCert/Radius.lean:34:0: automatically included section variable(s) unused in theorem 'RouteCert.exact_radius_mono':
+  [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E]
+  [InnerProductSpace ℝ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup E] [InnerProductSpace ℝ E] [InnerProductSpace ℝ F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2795/2795] Built RouteCert.Consequences
+Build completed successfully.

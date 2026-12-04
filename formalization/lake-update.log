@@ -1,0 +1,77 @@
+info: routecert: no previous manifest, creating one from scratch
+trace: routecert: updating 'mathlib' with {}
+info: mathlib: URL has changed; deleting '././.lake/packages/mathlib' and cloning again
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4.git
+trace: .> git clone https://github.com/leanprover-community/mathlib4.git ././.lake/packages/mathlib
+trace: stderr:
+Cloning into '././.lake/packages/mathlib'...
+info: mathlib: checking out revision 'c44e0c8ee63ca166450922a373c7409c5d26b00b'
+trace: ././.lake/packages/mathlib> git checkout --detach c44e0c8ee63ca166450922a373c7409c5d26b00b --
+trace: stderr:
+HEAD is now at c44e0c8ee6 chore: bump toolchain to v4.19.0 (#24519)
+info: toolchain not updated; already up-to-date
+info: plausible: cloning https://github.com/leanprover-community/plausible
+trace: .> git clone https://github.com/leanprover-community/plausible ././.lake/packages/plausible
+trace: stderr:
+Cloning into '././.lake/packages/plausible'...
+info: plausible: checking out revision '77e08eddc486491d7b9e470926b3dbe50319451a'
+trace: ././.lake/packages/plausible> git checkout --detach 77e08eddc486491d7b9e470926b3dbe50319451a --
+trace: stderr:
+HEAD is now at 77e08ed Merge pull request #22 from leanprover-community/bump_to_v4.19.0
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+trace: .> git clone https://github.com/leanprover-community/LeanSearchClient ././.lake/packages/LeanSearchClient
+trace: stderr:
+Cloning into '././.lake/packages/LeanSearchClient'...
+info: LeanSearchClient: checking out revision '25078369972d295301f5a1e53c3e5850cf6d9d4c'
+trace: ././.lake/packages/LeanSearchClient> git checkout --detach 25078369972d295301f5a1e53c3e5850cf6d9d4c --
+trace: stderr:
+HEAD is now at 2507836 fix: changed for LeanSearchClient's new protocol
+info: importGraph: cloning https://github.com/leanprover-community/import-graph
+trace: .> git clone https://github.com/leanprover-community/import-graph ././.lake/packages/importGraph
+trace: stderr:
+Cloning into '././.lake/packages/importGraph'...
+info: importGraph: checking out revision 'e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b'
+trace: ././.lake/packages/importGraph> git checkout --detach e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b --
+trace: stderr:
+HEAD is now at e6a9f0f Merge pull request #65 from leanprover-community/bump_to_v4.19.0
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+trace: .> git clone https://github.com/leanprover-community/ProofWidgets4 ././.lake/packages/proofwidgets
+trace: stderr:
+Cloning into '././.lake/packages/proofwidgets'...
+info: proofwidgets: checking out revision 'c4919189477c3221e6a204008998b0d724f49904'
+trace: ././.lake/packages/proofwidgets> git checkout --detach c4919189477c3221e6a204008998b0d724f49904 --
+trace: stderr:
+HEAD is now at c491918 Merge pull request #116 from leanprover-community/bump_to_v4.19.0
+info: aesop: cloning https://github.com/leanprover-community/aesop
+trace: .> git clone https://github.com/leanprover-community/aesop ././.lake/packages/aesop
+trace: stderr:
+Cloning into '././.lake/packages/aesop'...
+info: aesop: checking out revision '5d50b08dedd7d69b3d9b3176e0d58a23af228884'
+trace: ././.lake/packages/aesop> git checkout --detach 5d50b08dedd7d69b3d9b3176e0d58a23af228884 --
+trace: stderr:
+HEAD is now at 5d50b08 chore: bump toolchain to v4.19.0 (#217)
+info: Qq: cloning https://github.com/leanprover-community/quote4
+trace: .> git clone https://github.com/leanprover-community/quote4 ././.lake/packages/Qq
+trace: stderr:
+Cloning into '././.lake/packages/Qq'...
+info: Qq: checking out revision 'fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02'
+trace: ././.lake/packages/Qq> git checkout --detach fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02 --
+trace: stderr:
+HEAD is now at fa4f7f1 chore: bump toolchain to v4.19.0 (#79)
+info: batteries: cloning https://github.com/leanprover-community/batteries
+trace: .> git clone https://github.com/leanprover-community/batteries ././.lake/packages/batteries
+trace: stderr:
+Cloning into '././.lake/packages/batteries'...
+info: batteries: checking out revision 'f5d04a9c4973d401c8c92500711518f7c656f034'
+trace: ././.lake/packages/batteries> git checkout --detach f5d04a9c4973d401c8c92500711518f7c656f034 --
+trace: stderr:
+HEAD is now at f5d04a9c chore: bump toolchain to v4.19.0 (#1217)
+info: Cli: cloning https://github.com/leanprover/lean4-cli
+trace: .> git clone https://github.com/leanprover/lean4-cli ././.lake/packages/Cli
+trace: stderr:
+Cloning into '././.lake/packages/Cli'...
+info: Cli: checking out revision '02dbd02bc00ec4916e99b04b2245b30200e200d0'
+trace: ././.lake/packages/Cli> git checkout --detach 02dbd02bc00ec4916e99b04b2245b30200e200d0 --
+trace: stderr:
+HEAD is now at 02dbd02 Merge pull request #35 from leanprover/bump_to_v4.19.0
+info: mathlib: running post-update hooks
