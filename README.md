@@ -4,11 +4,9 @@
 
 **AAAI 2027 (AAAI-27)** | Learning theory, evolving graphs, reliability certification, and machine-checked mathematics
 
-Ke Du\*, **Boyang Bai\***, Yuzhe Hou, Jiaxing Yan, Weigiang Ni, Di Wu (corresponding), Youyi Song (corresponding)
+Ke Du\*, Boyang Bai\*, Yuzhe Hou, Jiaxing Yan, Weigiang Ni, Di Wu (corresponding), Youyi Song (corresponding)
 
 \* Equal contribution. Author order follows the accepted manuscript. Publication metadata and a persistent paper link will be added when available.
-
-> **Research conception and development: Boyang Bai (co-first author and repository maintainer).** In the maintainer's account of his individual contributions, Boyang originated the research question and developed the mathematical framework and proofs, algorithmic design, research implementation, experimental design and execution, rebuttal investigations, and Lean formalization. This statement describes the maintainer's own research contributions; it does not change the paper's author order or constitute a jointly approved author-contribution statement.
 
 ## 1. Research motivation
 
@@ -193,11 +191,9 @@ Please cite the accepted paper when referring to the method. The following is pr
 }
 ```
 
-## 9. Maintainer and publication status
+## 9. Publication status
 
-Repository maintainer: [Boyang Bai (@Adam-Bai)](https://github.com/Adam-Bai).
-
-Accepted at AAAI 2027. The final proceedings link and definitive citation will be added when published. The contribution statement above is the maintainer's account and does not alter formal paper authorship.
+Accepted at AAAI 2027. The final proceedings link and definitive citation will be added when published.
 
 ## 10. License and data use
 
